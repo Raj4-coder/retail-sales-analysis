@@ -56,3 +56,10 @@ retail-sales-analysis/
 
 ## Objective
 To demonstrate practical SQL skills and the ability to use data to answer business questions and support decision-making.
+
+## Results
+- Total transactions analysed: 20,000
+- Total customers: 2,500
+- Total transaction items: 50,107
+- Total refunds: 2,361
+- Data quality checks: primary key duplicates, missing values and unmatched foreign keys all returned 0.
