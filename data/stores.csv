@@ -1,0 +1,21 @@
+store_id,store_name,borough,store_format,opened_date
+1,Westminster Store 1,Westminster,Convenience,2012-08-27
+2,Camden Store 1,Camden,Local,2020-08-29
+3,Islington Store 1,Islington,Superstore,2015-05-25
+4,Hackney Store 1,Hackney,Convenience,2012-01-29
+5,Southwark Store 1,Southwark,Local,2018-06-09
+6,Lambeth Store 1,Lambeth,Superstore,2015-06-25
+7,Tower Hamlets Store 1,Tower Hamlets,Convenience,2019-10-10
+8,Newham Store 1,Newham,Local,2021-05-17
+9,Ealing Store 1,Ealing,Superstore,2015-08-11
+10,Hounslow Store 1,Hounslow,Convenience,2016-08-03
+11,Westminster Store 2,Westminster,Local,2013-12-11
+12,Camden Store 2,Camden,Superstore,2012-08-01
+13,Islington Store 2,Islington,Convenience,2013-03-17
+14,Hackney Store 2,Hackney,Local,2014-05-29
+15,Southwark Store 2,Southwark,Superstore,2014-07-02
+16,Lambeth Store 2,Lambeth,Convenience,2015-03-28
+17,Tower Hamlets Store 2,Tower Hamlets,Local,2012-10-06
+18,Newham Store 2,Newham,Superstore,2021-07-02
+19,Ealing Store 2,Ealing,Convenience,2018-11-18
+20,Hounslow Store 2,Hounslow,Local,2014-04-08

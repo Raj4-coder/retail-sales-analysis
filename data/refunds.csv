@@ -1,0 +1,2362 @@
+refund_id,transaction_id,refund_datetime,refund_reason,refund_amount,receipt_type,processed_by_till_id
+1,6,2025-11-11 08:40:00,Other,162.36,No receipt,2
+2,11,2026-01-16 10:04:00,Wrong item,63.37,Receipt,12
+3,26,2025-10-23 20:39:00,Not wanted,4.63,Receipt,3
+4,37,2025-07-06 21:00:00,Missing parts,21.72,Receipt,9
+5,43,2025-10-31 11:57:00,Missing parts,19.93,Receipt,9
+6,46,2025-07-12 08:57:00,Missing parts,19.7,Receipt,6
+7,61,2025-12-09 02:56:00,Quality issue,20.79,Receipt,5
+8,64,2026-01-16 01:01:00,Damaged item,27.43,Receipt,3
+9,68,2026-01-20 11:45:00,Not wanted,81.18,Receipt,3
+10,70,2025-07-11 10:02:00,Missing parts,25.57,Receipt,4
+11,71,2025-02-19 02:43:00,Damaged item,44.5,Receipt,1
+12,75,2025-01-25 09:19:00,Wrong item,270.77,No receipt,3
+13,79,2025-12-12 02:39:00,Not wanted,1.08,Receipt,8
+14,81,2025-05-13 06:14:00,Quality issue,47.85,No receipt,4
+15,88,2025-01-19 13:43:00,Wrong item,17.08,Receipt,3
+16,93,2025-06-28 07:18:00,Not wanted,45.72,Receipt,6
+17,112,2025-02-07 01:47:00,Not wanted,134.03,Receipt,11
+18,116,2025-05-16 20:24:00,Quality issue,2.1,No receipt,9
+19,121,2025-02-11 12:44:00,Quality issue,30.14,Receipt,1
+20,132,2025-07-20 02:00:00,Damaged item,67.03,Receipt,2
+21,133,2025-07-13 06:28:00,Quality issue,2.73,Receipt,12
+22,138,2025-11-15 18:54:00,Damaged item,30.38,Receipt,5
+23,147,2025-12-31 23:58:00,Wrong item,167.52,Receipt,3
+24,153,2025-06-17 17:11:00,Quality issue,47.23,Receipt,4
+25,155,2025-04-28 15:59:00,Missing parts,55.11,No receipt,9
+26,179,2025-09-06 13:10:00,Quality issue,26.06,Receipt,7
+27,184,2026-01-06 14:28:00,Other,58.71,Receipt,1
+28,192,2025-07-11 06:50:00,Not wanted,74.28,No receipt,7
+29,194,2025-02-18 01:33:00,Damaged item,27.4,Receipt,3
+30,202,2025-08-13 23:53:00,Not wanted,173.35,Receipt,10
+31,211,2025-06-11 04:12:00,Wrong item,16.21,Receipt,1
+32,217,2025-11-15 05:28:00,Damaged item,15.52,Receipt,8
+33,228,2025-10-21 09:46:00,Wrong item,22.03,Receipt,8
+34,237,2025-07-29 09:41:00,Damaged item,3.85,No receipt,7
+35,239,2025-11-16 06:31:00,Damaged item,31.68,Receipt,6
+36,250,2025-07-21 07:39:00,Wrong item,5.41,Receipt,3
+37,251,2025-04-12 21:02:00,Other,7.82,Receipt,3
+38,257,2025-12-19 15:59:00,Damaged item,14.37,Receipt,11
+39,261,2025-11-22 03:40:00,Quality issue,11.74,No receipt,12
+40,262,2025-08-19 18:40:00,Not wanted,20.08,Receipt,10
+41,263,2025-05-26 12:12:00,Quality issue,20.86,Receipt,5
+42,271,2025-12-31 09:19:00,Quality issue,69.95,No receipt,6
+43,289,2025-06-04 05:37:00,Other,10.92,Receipt,4
+44,299,2025-12-13 19:54:00,Quality issue,9.39,Receipt,8
+45,318,2025-10-10 19:32:00,Missing parts,12.14,Receipt,2
+46,326,2025-03-13 14:04:00,Other,29.1,Receipt,1
+47,327,2025-04-05 08:00:00,Wrong item,32.11,Receipt,6
+48,347,2025-03-19 03:52:00,Not wanted,34.03,Receipt,5
+49,366,2025-08-13 16:05:00,Not wanted,106.78,Receipt,11
+50,369,2025-02-20 12:06:00,Damaged item,18.73,Receipt,4
+51,372,2026-01-03 17:41:00,Missing parts,32.73,Receipt,8
+52,378,2025-04-30 18:47:00,Damaged item,76.29,Receipt,3
+53,390,2025-07-12 14:28:00,Wrong item,3.42,Receipt,8
+54,401,2025-07-16 17:50:00,Missing parts,10.43,Receipt,5
+55,423,2025-07-22 04:10:00,Not wanted,35.23,No receipt,6
+56,427,2025-05-16 23:31:00,Missing parts,81.18,Receipt,8
+57,436,2025-07-29 16:51:00,Not wanted,14.08,Receipt,11
+58,442,2025-03-25 21:56:00,Not wanted,38.01,Receipt,6
+59,468,2025-09-14 05:22:00,Damaged item,96.68,Receipt,9
+60,469,2025-11-18 07:45:00,Wrong item,67.38,Receipt,4
+61,471,2025-09-04 14:28:00,Wrong item,16.77,Receipt,9
+62,489,2026-01-02 06:38:00,Not wanted,4.34,Receipt,10
+63,495,2025-07-14 19:45:00,Not wanted,36.72,Receipt,5
+64,500,2025-04-05 15:44:00,Not wanted,31.69,Receipt,10
+65,501,2025-08-29 19:40:00,Damaged item,67.14,Receipt,10
+66,509,2025-11-05 21:29:00,Damaged item,14.13,Receipt,7
+67,512,2025-11-30 11:06:00,Not wanted,34.89,Receipt,3
+68,535,2025-09-16 12:58:00,Not wanted,7.45,No receipt,2
+69,548,2025-06-19 05:26:00,Damaged item,34.16,Receipt,8
+70,549,2026-01-09 05:13:00,Not wanted,116.75,No receipt,2
+71,572,2025-05-29 00:03:00,Not wanted,37.03,Receipt,1
+72,575,2025-04-30 17:44:00,Other,38.26,Receipt,6
+73,584,2025-05-20 22:55:00,Wrong item,29.13,Receipt,12
+74,586,2025-03-06 10:08:00,Quality issue,41.2,Receipt,11
+75,588,2025-08-05 14:12:00,Wrong item,65.13,Receipt,9
+76,597,2025-05-23 23:56:00,Wrong item,17.49,Receipt,9
+77,601,2025-09-16 00:47:00,Quality issue,63.29,Receipt,10
+78,606,2025-03-10 00:53:00,Other,53.32,Receipt,6
+79,613,2026-01-13 09:50:00,Wrong item,65.49,Receipt,6
+80,623,2025-10-22 00:08:00,Not wanted,19.02,Receipt,7
+81,648,2025-09-30 11:53:00,Quality issue,25.98,Receipt,9
+82,649,2025-12-11 13:00:00,Not wanted,15.74,Receipt,11
+83,655,2025-02-18 23:39:00,Damaged item,28.16,Receipt,9
+84,657,2025-02-02 07:32:00,Quality issue,18.2,Receipt,2
+85,661,2025-12-13 09:09:00,Quality issue,63.34,No receipt,5
+86,673,2025-12-13 20:15:00,Damaged item,37.04,Receipt,11
+87,700,2025-09-18 06:34:00,Damaged item,9.81,Receipt,6
+88,704,2025-04-17 14:21:00,Damaged item,3.25,Receipt,4
+89,722,2026-01-15 22:42:00,Not wanted,50.35,Receipt,9
+90,728,2025-10-15 12:54:00,Quality issue,2.87,No receipt,1
+91,729,2025-05-08 12:45:00,Not wanted,4.97,Receipt,1
+92,747,2025-12-08 13:19:00,Not wanted,4.74,Receipt,12
+93,750,2025-11-29 00:17:00,Quality issue,2.44,Receipt,11
+94,761,2025-05-27 11:47:00,Not wanted,45.83,Receipt,2
+95,767,2025-08-23 06:36:00,Not wanted,12.13,Receipt,11
+96,781,2025-12-01 02:53:00,Damaged item,135.03,Receipt,5
+97,784,2025-03-26 03:53:00,Damaged item,54.05,No receipt,6
+98,823,2025-09-18 20:28:00,Wrong item,128.5,Receipt,5
+99,828,2025-11-20 13:45:00,Quality issue,5.58,No receipt,8
+100,833,2025-05-27 16:27:00,Damaged item,42.43,Receipt,7
+101,836,2025-12-18 10:12:00,Wrong item,31.56,Receipt,1
+102,840,2026-01-08 11:14:00,Wrong item,4.3,Receipt,3
+103,841,2025-02-27 17:07:00,Not wanted,75.38,Receipt,9
+104,858,2025-07-31 12:54:00,Other,165.97,Receipt,5
+105,895,2025-04-11 22:38:00,Other,13.28,No receipt,4
+106,915,2025-12-14 11:48:00,Not wanted,45.67,Receipt,6
+107,925,2025-11-13 17:46:00,Not wanted,33.73,Receipt,6
+108,943,2025-10-27 01:51:00,Wrong item,4.04,Receipt,9
+109,946,2025-10-20 02:47:00,Other,5.12,No receipt,11
+110,961,2025-09-15 23:51:00,Not wanted,11.04,Receipt,4
+111,963,2026-01-02 11:38:00,Wrong item,8.45,Receipt,6
+112,964,2025-04-26 19:19:00,Quality issue,49.58,Receipt,12
+113,968,2025-04-26 06:02:00,Wrong item,29.6,Receipt,2
+114,973,2025-10-03 17:38:00,Wrong item,139.83,Receipt,10
+115,974,2025-07-13 04:38:00,Damaged item,6.8,Receipt,6
+116,975,2025-09-30 10:46:00,Quality issue,19.61,Receipt,6
+117,980,2026-01-12 17:34:00,Not wanted,38.34,Receipt,10
+118,982,2025-12-17 04:19:00,Quality issue,3.05,Receipt,10
+119,984,2025-11-17 23:23:00,Quality issue,62.44,Receipt,9
+120,992,2025-08-22 14:10:00,Not wanted,21.39,No receipt,1
+121,993,2025-08-01 17:58:00,Damaged item,72.38,Receipt,2
+122,999,2025-07-19 02:16:00,Not wanted,39.41,Receipt,2
+123,1009,2025-08-08 13:05:00,Damaged item,17.36,Receipt,8
+124,1017,2025-12-17 17:26:00,Quality issue,12.13,Receipt,12
+125,1026,2025-04-13 15:44:00,Damaged item,42.59,Receipt,3
+126,1028,2025-03-19 00:06:00,Not wanted,6.07,Receipt,2
+127,1033,2025-05-23 05:02:00,Missing parts,27.6,Receipt,4
+128,1044,2025-05-20 16:34:00,Other,46.75,No receipt,9
+129,1046,2025-04-03 11:11:00,Not wanted,32.75,Receipt,10
+130,1063,2025-12-08 02:23:00,Quality issue,3.85,Receipt,9
+131,1085,2025-11-20 04:59:00,Wrong item,27.74,Receipt,12
+132,1095,2025-11-01 00:13:00,Missing parts,27.37,No receipt,4
+133,1101,2025-12-26 17:12:00,Damaged item,2.34,Receipt,12
+134,1119,2025-05-07 22:57:00,Wrong item,26.56,Receipt,6
+135,1139,2025-08-12 20:06:00,Missing parts,89.51,No receipt,10
+136,1146,2025-12-06 04:09:00,Not wanted,11.99,Receipt,5
+137,1147,2025-12-14 19:24:00,Damaged item,11.84,Receipt,6
+138,1148,2025-05-11 22:43:00,Other,67.25,No receipt,4
+139,1170,2025-08-18 02:04:00,Wrong item,27.08,Receipt,10
+140,1171,2025-10-06 23:08:00,Wrong item,20.64,Receipt,8
+141,1176,2026-01-01 01:19:00,Wrong item,18.93,Receipt,2
+142,1208,2025-09-27 10:51:00,Quality issue,57.53,Receipt,4
+143,1211,2025-02-05 06:40:00,Damaged item,42.24,Receipt,1
+144,1222,2025-06-19 10:51:00,Quality issue,46.6,Receipt,2
+145,1226,2025-05-09 08:54:00,Damaged item,35.25,No receipt,10
+146,1233,2025-10-10 11:46:00,Quality issue,48.29,Receipt,10
+147,1243,2025-12-19 04:00:00,Wrong item,63.7,Receipt,5
+148,1251,2025-11-06 08:48:00,Damaged item,3.15,Receipt,12
+149,1254,2025-03-18 09:59:00,Damaged item,82.01,Receipt,4
+150,1273,2025-06-17 14:19:00,Damaged item,30.66,No receipt,11
+151,1290,2025-10-21 10:25:00,Not wanted,11.66,Receipt,6
+152,1292,2025-12-11 23:06:00,Damaged item,79.29,Receipt,4
+153,1294,2025-04-13 04:56:00,Other,35.85,Receipt,6
+154,1319,2025-02-23 01:26:00,Damaged item,29.06,Receipt,7
+155,1324,2025-11-16 05:42:00,Other,126.82,Receipt,9
+156,1327,2025-07-07 02:29:00,Quality issue,221.87,Receipt,2
+157,1328,2025-02-13 10:36:00,Not wanted,55.9,Receipt,12
+158,1347,2025-11-28 21:58:00,Damaged item,58.67,No receipt,10
+159,1352,2025-08-24 12:27:00,Damaged item,111.04,Receipt,7
+160,1378,2025-03-21 19:08:00,Quality issue,139.9,Receipt,1
+161,1384,2025-09-17 20:23:00,Wrong item,100.31,No receipt,2
+162,1395,2025-06-28 07:47:00,Not wanted,68.29,Receipt,4
+163,1432,2025-05-30 16:57:00,Other,31.3,Receipt,5
+164,1437,2026-01-02 08:42:00,Wrong item,13.65,Receipt,7
+165,1445,2025-11-23 06:15:00,Damaged item,69.42,No receipt,3
+166,1467,2025-04-29 08:45:00,Missing parts,1.7,Receipt,1
+167,1481,2025-01-25 02:19:00,Missing parts,21.72,Receipt,8
+168,1506,2025-02-09 08:10:00,Wrong item,78.11,No receipt,6
+169,1507,2025-03-11 03:15:00,Quality issue,38.04,Receipt,1
+170,1521,2025-03-13 14:43:00,Not wanted,33.8,Receipt,6
+171,1527,2026-01-11 15:37:00,Quality issue,66.12,Receipt,7
+172,1537,2025-04-20 22:20:00,Other,111.35,Receipt,1
+173,1542,2025-11-22 07:17:00,Damaged item,9.0,Receipt,10
+174,1548,2025-10-17 17:38:00,Quality issue,10.3,No receipt,6
+175,1549,2025-04-30 21:35:00,Missing parts,75.06,Receipt,4
+176,1578,2026-01-07 08:04:00,Quality issue,3.44,Receipt,12
+177,1580,2025-06-04 01:34:00,Damaged item,16.9,Receipt,1
+178,1597,2025-09-20 08:47:00,Quality issue,52.64,Receipt,12
+179,1603,2025-06-26 22:19:00,Not wanted,42.74,Receipt,8
+180,1605,2025-05-11 13:41:00,Wrong item,11.09,Receipt,6
+181,1614,2025-08-29 08:10:00,Damaged item,5.73,Receipt,9
+182,1621,2025-10-01 10:11:00,Wrong item,32.44,Receipt,7
+183,1623,2025-10-18 11:54:00,Quality issue,8.02,Receipt,11
+184,1628,2025-09-02 01:02:00,Missing parts,11.91,Receipt,2
+185,1639,2025-01-28 04:31:00,Quality issue,113.7,Receipt,9
+186,1652,2025-05-27 16:21:00,Quality issue,21.0,Receipt,11
+187,1654,2025-07-08 00:58:00,Wrong item,14.3,Receipt,7
+188,1660,2025-10-08 13:55:00,Not wanted,40.59,Receipt,4
+189,1665,2025-06-30 00:17:00,Not wanted,23.75,Receipt,11
+190,1666,2026-01-16 02:15:00,Quality issue,15.21,Receipt,3
+191,1675,2025-05-06 02:15:00,Not wanted,10.92,Receipt,4
+192,1677,2025-08-31 21:46:00,Wrong item,46.98,Receipt,10
+193,1686,2025-10-05 18:30:00,Quality issue,2.76,Receipt,1
+194,1689,2026-01-12 22:23:00,Not wanted,10.68,Receipt,11
+195,1713,2025-08-10 01:06:00,Not wanted,53.42,Receipt,5
+196,1717,2025-09-16 22:41:00,Quality issue,82.32,No receipt,4
+197,1725,2025-03-30 08:28:00,Wrong item,39.68,Receipt,1
+198,1726,2025-03-16 14:20:00,Damaged item,16.73,Receipt,11
+199,1745,2025-05-23 15:01:00,Quality issue,23.16,Receipt,4
+200,1752,2025-09-01 20:57:00,Not wanted,52.25,Receipt,9
+201,1756,2025-02-18 11:37:00,Other,8.02,No receipt,8
+202,1761,2025-08-09 15:59:00,Quality issue,50.46,Receipt,1
+203,1764,2025-04-04 11:56:00,Not wanted,1.51,Receipt,4
+204,1767,2025-03-10 00:48:00,Missing parts,31.82,Receipt,3
+205,1768,2025-02-27 22:17:00,Quality issue,128.93,Receipt,6
+206,1770,2025-11-22 04:40:00,Not wanted,1.58,Receipt,12
+207,1803,2025-11-24 11:04:00,Wrong item,8.28,Receipt,2
+208,1812,2025-04-26 19:49:00,Quality issue,12.09,Receipt,4
+209,1813,2025-12-03 13:14:00,Damaged item,28.68,No receipt,7
+210,1827,2025-09-04 17:22:00,Damaged item,7.82,Receipt,12
+211,1850,2025-11-30 00:41:00,Other,20.41,Receipt,2
+212,1875,2025-09-02 17:57:00,Other,0.53,Receipt,4
+213,1877,2025-11-10 04:59:00,Quality issue,25.95,Receipt,3
+214,1878,2025-09-18 10:19:00,Wrong item,4.63,Receipt,4
+215,1880,2025-07-04 17:34:00,Damaged item,31.91,Receipt,6
+216,1883,2025-05-11 15:40:00,Wrong item,24.91,Receipt,5
+217,1891,2025-05-08 06:19:00,Wrong item,120.34,Receipt,1
+218,1901,2025-09-22 21:23:00,Quality issue,67.73,Receipt,4
+219,1907,2025-05-03 16:18:00,Damaged item,62.78,Receipt,5
+220,1910,2025-04-10 13:11:00,Not wanted,27.66,Receipt,10
+221,1913,2025-01-22 23:26:00,Damaged item,75.37,Receipt,1
+222,1914,2025-10-27 21:40:00,Not wanted,83.46,Receipt,12
+223,1919,2025-05-19 15:52:00,Other,37.12,Receipt,9
+224,1929,2025-04-15 18:05:00,Damaged item,1.82,Receipt,2
+225,1934,2025-10-28 00:52:00,Other,78.29,Receipt,3
+226,1943,2025-06-26 03:31:00,Quality issue,20.84,Receipt,1
+227,1951,2025-03-13 21:15:00,Other,37.61,Receipt,8
+228,1952,2025-03-15 07:47:00,Wrong item,45.54,Receipt,11
+229,1968,2025-02-04 16:46:00,Not wanted,26.49,Receipt,4
+230,1973,2025-08-12 15:10:00,Quality issue,50.75,Receipt,1
+231,1976,2025-04-01 23:34:00,Wrong item,8.01,Receipt,4
+232,1985,2025-10-25 18:28:00,Not wanted,53.02,Receipt,1
+233,1994,2025-04-15 13:12:00,Damaged item,19.49,Receipt,5
+234,2000,2026-01-01 06:12:00,Missing parts,19.82,No receipt,4
+235,2004,2026-01-08 23:56:00,Missing parts,2.12,Receipt,3
+236,2011,2025-03-08 16:22:00,Damaged item,8.28,Receipt,9
+237,2015,2026-01-01 01:23:00,Wrong item,37.04,Receipt,9
+238,2021,2025-07-09 23:52:00,Damaged item,60.65,Receipt,9
+239,2022,2025-07-20 17:45:00,Quality issue,72.03,Receipt,10
+240,2028,2025-08-18 13:31:00,Not wanted,18.58,Receipt,6
+241,2029,2025-12-22 03:50:00,Not wanted,28.81,Receipt,9
+242,2035,2025-09-30 18:40:00,Other,11.38,Receipt,11
+243,2071,2025-01-26 19:37:00,Damaged item,36.16,Receipt,10
+244,2098,2026-01-06 14:04:00,Other,2.98,No receipt,10
+245,2110,2025-07-20 19:34:00,Other,41.22,Receipt,3
+246,2116,2025-06-02 10:23:00,Damaged item,21.05,Receipt,3
+247,2125,2025-11-15 01:04:00,Quality issue,58.76,No receipt,3
+248,2148,2025-12-12 03:14:00,Not wanted,8.16,No receipt,5
+249,2152,2026-01-11 07:03:00,Missing parts,20.19,Receipt,1
+250,2164,2025-03-14 13:52:00,Damaged item,24.58,Receipt,5
+251,2166,2025-03-04 00:06:00,Damaged item,52.97,Receipt,10
+252,2171,2025-08-02 14:54:00,Other,29.95,Receipt,9
+253,2175,2025-11-06 22:32:00,Other,34.18,Receipt,4
+254,2181,2025-07-05 14:30:00,Missing parts,62.4,Receipt,4
+255,2197,2025-10-16 11:40:00,Wrong item,3.64,Receipt,3
+256,2198,2025-05-13 01:15:00,Damaged item,109.8,Receipt,2
+257,2204,2025-12-21 18:07:00,Damaged item,12.52,No receipt,5
+258,2206,2025-03-15 17:42:00,Quality issue,68.84,Receipt,7
+259,2207,2025-09-13 06:54:00,Quality issue,64.86,Receipt,11
+260,2210,2025-02-05 22:00:00,Wrong item,3.85,Receipt,4
+261,2216,2025-02-28 15:50:00,Damaged item,73.06,Receipt,2
+262,2217,2026-01-21 17:48:00,Other,3.9,Receipt,6
+263,2219,2025-12-29 03:50:00,Wrong item,20.52,No receipt,12
+264,2223,2025-10-22 20:55:00,Not wanted,78.04,No receipt,12
+265,2240,2025-04-24 03:38:00,Missing parts,47.01,Receipt,11
+266,2243,2025-10-13 08:14:00,Not wanted,22.3,Receipt,10
+267,2248,2025-03-06 19:18:00,Not wanted,14.55,Receipt,11
+268,2261,2025-10-16 09:42:00,Quality issue,17.98,Receipt,11
+269,2264,2025-06-08 07:56:00,Missing parts,4.97,Receipt,7
+270,2269,2025-03-20 01:08:00,Wrong item,23.02,Receipt,9
+271,2270,2025-04-03 20:24:00,Wrong item,22.55,Receipt,11
+272,2280,2025-06-25 19:28:00,Not wanted,5.73,Receipt,4
+273,2291,2025-07-01 09:27:00,Wrong item,68.61,Receipt,12
+274,2292,2025-02-19 21:51:00,Quality issue,10.19,Receipt,7
+275,2314,2025-08-26 14:28:00,Quality issue,38.11,Receipt,7
+276,2355,2025-09-10 18:45:00,Not wanted,5.73,Receipt,4
+277,2359,2025-10-28 20:56:00,Other,31.3,Receipt,2
+278,2364,2025-03-17 14:59:00,Not wanted,21.92,Receipt,5
+279,2387,2026-01-06 18:30:00,Damaged item,93.12,Receipt,1
+280,2394,2026-01-07 14:22:00,Wrong item,125.91,Receipt,9
+281,2397,2025-03-11 10:50:00,Damaged item,7.54,Receipt,3
+282,2416,2025-02-18 23:24:00,Not wanted,85.53,Receipt,5
+283,2422,2025-11-09 05:31:00,Quality issue,22.5,No receipt,3
+284,2433,2025-05-07 20:54:00,Not wanted,31.18,Receipt,1
+285,2435,2026-01-22 02:06:00,Not wanted,65.21,Receipt,1
+286,2466,2025-01-28 02:15:00,Missing parts,10.56,Receipt,11
+287,2476,2025-04-22 09:26:00,Damaged item,11.82,Receipt,10
+288,2502,2025-08-18 02:31:00,Wrong item,38.4,Receipt,4
+289,2514,2025-04-24 08:05:00,Damaged item,80.37,Receipt,3
+290,2526,2025-06-14 06:04:00,Damaged item,62.09,Receipt,11
+291,2530,2025-09-17 21:43:00,Other,53.89,Receipt,3
+292,2540,2025-06-05 07:40:00,Quality issue,36.86,Receipt,11
+293,2542,2025-09-08 00:18:00,Not wanted,21.72,Receipt,2
+294,2550,2026-01-07 01:31:00,Other,41.52,Receipt,5
+295,2551,2025-04-02 12:28:00,Damaged item,41.07,Receipt,4
+296,2553,2025-02-18 16:53:00,Not wanted,17.52,Receipt,1
+297,2555,2025-06-17 19:11:00,Wrong item,43.32,Receipt,12
+298,2556,2025-09-10 04:31:00,Damaged item,12.57,Receipt,12
+299,2563,2025-08-26 01:10:00,Other,2.93,Receipt,4
+300,2570,2025-12-27 07:55:00,Quality issue,4.33,Receipt,10
+301,2582,2025-12-12 07:04:00,Damaged item,13.02,Receipt,7
+302,2601,2025-10-11 11:22:00,Other,99.43,Receipt,7
+303,2602,2025-04-19 22:37:00,Quality issue,32.55,Receipt,7
+304,2616,2025-04-11 04:28:00,Wrong item,24.11,Receipt,11
+305,2623,2025-03-15 15:34:00,Damaged item,9.1,Receipt,2
+306,2624,2025-03-02 03:31:00,Damaged item,47.59,Receipt,7
+307,2626,2025-08-31 02:54:00,Damaged item,66.09,Receipt,12
+308,2645,2025-12-30 01:13:00,Quality issue,54.76,Receipt,8
+309,2655,2025-07-21 21:25:00,Wrong item,8.34,Receipt,3
+310,2672,2026-01-13 18:22:00,Missing parts,83.9,Receipt,8
+311,2679,2025-03-19 09:56:00,Wrong item,132.54,Receipt,7
+312,2682,2025-10-24 20:26:00,Quality issue,2.04,Receipt,8
+313,2697,2025-04-19 22:26:00,Not wanted,119.45,No receipt,4
+314,2715,2026-01-13 09:17:00,Quality issue,4.77,Receipt,2
+315,2718,2025-05-11 08:33:00,Quality issue,109.23,Receipt,7
+316,2723,2025-08-16 01:35:00,Not wanted,1.46,Receipt,10
+317,2725,2025-12-28 10:28:00,Not wanted,35.25,Receipt,10
+318,2726,2026-01-01 12:46:00,Wrong item,108.5,Receipt,3
+319,2735,2025-12-07 15:32:00,Wrong item,14.55,No receipt,1
+320,2738,2025-05-26 23:04:00,Not wanted,85.02,Receipt,6
+321,2742,2025-05-17 23:50:00,Not wanted,22.82,No receipt,2
+322,2748,2025-03-18 15:08:00,Wrong item,81.18,Receipt,3
+323,2761,2025-08-24 04:36:00,Not wanted,1.84,Receipt,6
+324,2763,2026-01-04 19:45:00,Wrong item,9.1,Receipt,11
+325,2771,2025-05-15 06:13:00,Other,19.52,Receipt,6
+326,2772,2025-08-18 21:52:00,Wrong item,13.14,Receipt,4
+327,2780,2025-08-11 02:22:00,Damaged item,68.73,Receipt,3
+328,2783,2025-10-01 05:04:00,Wrong item,15.28,Receipt,4
+329,2789,2025-02-13 13:41:00,Damaged item,10.08,Receipt,10
+330,2790,2025-09-01 00:45:00,Missing parts,28.96,Receipt,6
+331,2800,2025-08-10 23:45:00,Wrong item,44.83,Receipt,1
+332,2812,2025-07-01 06:08:00,Damaged item,34.89,Receipt,4
+333,2818,2026-01-22 07:16:00,Quality issue,22.11,No receipt,10
+334,2848,2025-09-23 07:34:00,Damaged item,166.64,Receipt,9
+335,2873,2025-12-27 07:37:00,Other,26.54,Receipt,9
+336,2876,2025-07-28 09:08:00,Wrong item,22.82,Receipt,10
+337,2893,2025-03-29 17:16:00,Damaged item,4.12,No receipt,10
+338,2922,2025-09-23 16:00:00,Other,46.46,Receipt,9
+339,2934,2025-05-02 12:52:00,Wrong item,62.95,Receipt,8
+340,2951,2025-09-20 12:30:00,Wrong item,33.16,Receipt,7
+341,2962,2025-05-23 14:01:00,Wrong item,11.54,Receipt,8
+342,2963,2025-10-25 09:49:00,Quality issue,2.17,Receipt,5
+343,2964,2025-11-10 03:51:00,Damaged item,120.86,Receipt,11
+344,2971,2025-03-03 12:31:00,Quality issue,33.07,Receipt,9
+345,2985,2025-11-21 03:53:00,Damaged item,45.1,Receipt,8
+346,3013,2025-07-08 22:59:00,Not wanted,30.08,Receipt,7
+347,3028,2026-01-16 15:49:00,Not wanted,59.13,Receipt,2
+348,3032,2025-12-31 22:37:00,Quality issue,41.82,Receipt,12
+349,3041,2025-11-30 00:03:00,Missing parts,4.02,No receipt,3
+350,3043,2025-06-24 18:17:00,Damaged item,11.06,Receipt,5
+351,3047,2025-04-10 14:51:00,Quality issue,17.66,Receipt,5
+352,3060,2025-08-15 04:50:00,Quality issue,11.53,Receipt,9
+353,3079,2025-12-21 23:13:00,Missing parts,211.98,Receipt,4
+354,3081,2025-11-10 12:49:00,Not wanted,56.27,Receipt,10
+355,3082,2025-06-15 11:01:00,Damaged item,41.37,Receipt,7
+356,3101,2026-01-20 20:08:00,Quality issue,48.23,Receipt,11
+357,3109,2026-01-10 01:15:00,Other,41.03,Receipt,6
+358,3110,2025-05-12 04:10:00,Quality issue,21.79,Receipt,6
+359,3118,2025-11-01 04:55:00,Quality issue,32.53,Receipt,4
+360,3120,2025-10-12 17:40:00,Wrong item,13.14,Receipt,3
+361,3140,2025-05-23 03:31:00,Not wanted,7.22,No receipt,12
+362,3143,2025-01-29 13:09:00,Quality issue,48.18,No receipt,12
+363,3145,2025-05-09 10:57:00,Not wanted,1.96,Receipt,1
+364,3153,2025-01-24 09:35:00,Quality issue,12.13,Receipt,11
+365,3156,2025-06-06 20:27:00,Not wanted,196.11,Receipt,7
+366,3175,2025-02-26 05:06:00,Other,7.58,Receipt,11
+367,3182,2026-01-06 20:03:00,Damaged item,122.9,Receipt,5
+368,3187,2025-07-27 19:49:00,Not wanted,37.62,No receipt,8
+369,3193,2025-07-31 16:56:00,Not wanted,46.74,No receipt,10
+370,3198,2026-01-23 04:15:00,Quality issue,11.95,Receipt,7
+371,3199,2025-06-16 03:47:00,Missing parts,12.78,No receipt,1
+372,3209,2025-09-03 17:45:00,Quality issue,15.14,Receipt,6
+373,3215,2025-11-09 10:57:00,Not wanted,39.28,Receipt,11
+374,3219,2025-03-17 18:55:00,Not wanted,98.8,Receipt,9
+375,3229,2025-07-10 19:04:00,Not wanted,7.63,Receipt,8
+376,3230,2025-06-16 08:23:00,Not wanted,8.52,Receipt,5
+377,3232,2025-10-26 15:20:00,Damaged item,29.18,Receipt,2
+378,3247,2025-11-10 21:09:00,Quality issue,24.4,Receipt,4
+379,3249,2025-05-12 04:15:00,Damaged item,197.08,Receipt,5
+380,3253,2026-01-02 11:47:00,Damaged item,17.36,Receipt,6
+381,3284,2025-05-15 07:00:00,Damaged item,72.73,Receipt,5
+382,3285,2025-05-06 16:21:00,Damaged item,2.49,Receipt,2
+383,3288,2025-10-26 09:19:00,Quality issue,39.64,Receipt,6
+384,3292,2025-07-12 23:40:00,Wrong item,43.93,Receipt,1
+385,3296,2025-03-25 14:46:00,Quality issue,44.16,No receipt,10
+386,3302,2025-04-15 17:44:00,Damaged item,40.22,Receipt,5
+387,3308,2025-11-04 21:45:00,Quality issue,87.5,Receipt,8
+388,3311,2025-04-24 09:17:00,Not wanted,202.85,Receipt,4
+389,3322,2025-09-10 05:17:00,Damaged item,5.66,No receipt,1
+390,3324,2025-06-11 14:38:00,Quality issue,11.04,Receipt,10
+391,3328,2025-06-08 03:24:00,Other,18.94,Receipt,7
+392,3329,2025-06-03 12:44:00,Quality issue,7.28,Receipt,2
+393,3337,2025-09-17 01:31:00,Not wanted,39.11,Receipt,7
+394,3338,2025-11-10 14:28:00,Wrong item,35.66,Receipt,12
+395,3348,2025-10-31 05:14:00,Quality issue,4.99,Receipt,8
+396,3352,2025-09-04 15:09:00,Wrong item,33.18,Receipt,4
+397,3366,2025-02-12 19:57:00,Other,19.12,Receipt,8
+398,3369,2025-08-26 21:24:00,Missing parts,5.05,Receipt,9
+399,3373,2025-07-23 04:04:00,Quality issue,25.57,No receipt,6
+400,3377,2025-11-21 15:41:00,Quality issue,1.58,Receipt,9
+401,3380,2025-05-16 08:03:00,Quality issue,120.12,No receipt,7
+402,3381,2025-09-06 11:31:00,Damaged item,47.67,Receipt,9
+403,3397,2025-07-06 21:50:00,Not wanted,11.53,Receipt,11
+404,3404,2025-02-09 22:55:00,Damaged item,11.43,Receipt,2
+405,3410,2025-07-27 10:28:00,Wrong item,4.34,Receipt,1
+406,3422,2025-10-14 01:48:00,Wrong item,60.18,Receipt,3
+407,3433,2025-05-12 11:04:00,Wrong item,70.92,Receipt,6
+408,3436,2025-03-28 21:38:00,Wrong item,3.68,Receipt,10
+409,3441,2025-02-12 19:57:00,Other,19.46,Receipt,7
+410,3446,2025-12-21 00:22:00,Damaged item,8.09,Receipt,4
+411,3448,2025-03-25 07:15:00,Wrong item,181.42,Receipt,9
+412,3457,2025-09-15 08:57:00,Not wanted,25.98,Receipt,9
+413,3465,2025-04-13 05:30:00,Other,15.24,Receipt,9
+414,3467,2025-12-16 03:57:00,Wrong item,2.0,Receipt,3
+415,3471,2026-01-16 10:30:00,Wrong item,10.49,Receipt,12
+416,3478,2025-12-15 22:13:00,Other,103.04,Receipt,8
+417,3483,2025-11-01 21:00:00,Wrong item,4.29,Receipt,9
+418,3484,2025-11-28 23:09:00,Not wanted,116.12,Receipt,6
+419,3485,2025-03-05 06:58:00,Damaged item,25.68,Receipt,11
+420,3501,2025-12-05 17:08:00,Damaged item,47.0,No receipt,3
+421,3505,2026-01-15 19:21:00,Damaged item,8.16,Receipt,8
+422,3508,2025-02-20 11:36:00,Not wanted,20.3,Receipt,8
+423,3512,2025-03-06 19:44:00,Not wanted,41.16,Receipt,9
+424,3527,2025-02-28 16:43:00,Damaged item,10.09,Receipt,6
+425,3532,2025-04-06 15:55:00,Damaged item,4.02,Receipt,7
+426,3548,2025-07-12 12:05:00,Not wanted,50.0,Receipt,6
+427,3560,2025-06-20 07:55:00,Quality issue,4.01,Receipt,8
+428,3568,2025-02-21 11:40:00,Quality issue,16.05,Receipt,7
+429,3571,2025-04-23 07:04:00,Wrong item,8.02,Receipt,5
+430,3572,2025-02-17 21:59:00,Not wanted,32.98,No receipt,7
+431,3586,2025-10-07 16:59:00,Other,14.55,Receipt,9
+432,3614,2025-10-08 03:16:00,Not wanted,12.67,Receipt,2
+433,3615,2025-08-29 18:05:00,Other,80.06,Receipt,8
+434,3644,2025-09-27 18:44:00,Not wanted,234.72,Receipt,12
+435,3651,2025-12-26 17:50:00,Other,31.34,Receipt,6
+436,3652,2025-10-24 11:05:00,Wrong item,5.76,Receipt,6
+437,3663,2025-04-02 15:26:00,Wrong item,34.12,Receipt,4
+438,3670,2025-06-05 21:59:00,Quality issue,34.99,Receipt,4
+439,3673,2025-11-15 17:33:00,Quality issue,24.32,Receipt,4
+440,3678,2025-10-28 01:16:00,Damaged item,29.14,Receipt,6
+441,3679,2025-05-06 16:01:00,Quality issue,73.57,Receipt,12
+442,3692,2025-05-17 00:01:00,Damaged item,88.75,Receipt,1
+443,3696,2025-04-17 18:12:00,Not wanted,3.64,Receipt,4
+444,3698,2025-08-22 10:44:00,Not wanted,15.38,Receipt,1
+445,3706,2025-07-19 13:16:00,Wrong item,4.34,Receipt,3
+446,3709,2026-01-08 05:42:00,Damaged item,74.01,Receipt,1
+447,3710,2025-10-25 17:10:00,Wrong item,40.59,Receipt,11
+448,3728,2025-03-10 09:10:00,Damaged item,48.77,Receipt,3
+449,3730,2025-11-02 22:37:00,Damaged item,71.53,Receipt,12
+450,3738,2025-12-03 07:10:00,Wrong item,66.97,Receipt,9
+451,3740,2025-11-10 08:56:00,Wrong item,64.99,Receipt,2
+452,3747,2025-04-12 20:41:00,Quality issue,25.42,Receipt,4
+453,3754,2025-05-28 17:05:00,Damaged item,7.04,Receipt,7
+454,3758,2026-01-11 08:53:00,Wrong item,3.85,Receipt,4
+455,3761,2026-01-24 08:38:00,Not wanted,25.75,Receipt,3
+456,3780,2025-06-20 15:29:00,Quality issue,9.43,Receipt,3
+457,3783,2025-02-28 09:00:00,Quality issue,36.28,Receipt,11
+458,3793,2025-08-27 16:39:00,Quality issue,50.32,No receipt,8
+459,3796,2025-09-22 12:59:00,Not wanted,23.7,Receipt,9
+460,3825,2025-07-28 21:35:00,Not wanted,11.46,Receipt,10
+461,3835,2025-02-25 17:57:00,Wrong item,214.93,Receipt,2
+462,3836,2025-06-26 21:33:00,Wrong item,12.67,Receipt,3
+463,3838,2025-09-16 21:19:00,Damaged item,57.56,Receipt,10
+464,3848,2025-03-17 16:00:00,Wrong item,6.33,Receipt,4
+465,3858,2025-04-19 06:55:00,Missing parts,17.95,Receipt,3
+466,3882,2025-09-01 03:15:00,Damaged item,19.45,Receipt,1
+467,3891,2025-11-04 00:58:00,Wrong item,81.9,Receipt,1
+468,3895,2025-01-30 21:55:00,Wrong item,8.84,Receipt,3
+469,3910,2025-09-20 23:44:00,Wrong item,68.91,Receipt,9
+470,3919,2025-03-12 05:39:00,Wrong item,70.77,Receipt,1
+471,3921,2025-11-16 00:08:00,Not wanted,17.95,No receipt,10
+472,3923,2025-10-06 16:08:00,Damaged item,14.46,Receipt,2
+473,3959,2025-07-31 15:42:00,Not wanted,210.43,Receipt,9
+474,3975,2025-08-26 23:34:00,Quality issue,11.29,Receipt,3
+475,3978,2025-12-08 13:18:00,Quality issue,13.47,Receipt,11
+476,3992,2025-12-30 09:26:00,Damaged item,21.83,Receipt,3
+477,3993,2025-05-21 03:04:00,Not wanted,2.0,Receipt,4
+478,4003,2025-07-27 05:30:00,Other,7.28,Receipt,9
+479,4011,2025-04-21 15:12:00,Damaged item,5.52,Receipt,10
+480,4013,2025-04-13 21:36:00,Missing parts,84.45,Receipt,4
+481,4026,2025-07-29 10:53:00,Damaged item,10.11,No receipt,9
+482,4028,2025-09-09 18:08:00,Not wanted,25.4,Receipt,8
+483,4034,2025-05-21 07:22:00,Wrong item,6.01,Receipt,1
+484,4050,2026-01-15 14:44:00,Not wanted,1.4,Receipt,2
+485,4057,2025-11-06 20:36:00,Quality issue,40.55,Receipt,6
+486,4073,2025-03-31 00:51:00,Damaged item,8.09,Receipt,5
+487,4079,2025-04-30 22:23:00,Not wanted,47.81,Receipt,4
+488,4101,2025-07-22 11:46:00,Damaged item,41.94,Receipt,8
+489,4117,2025-08-09 17:16:00,Other,10.16,Receipt,6
+490,4120,2026-01-21 08:13:00,Not wanted,20.06,Receipt,6
+491,4122,2025-07-11 04:12:00,Wrong item,21.72,Receipt,9
+492,4127,2025-12-07 10:55:00,Not wanted,45.53,Receipt,1
+493,4146,2025-11-23 10:29:00,Missing parts,14.57,Receipt,6
+494,4148,2025-01-30 21:10:00,Other,7.04,No receipt,10
+495,4158,2025-05-17 20:40:00,Quality issue,85.68,Receipt,11
+496,4165,2025-05-27 02:01:00,Damaged item,34.61,Receipt,7
+497,4166,2025-12-11 23:45:00,Not wanted,62.36,Receipt,12
+498,4168,2025-09-04 18:30:00,Missing parts,30.32,Receipt,8
+499,4176,2025-05-12 01:22:00,Not wanted,40.12,Receipt,7
+500,4183,2025-12-16 18:41:00,Missing parts,115.57,Receipt,9
+501,4184,2025-12-13 07:46:00,Not wanted,21.3,Receipt,6
+502,4232,2025-10-02 11:17:00,Not wanted,16.07,Receipt,6
+503,4248,2025-08-27 08:46:00,Not wanted,11.45,No receipt,5
+504,4253,2025-07-03 11:05:00,Damaged item,147.25,Receipt,12
+505,4266,2025-07-23 16:41:00,Not wanted,24.08,Receipt,9
+506,4277,2025-05-04 11:37:00,Wrong item,6.4,Receipt,10
+507,4294,2025-08-17 22:12:00,Missing parts,7.58,Receipt,4
+508,4309,2025-12-25 05:04:00,Damaged item,64.97,No receipt,3
+509,4314,2025-05-30 22:19:00,Damaged item,20.31,Receipt,7
+510,4334,2025-03-29 07:54:00,Other,2.1,Receipt,1
+511,4335,2025-11-04 12:34:00,Damaged item,13.13,No receipt,6
+512,4351,2025-12-08 21:49:00,Damaged item,48.24,Receipt,10
+513,4382,2025-02-12 03:44:00,Quality issue,16.67,Receipt,2
+514,4389,2025-12-01 20:30:00,Damaged item,2.87,Receipt,4
+515,4404,2025-04-28 09:37:00,Wrong item,6.8,No receipt,7
+516,4413,2025-12-12 04:08:00,Quality issue,18.25,Receipt,1
+517,4438,2025-06-12 09:44:00,Damaged item,119.61,Receipt,3
+518,4443,2025-11-28 22:59:00,Damaged item,75.38,No receipt,5
+519,4485,2025-11-06 21:41:00,Wrong item,19.35,Receipt,11
+520,4487,2025-05-04 08:04:00,Missing parts,3.52,No receipt,10
+521,4495,2025-04-07 05:15:00,Quality issue,93.49,Receipt,3
+522,4498,2025-06-20 17:01:00,Other,28.09,No receipt,6
+523,4519,2025-05-24 06:33:00,Damaged item,15.21,Receipt,8
+524,4521,2025-07-11 21:56:00,Quality issue,198.61,Receipt,5
+525,4532,2025-07-12 11:59:00,Quality issue,14.55,No receipt,9
+526,4563,2025-07-29 23:15:00,Damaged item,26.44,Receipt,9
+527,4572,2025-03-24 05:27:00,Wrong item,41.73,Receipt,9
+528,4578,2025-01-04 03:50:00,Damaged item,10.56,Receipt,4
+529,4585,2025-01-12 23:31:00,Missing parts,3.64,Receipt,8
+530,4593,2025-06-23 12:09:00,Missing parts,16.94,Receipt,5
+531,4600,2025-09-03 09:40:00,Damaged item,32.99,Receipt,8
+532,4611,2025-10-13 01:46:00,Damaged item,9.56,Receipt,6
+533,4613,2025-10-03 15:50:00,Other,10.91,No receipt,2
+534,4616,2025-06-29 01:31:00,Not wanted,33.85,No receipt,5
+535,4625,2025-09-21 18:09:00,Missing parts,5.78,Receipt,3
+536,4628,2025-10-08 04:27:00,Not wanted,29.04,Receipt,6
+537,4630,2025-11-19 20:52:00,Quality issue,41.6,Receipt,12
+538,4632,2025-03-01 22:17:00,Wrong item,42.23,Receipt,4
+539,4642,2025-12-24 03:16:00,Quality issue,12.45,Receipt,4
+540,4645,2025-12-02 21:22:00,Wrong item,83.65,Receipt,10
+541,4646,2025-08-24 10:02:00,Damaged item,18.61,No receipt,8
+542,4661,2025-04-15 00:10:00,Damaged item,44.11,Receipt,10
+543,4674,2025-07-02 13:43:00,Quality issue,122.73,Receipt,6
+544,4690,2025-02-28 14:50:00,Wrong item,15.65,Receipt,10
+545,4694,2025-07-15 23:29:00,Not wanted,7.22,Receipt,8
+546,4695,2025-10-12 07:21:00,Other,39.54,Receipt,11
+547,4700,2025-02-11 20:11:00,Wrong item,32.54,Receipt,3
+548,4713,2025-08-16 08:43:00,Missing parts,16.32,Receipt,5
+549,4715,2025-07-21 14:09:00,Damaged item,3.25,Receipt,4
+550,4726,2025-12-07 17:48:00,Not wanted,12.29,Receipt,5
+551,4727,2025-06-16 06:36:00,Not wanted,108.25,No receipt,7
+552,4729,2025-05-11 17:53:00,Damaged item,16.49,Receipt,12
+553,4742,2025-09-28 05:29:00,Wrong item,7.33,Receipt,1
+554,4743,2025-12-26 18:02:00,Wrong item,12.57,Receipt,4
+555,4747,2025-02-03 17:52:00,Not wanted,9.43,Receipt,9
+556,4756,2025-11-12 15:49:00,Damaged item,12.46,Receipt,2
+557,4770,2025-05-28 16:55:00,Wrong item,44.59,Receipt,4
+558,4775,2025-02-17 20:22:00,Not wanted,2.76,Receipt,5
+559,4801,2025-10-14 14:16:00,Not wanted,21.02,Receipt,4
+560,4802,2025-06-10 12:26:00,Wrong item,9.75,Receipt,1
+561,4814,2025-02-08 03:57:00,Not wanted,17.9,Receipt,11
+562,4824,2025-03-02 20:38:00,Missing parts,2.02,Receipt,3
+563,4829,2025-12-29 07:25:00,Quality issue,26.7,Receipt,10
+564,4841,2025-02-17 07:08:00,Not wanted,52.93,Receipt,4
+565,4849,2025-09-04 17:15:00,Wrong item,15.05,Receipt,4
+566,4863,2025-12-26 11:36:00,Not wanted,22.92,Receipt,6
+567,4864,2025-10-27 05:31:00,Damaged item,19.52,Receipt,3
+568,4872,2025-02-16 19:54:00,Quality issue,35.71,Receipt,3
+569,4882,2025-09-17 21:20:00,Wrong item,279.01,Receipt,8
+570,4885,2025-09-16 16:40:00,Not wanted,0.96,Receipt,10
+571,4900,2025-11-22 11:42:00,Wrong item,23.34,Receipt,8
+572,4903,2025-12-11 06:09:00,Not wanted,18.27,No receipt,6
+573,4927,2025-11-01 15:25:00,Missing parts,18.3,Receipt,7
+574,4948,2025-08-22 22:16:00,Not wanted,27.51,Receipt,12
+575,4950,2025-09-14 11:58:00,Quality issue,2.76,Receipt,12
+576,4954,2025-12-19 11:30:00,Not wanted,8.32,Receipt,4
+577,4956,2025-01-29 09:48:00,Missing parts,120.82,Receipt,7
+578,4974,2026-01-17 04:02:00,Damaged item,47.71,Receipt,5
+579,4977,2025-07-22 06:18:00,Quality issue,3.64,Receipt,12
+580,4981,2025-10-24 18:29:00,Other,17.72,Receipt,11
+581,4992,2025-07-28 18:17:00,Wrong item,108.72,Receipt,2
+582,4994,2025-11-04 10:00:00,Other,4.19,Receipt,12
+583,4996,2025-10-05 02:07:00,Damaged item,2.1,Receipt,6
+584,4999,2025-04-20 16:58:00,Not wanted,23.41,Receipt,12
+585,5011,2025-02-06 03:55:00,Not wanted,12.56,No receipt,7
+586,5013,2025-11-12 20:48:00,Wrong item,77.12,Receipt,12
+587,5016,2025-09-21 11:52:00,Wrong item,39.07,Receipt,3
+588,5017,2025-06-15 16:50:00,Quality issue,75.2,Receipt,10
+589,5033,2025-07-24 11:05:00,Quality issue,4.27,Receipt,3
+590,5042,2025-11-27 19:12:00,Not wanted,14.15,Receipt,4
+591,5044,2025-02-19 09:28:00,Other,55.56,Receipt,5
+592,5057,2025-05-27 20:37:00,Other,53.78,Receipt,3
+593,5081,2025-11-23 20:54:00,Damaged item,34.98,No receipt,3
+594,5094,2025-07-19 01:18:00,Not wanted,4.33,Receipt,1
+595,5100,2025-11-10 11:15:00,Not wanted,25.12,Receipt,5
+596,5110,2025-11-14 00:12:00,Damaged item,23.44,No receipt,12
+597,5123,2025-11-20 02:21:00,Not wanted,32.9,No receipt,11
+598,5142,2025-09-21 17:11:00,Damaged item,16.9,No receipt,9
+599,5147,2025-11-27 02:20:00,Not wanted,82.39,Receipt,2
+600,5150,2025-03-10 22:46:00,Quality issue,34.92,Receipt,6
+601,5152,2025-06-03 22:52:00,Damaged item,16.9,Receipt,9
+602,5162,2025-11-19 11:41:00,Damaged item,37.9,Receipt,11
+603,5165,2025-07-01 13:52:00,Wrong item,48.72,Receipt,11
+604,5167,2025-05-21 13:13:00,Not wanted,52.53,Receipt,10
+605,5181,2025-08-29 10:12:00,Not wanted,19.29,Receipt,5
+606,5203,2025-12-22 12:06:00,Quality issue,27.83,Receipt,8
+607,5219,2025-05-04 09:41:00,Damaged item,17.98,No receipt,8
+608,5225,2025-04-24 14:35:00,Not wanted,19.02,Receipt,2
+609,5227,2025-12-16 19:13:00,Not wanted,29.46,Receipt,5
+610,5228,2025-04-12 14:24:00,Not wanted,7.87,No receipt,3
+611,5230,2025-07-02 04:30:00,Not wanted,37.52,Receipt,3
+612,5231,2025-03-29 11:21:00,Not wanted,19.59,Receipt,10
+613,5232,2025-07-12 12:05:00,Not wanted,50.34,Receipt,10
+614,5248,2025-10-07 21:58:00,Not wanted,55.86,Receipt,5
+615,5252,2025-08-29 20:17:00,Damaged item,8.99,Receipt,5
+616,5255,2025-04-22 19:38:00,Wrong item,65.56,Receipt,6
+617,5271,2025-05-20 06:49:00,Wrong item,1.95,Receipt,1
+618,5274,2025-11-07 23:47:00,Not wanted,42.9,Receipt,8
+619,5281,2025-07-26 16:02:00,Damaged item,23.94,Receipt,11
+620,5284,2025-11-25 16:04:00,Wrong item,45.36,Receipt,7
+621,5298,2025-11-04 23:09:00,Other,77.43,Receipt,6
+622,5301,2025-11-29 01:24:00,Quality issue,28.63,Receipt,4
+623,5302,2025-03-23 23:00:00,Quality issue,128.01,Receipt,3
+624,5314,2025-05-04 21:11:00,Not wanted,60.26,No receipt,3
+625,5330,2025-12-07 07:51:00,Missing parts,61.84,Receipt,6
+626,5339,2025-09-29 06:51:00,Not wanted,6.99,Receipt,7
+627,5346,2025-10-31 07:10:00,Not wanted,57.09,Receipt,6
+628,5351,2025-11-10 08:45:00,Wrong item,14.37,Receipt,9
+629,5372,2025-02-19 23:22:00,Not wanted,67.24,No receipt,7
+630,5375,2025-01-17 10:19:00,Other,90.02,Receipt,2
+631,5388,2025-01-13 08:50:00,Missing parts,26.56,Receipt,4
+632,5400,2025-07-18 10:31:00,Missing parts,25.14,Receipt,7
+633,5404,2026-01-20 20:09:00,Damaged item,26.92,Receipt,12
+634,5406,2025-02-24 21:37:00,Not wanted,35.23,Receipt,12
+635,5408,2025-04-02 05:02:00,Missing parts,54.34,Receipt,6
+636,5414,2025-04-09 07:45:00,Damaged item,41.89,Receipt,1
+637,5417,2025-12-22 19:41:00,Missing parts,47.53,Receipt,7
+638,5421,2025-06-16 06:11:00,Wrong item,5.97,Receipt,5
+639,5434,2025-09-15 04:22:00,Quality issue,24.39,Receipt,4
+640,5437,2025-07-18 01:01:00,Damaged item,21.26,Receipt,7
+641,5439,2025-07-03 07:09:00,Quality issue,22.3,Receipt,3
+642,5440,2025-09-16 08:10:00,Other,7.7,Receipt,11
+643,5450,2025-10-14 17:49:00,Not wanted,147.92,Receipt,1
+644,5452,2025-10-10 07:11:00,Quality issue,5.46,Receipt,1
+645,5456,2025-01-11 05:03:00,Damaged item,18.88,No receipt,10
+646,5461,2025-05-28 19:14:00,Wrong item,139.64,Receipt,3
+647,5467,2026-01-21 23:27:00,Quality issue,221.94,Receipt,7
+648,5484,2025-05-26 23:21:00,Wrong item,18.47,Receipt,12
+649,5488,2025-04-21 04:16:00,Quality issue,10.85,Receipt,3
+650,5495,2025-03-31 08:35:00,Not wanted,6.71,Receipt,11
+651,5497,2026-01-07 22:20:00,Damaged item,40.3,Receipt,4
+652,5499,2025-02-22 16:25:00,Not wanted,90.64,Receipt,6
+653,5511,2025-04-07 21:14:00,Damaged item,10.04,Receipt,7
+654,5516,2025-11-06 09:19:00,Missing parts,30.84,No receipt,2
+655,5530,2025-08-10 16:51:00,Wrong item,9.78,Receipt,5
+656,5544,2025-09-07 11:34:00,Quality issue,38.51,Receipt,7
+657,5545,2025-05-22 20:37:00,Missing parts,51.15,Receipt,12
+658,5558,2025-10-06 20:15:00,Damaged item,51.84,Receipt,6
+659,5586,2025-07-10 13:14:00,Wrong item,42.95,Receipt,12
+660,5590,2025-08-29 09:08:00,Wrong item,9.39,Receipt,12
+661,5596,2025-07-12 05:03:00,Wrong item,40.73,Receipt,8
+662,5602,2025-06-30 15:22:00,Wrong item,41.52,Receipt,3
+663,5608,2026-01-12 16:30:00,Wrong item,43.94,Receipt,4
+664,5616,2025-01-31 12:04:00,Wrong item,47.72,Receipt,10
+665,5618,2025-11-03 12:24:00,Quality issue,43.82,Receipt,1
+666,5628,2025-11-26 16:45:00,Other,83.14,Receipt,3
+667,5637,2025-08-30 16:48:00,Quality issue,67.82,Receipt,6
+668,5647,2025-01-04 05:17:00,Not wanted,28.63,Receipt,9
+669,5658,2025-10-09 13:51:00,Other,83.14,Receipt,7
+670,5662,2025-12-20 20:32:00,Damaged item,1.42,Receipt,12
+671,5664,2025-11-13 09:59:00,Missing parts,12.67,Receipt,11
+672,5692,2025-04-05 15:32:00,Not wanted,37.41,Receipt,3
+673,5715,2025-06-02 02:35:00,Wrong item,23.77,Receipt,8
+674,5728,2025-02-16 10:01:00,Damaged item,36.05,No receipt,6
+675,5748,2025-11-22 18:51:00,Quality issue,4.88,Receipt,5
+676,5756,2025-11-26 14:10:00,Damaged item,35.23,Receipt,10
+677,5762,2025-11-10 23:14:00,Quality issue,13.79,Receipt,5
+678,5767,2025-10-01 04:16:00,Quality issue,11.03,Receipt,9
+679,5770,2025-08-07 23:02:00,Not wanted,107.26,Receipt,8
+680,5778,2026-01-21 22:49:00,Wrong item,12.37,Receipt,2
+681,5780,2025-12-21 00:59:00,Wrong item,21.72,Receipt,7
+682,5782,2025-04-08 16:23:00,Not wanted,16.21,Receipt,9
+683,5798,2025-10-09 11:34:00,Not wanted,126.13,Receipt,9
+684,5839,2025-02-20 13:26:00,Not wanted,4.54,Receipt,5
+685,5861,2026-01-18 17:55:00,Damaged item,62.55,Receipt,1
+686,5872,2025-03-07 00:27:00,Quality issue,48.68,Receipt,8
+687,5878,2025-01-14 04:49:00,Other,42.38,Receipt,11
+688,5891,2026-01-11 14:38:00,Damaged item,38.32,Receipt,9
+689,5892,2025-08-14 08:15:00,Wrong item,7.46,Receipt,11
+690,5895,2025-09-01 05:19:00,Missing parts,11.71,Receipt,6
+691,5899,2025-03-28 07:43:00,Not wanted,17.97,Receipt,6
+692,5902,2025-09-26 08:23:00,Wrong item,7.68,No receipt,7
+693,5937,2025-12-22 22:23:00,Quality issue,27.43,Receipt,5
+694,5948,2025-10-09 08:45:00,Damaged item,62.32,Receipt,12
+695,5957,2025-04-17 02:50:00,Wrong item,22.3,No receipt,2
+696,5960,2025-12-06 22:30:00,Other,7.41,No receipt,9
+697,5961,2025-10-08 07:01:00,Quality issue,8.6,Receipt,12
+698,5964,2026-01-09 20:47:00,Wrong item,52.46,Receipt,8
+699,5967,2025-03-30 17:17:00,Damaged item,24.45,No receipt,7
+700,5972,2025-05-31 05:29:00,Quality issue,2.53,Receipt,1
+701,5990,2025-09-09 20:18:00,Wrong item,24.29,Receipt,4
+702,6002,2026-01-12 02:52:00,Quality issue,172.63,Receipt,4
+703,6010,2025-12-20 05:31:00,Wrong item,13.7,Receipt,11
+704,6018,2025-07-23 20:15:00,Damaged item,31.18,Receipt,5
+705,6019,2025-12-30 13:23:00,Other,95.62,Receipt,8
+706,6020,2025-10-10 23:42:00,Not wanted,8.02,Receipt,4
+707,6029,2025-07-10 14:23:00,Not wanted,113.31,Receipt,2
+708,6037,2025-06-05 21:36:00,Other,52.93,Receipt,11
+709,6060,2025-07-16 02:43:00,Not wanted,22.86,Receipt,11
+710,6063,2025-02-28 20:07:00,Wrong item,19.01,Receipt,9
+711,6085,2026-01-26 09:19:00,Missing parts,67.39,Receipt,7
+712,6087,2025-06-18 14:39:00,Not wanted,11.31,Receipt,8
+713,6089,2025-07-12 14:47:00,Missing parts,15.76,Receipt,10
+714,6105,2025-11-04 15:26:00,Quality issue,129.49,No receipt,4
+715,6107,2025-01-27 18:30:00,Other,1.25,Receipt,3
+716,6112,2025-09-08 18:41:00,Missing parts,1.4,Receipt,7
+717,6114,2025-08-11 19:23:00,Quality issue,10.74,Receipt,7
+718,6117,2025-09-23 16:03:00,Damaged item,13.02,Receipt,5
+719,6137,2025-03-20 03:56:00,Not wanted,1.08,Receipt,1
+720,6152,2026-01-02 07:56:00,Wrong item,108.06,Receipt,6
+721,6155,2025-12-17 18:47:00,Damaged item,49.88,Receipt,12
+722,6175,2025-06-19 00:53:00,Not wanted,28.07,No receipt,4
+723,6180,2026-01-18 13:42:00,Not wanted,8.79,Receipt,4
+724,6183,2025-09-26 18:22:00,Wrong item,24.46,Receipt,9
+725,6185,2025-01-29 06:31:00,Missing parts,44.07,Receipt,9
+726,6200,2025-08-01 22:01:00,Wrong item,10.3,Receipt,3
+727,6206,2025-07-12 11:51:00,Missing parts,61.38,Receipt,5
+728,6228,2025-11-17 19:53:00,Missing parts,100.56,Receipt,12
+729,6232,2025-08-31 12:48:00,Quality issue,17.12,Receipt,10
+730,6235,2025-02-11 13:37:00,Wrong item,5.31,Receipt,6
+731,6239,2025-06-16 20:38:00,Wrong item,15.78,Receipt,6
+732,6241,2026-01-07 05:12:00,Wrong item,22.66,Receipt,5
+733,6243,2025-09-24 20:06:00,Not wanted,0.96,Receipt,3
+734,6254,2025-12-22 05:53:00,Quality issue,84.03,Receipt,7
+735,6271,2025-11-13 11:00:00,Damaged item,11.51,Receipt,5
+736,6285,2025-02-05 17:43:00,Wrong item,76.57,No receipt,4
+737,6298,2025-07-07 16:32:00,Quality issue,1.4,Receipt,1
+738,6308,2025-12-17 13:37:00,Not wanted,13.71,Receipt,11
+739,6315,2025-05-14 05:02:00,Not wanted,13.85,Receipt,12
+740,6326,2025-10-07 15:50:00,Quality issue,5.82,Receipt,9
+741,6358,2026-01-04 02:31:00,Wrong item,15.45,Receipt,11
+742,6360,2025-09-13 18:47:00,Not wanted,38.56,Receipt,9
+743,6362,2025-11-11 18:00:00,Not wanted,3.4,Receipt,5
+744,6365,2026-01-12 01:56:00,Other,16.86,Receipt,10
+745,6367,2025-12-16 20:28:00,Wrong item,112.24,Receipt,7
+746,6378,2025-08-25 21:14:00,Wrong item,6.2,Receipt,4
+747,6381,2025-03-28 20:30:00,Quality issue,100.43,Receipt,5
+748,6390,2025-12-09 18:19:00,Wrong item,5.64,Receipt,3
+749,6409,2025-10-01 22:09:00,Quality issue,21.25,Receipt,10
+750,6420,2025-06-16 18:03:00,Other,5.42,Receipt,6
+751,6422,2026-01-23 16:09:00,Quality issue,39.34,Receipt,7
+752,6423,2025-11-22 21:57:00,Not wanted,30.75,Receipt,9
+753,6425,2025-12-19 14:19:00,Not wanted,5.97,Receipt,9
+754,6427,2025-03-24 05:14:00,Wrong item,32.61,Receipt,11
+755,6438,2025-09-15 13:04:00,Damaged item,51.19,Receipt,1
+756,6448,2025-03-11 06:57:00,Damaged item,34.25,Receipt,12
+757,6450,2025-12-11 08:03:00,Damaged item,11.31,Receipt,10
+758,6457,2025-03-15 03:17:00,Other,15.38,Receipt,10
+759,6465,2025-04-15 11:35:00,Missing parts,34.47,Receipt,10
+760,6469,2026-01-02 16:01:00,Quality issue,60.63,Receipt,4
+761,6476,2025-03-27 15:01:00,Other,4.83,Receipt,2
+762,6480,2025-06-05 12:24:00,Missing parts,1.52,No receipt,3
+763,6486,2025-02-16 02:24:00,Wrong item,56.9,Receipt,12
+764,6492,2025-10-18 03:43:00,Damaged item,6.06,No receipt,4
+765,6495,2025-12-12 08:10:00,Missing parts,40.78,Receipt,1
+766,6504,2025-11-04 05:50:00,Other,8.2,Receipt,12
+767,6510,2025-10-29 04:10:00,Wrong item,8.31,Receipt,7
+768,6515,2025-06-04 01:49:00,Quality issue,8.87,Receipt,9
+769,6523,2025-07-14 05:49:00,Not wanted,11.03,Receipt,6
+770,6542,2026-01-26 23:51:00,Not wanted,53.88,Receipt,12
+771,6543,2025-06-16 23:41:00,Quality issue,40.4,Receipt,11
+772,6558,2025-12-24 22:14:00,Damaged item,94.81,Receipt,4
+773,6566,2025-06-02 00:29:00,Not wanted,17.06,Receipt,7
+774,6576,2025-06-28 09:00:00,Wrong item,8.73,Receipt,10
+775,6585,2025-12-21 02:52:00,Not wanted,29.46,No receipt,8
+776,6612,2025-01-22 21:50:00,Other,12.57,Receipt,10
+777,6629,2025-03-21 00:56:00,Not wanted,91.38,Receipt,9
+778,6645,2025-05-15 23:21:00,Not wanted,76.45,Receipt,11
+779,6654,2025-04-16 10:04:00,Not wanted,41.8,Receipt,1
+780,6661,2025-05-11 05:03:00,Damaged item,176.15,No receipt,8
+781,6679,2025-06-17 12:54:00,Wrong item,6.07,Receipt,5
+782,6680,2025-03-23 04:35:00,Wrong item,79.87,Receipt,7
+783,6689,2025-09-09 11:21:00,Missing parts,11.21,Receipt,10
+784,6691,2025-03-14 10:45:00,Damaged item,65.05,Receipt,12
+785,6695,2025-09-29 14:19:00,Quality issue,160.88,Receipt,7
+786,6699,2025-06-25 14:02:00,Damaged item,139.69,Receipt,5
+787,6708,2025-05-20 02:17:00,Wrong item,89.37,Receipt,11
+788,6729,2025-12-11 02:16:00,Not wanted,1.62,Receipt,4
+789,6734,2025-07-24 20:01:00,Wrong item,90.96,Receipt,6
+790,6737,2025-09-12 02:11:00,Wrong item,9.23,Receipt,8
+791,6738,2026-01-12 19:16:00,Not wanted,92.47,No receipt,4
+792,6743,2025-04-17 20:55:00,Missing parts,77.97,Receipt,8
+793,6758,2025-11-27 22:23:00,Damaged item,28.16,No receipt,5
+794,6768,2026-01-06 08:14:00,Wrong item,61.13,Receipt,10
+795,6775,2025-11-07 01:07:00,Missing parts,160.45,No receipt,9
+796,6790,2025-10-29 10:53:00,Quality issue,13.32,No receipt,3
+797,6794,2025-07-29 03:44:00,Wrong item,226.17,Receipt,7
+798,6797,2025-09-30 07:37:00,Quality issue,24.66,Receipt,12
+799,6800,2025-07-19 11:41:00,Not wanted,13.8,Receipt,11
+800,6807,2025-02-02 04:02:00,Not wanted,101.61,Receipt,7
+801,6827,2025-07-22 04:01:00,Missing parts,31.27,Receipt,1
+802,6871,2025-10-06 20:37:00,Wrong item,82.88,Receipt,3
+803,6874,2025-10-13 05:44:00,Damaged item,34.72,Receipt,9
+804,6882,2025-04-04 13:45:00,Not wanted,18.24,Receipt,3
+805,6893,2025-08-07 02:17:00,Wrong item,6.5,Receipt,5
+806,6899,2025-07-14 22:29:00,Quality issue,25.36,Receipt,9
+807,6907,2025-05-01 08:21:00,Damaged item,37.84,No receipt,8
+808,6911,2025-12-28 10:47:00,Not wanted,45.56,Receipt,8
+809,6918,2025-10-04 18:06:00,Wrong item,25.52,Receipt,2
+810,6932,2025-08-24 22:43:00,Wrong item,46.07,Receipt,12
+811,6938,2025-10-12 02:00:00,Wrong item,2.87,Receipt,11
+812,6946,2025-10-04 02:10:00,Quality issue,8.09,Receipt,1
+813,6950,2025-05-19 00:49:00,Quality issue,46.34,Receipt,9
+814,6953,2025-04-09 06:03:00,Missing parts,3.64,Receipt,8
+815,6955,2025-08-02 04:24:00,Damaged item,13.23,Receipt,5
+816,6965,2025-08-15 04:32:00,Damaged item,53.66,Receipt,7
+817,6967,2025-12-03 13:56:00,Other,7.7,Receipt,3
+818,6971,2025-03-07 10:34:00,Damaged item,39.76,Receipt,1
+819,6980,2025-05-18 10:12:00,Missing parts,4.32,Receipt,4
+820,6985,2025-11-05 19:48:00,Quality issue,32.34,Receipt,11
+821,6994,2025-12-15 17:06:00,Other,16.24,Receipt,3
+822,6995,2025-11-06 04:08:00,Not wanted,10.35,Receipt,3
+823,6997,2025-07-29 18:05:00,Damaged item,30.85,Receipt,10
+824,6999,2025-01-20 13:37:00,Wrong item,100.1,Receipt,5
+825,7001,2025-09-04 00:36:00,Not wanted,5.1,Receipt,3
+826,7006,2025-10-05 17:31:00,Damaged item,6.53,Receipt,3
+827,7021,2025-03-27 23:40:00,Other,118.85,Receipt,11
+828,7026,2025-09-18 18:36:00,Damaged item,62.7,No receipt,4
+829,7032,2025-04-28 08:50:00,Missing parts,95.73,Receipt,6
+830,7035,2025-08-11 03:43:00,Wrong item,110.31,Receipt,4
+831,7077,2025-12-14 04:58:00,Wrong item,44.4,Receipt,10
+832,7082,2025-10-20 08:25:00,Wrong item,39.25,Receipt,6
+833,7093,2025-06-25 14:02:00,Quality issue,36.55,Receipt,7
+834,7096,2025-04-27 19:04:00,Wrong item,81.52,No receipt,5
+835,7109,2025-07-18 00:55:00,Damaged item,66.2,Receipt,4
+836,7128,2025-06-20 19:37:00,Quality issue,14.46,Receipt,10
+837,7130,2025-10-11 07:56:00,Missing parts,6.29,Receipt,4
+838,7133,2025-10-21 14:17:00,Quality issue,53.2,No receipt,11
+839,7139,2025-08-27 12:16:00,Missing parts,16.04,Receipt,12
+840,7140,2025-11-27 16:05:00,Damaged item,7.54,Receipt,6
+841,7157,2025-12-04 12:41:00,Missing parts,11.39,Receipt,1
+842,7159,2025-02-03 03:41:00,Quality issue,14.02,No receipt,2
+843,7164,2025-01-12 21:43:00,Not wanted,4.71,Receipt,8
+844,7167,2025-08-09 07:08:00,Quality issue,39.47,Receipt,7
+845,7175,2025-07-05 04:25:00,Quality issue,16.43,Receipt,4
+846,7176,2025-07-18 06:44:00,Wrong item,30.89,Receipt,10
+847,7188,2025-05-05 15:53:00,Other,28.33,Receipt,11
+848,7217,2025-06-15 04:18:00,Wrong item,71.15,Receipt,12
+849,7218,2025-02-18 20:32:00,Quality issue,3.64,Receipt,5
+850,7220,2025-02-12 21:42:00,Not wanted,8.89,Receipt,3
+851,7237,2025-04-08 06:24:00,Not wanted,6.71,Receipt,1
+852,7244,2025-12-15 01:38:00,Wrong item,9.27,Receipt,7
+853,7251,2025-06-18 13:18:00,Not wanted,18.52,Receipt,12
+854,7266,2025-06-03 18:21:00,Wrong item,38.1,Receipt,1
+855,7268,2026-01-12 15:32:00,Not wanted,31.99,Receipt,9
+856,7276,2025-06-12 18:46:00,Other,3.91,Receipt,12
+857,7285,2025-11-03 19:58:00,Other,5.8,Receipt,7
+858,7291,2025-12-31 12:56:00,Wrong item,26.29,No receipt,10
+859,7301,2025-09-30 13:55:00,Quality issue,46.45,Receipt,8
+860,7307,2025-06-11 05:56:00,Damaged item,98.77,Receipt,6
+861,7314,2025-06-10 06:08:00,Missing parts,22.28,Receipt,1
+862,7319,2025-11-03 00:54:00,Damaged item,55.9,Receipt,8
+863,7321,2025-09-17 00:13:00,Quality issue,28.37,Receipt,1
+864,7331,2025-10-23 17:01:00,Missing parts,103.54,Receipt,12
+865,7358,2025-12-07 02:15:00,Missing parts,23.42,Receipt,7
+866,7369,2025-01-29 09:58:00,Quality issue,10.6,Receipt,7
+867,7370,2025-11-28 10:46:00,Not wanted,128.56,Receipt,11
+868,7373,2025-03-13 07:43:00,Other,39.3,Receipt,8
+869,7374,2025-09-06 01:43:00,Wrong item,100.78,Receipt,10
+870,7386,2025-06-02 19:44:00,Wrong item,59.72,Receipt,8
+871,7403,2026-01-04 07:49:00,Damaged item,95.79,Receipt,8
+872,7423,2025-04-08 12:56:00,Damaged item,15.03,Receipt,4
+873,7426,2025-10-17 00:43:00,Damaged item,62.36,Receipt,10
+874,7434,2025-10-05 03:31:00,Damaged item,23.36,Receipt,10
+875,7440,2025-11-08 06:15:00,Wrong item,21.95,Receipt,12
+876,7445,2025-11-06 21:15:00,Damaged item,20.22,Receipt,12
+877,7449,2025-04-26 05:38:00,Wrong item,46.12,Receipt,3
+878,7457,2025-09-07 09:10:00,Damaged item,20.11,Receipt,9
+879,7459,2025-09-24 04:18:00,Quality issue,26.54,Receipt,12
+880,7464,2025-09-05 06:06:00,Quality issue,16.07,Receipt,5
+881,7465,2025-09-14 12:08:00,Quality issue,24.74,Receipt,12
+882,7471,2025-05-27 06:05:00,Damaged item,36.56,Receipt,9
+883,7472,2025-01-18 20:19:00,Not wanted,108.69,No receipt,5
+884,7473,2025-03-27 09:56:00,Wrong item,357.12,Receipt,7
+885,7478,2025-11-21 03:16:00,Quality issue,10.6,Receipt,5
+886,7481,2025-09-19 15:36:00,Quality issue,16.29,Receipt,10
+887,7483,2025-02-19 01:38:00,Damaged item,7.82,Receipt,6
+888,7487,2025-02-03 11:11:00,Damaged item,14.08,Receipt,5
+889,7492,2025-07-12 09:00:00,Wrong item,52.81,Receipt,5
+890,7494,2025-06-13 02:02:00,Damaged item,44.0,Receipt,8
+891,7503,2025-06-28 05:06:00,Not wanted,62.36,Receipt,1
+892,7508,2025-10-31 07:25:00,Not wanted,30.24,Receipt,10
+893,7541,2025-10-30 12:35:00,Quality issue,71.65,Receipt,9
+894,7587,2025-10-22 20:03:00,Damaged item,14.75,Receipt,5
+895,7591,2025-09-05 06:20:00,Damaged item,53.38,Receipt,7
+896,7600,2025-05-03 09:59:00,Damaged item,5.49,Receipt,12
+897,7614,2025-06-14 11:56:00,Quality issue,15.1,Receipt,2
+898,7615,2025-06-20 23:29:00,Not wanted,20.86,No receipt,10
+899,7618,2026-01-17 06:16:00,Not wanted,26.49,Receipt,1
+900,7620,2025-03-13 05:27:00,Damaged item,157.44,Receipt,9
+901,7625,2025-06-15 05:10:00,Not wanted,21.72,Receipt,11
+902,7635,2025-11-19 08:57:00,Missing parts,15.94,Receipt,10
+903,7647,2025-12-29 07:08:00,Other,15.71,Receipt,3
+904,7650,2025-02-26 23:04:00,Quality issue,25.64,Receipt,10
+905,7660,2025-10-14 09:28:00,Quality issue,142.19,Receipt,1
+906,7674,2025-12-13 20:10:00,Quality issue,19.84,Receipt,12
+907,7677,2026-01-07 21:43:00,Other,129.77,Receipt,2
+908,7679,2025-03-01 07:56:00,Quality issue,36.84,Receipt,11
+909,7685,2025-07-08 18:41:00,Damaged item,107.51,Receipt,11
+910,7690,2025-07-09 06:28:00,Quality issue,14.94,Receipt,5
+911,7727,2025-12-28 15:22:00,Damaged item,6.07,Receipt,7
+912,7728,2025-12-18 08:54:00,Wrong item,73.46,Receipt,1
+913,7730,2025-12-13 19:28:00,Wrong item,22.03,Receipt,11
+914,7731,2025-10-10 12:30:00,Damaged item,19.31,Receipt,10
+915,7734,2026-01-22 23:00:00,Damaged item,7.28,No receipt,3
+916,7739,2025-10-30 07:08:00,Not wanted,21.67,Receipt,5
+917,7763,2025-03-18 19:50:00,Wrong item,111.86,Receipt,1
+918,7768,2026-01-18 13:28:00,Quality issue,11.71,Receipt,11
+919,7776,2025-03-31 16:53:00,Damaged item,9.94,Receipt,11
+920,7785,2025-08-22 04:32:00,Damaged item,18.52,Receipt,8
+921,7786,2025-10-28 15:02:00,Quality issue,24.95,Receipt,2
+922,7788,2025-12-03 09:19:00,Not wanted,6.06,Receipt,12
+923,7803,2025-12-09 00:58:00,Damaged item,47.17,Receipt,5
+924,7805,2025-08-17 10:44:00,Damaged item,31.52,No receipt,11
+925,7811,2025-05-19 01:30:00,Quality issue,16.67,Receipt,7
+926,7817,2025-02-27 20:10:00,Damaged item,100.84,Receipt,11
+927,7828,2025-05-06 12:41:00,Quality issue,28.3,Receipt,2
+928,7829,2025-09-19 09:28:00,Quality issue,8.7,Receipt,4
+929,7867,2026-01-07 03:01:00,Quality issue,6.03,Receipt,12
+930,7881,2025-03-11 15:43:00,Damaged item,132.73,No receipt,9
+931,7898,2025-09-05 01:24:00,Wrong item,16.73,Receipt,8
+932,7913,2025-10-11 15:37:00,Wrong item,35.67,Receipt,2
+933,7916,2025-05-16 15:35:00,Damaged item,1.05,Receipt,7
+934,7936,2025-03-17 09:41:00,Not wanted,65.41,Receipt,11
+935,7939,2025-05-01 06:09:00,Quality issue,1.43,Receipt,5
+936,7952,2025-11-22 17:56:00,Not wanted,180.27,No receipt,7
+937,7958,2025-06-01 09:59:00,Wrong item,41.57,No receipt,3
+938,7959,2025-05-04 05:56:00,Wrong item,16.24,Receipt,5
+939,7978,2025-02-26 15:38:00,Damaged item,28.21,No receipt,1
+940,7980,2025-03-15 06:28:00,Damaged item,40.31,Receipt,12
+941,7987,2025-09-24 20:04:00,Damaged item,39.34,Receipt,5
+942,7993,2025-12-18 19:11:00,Not wanted,17.58,Receipt,1
+943,8015,2025-07-25 14:47:00,Damaged item,69.23,Receipt,10
+944,8024,2025-12-29 15:39:00,Missing parts,5.47,Receipt,10
+945,8028,2026-01-13 21:24:00,Wrong item,8.02,Receipt,4
+946,8040,2025-04-15 07:27:00,Damaged item,69.79,Receipt,12
+947,8049,2025-10-15 15:17:00,Damaged item,4.01,Receipt,7
+948,8058,2025-10-20 05:35:00,Not wanted,33.05,Receipt,11
+949,8065,2025-01-21 07:10:00,Damaged item,93.11,Receipt,10
+950,8087,2025-05-23 22:02:00,Damaged item,7.27,Receipt,8
+951,8090,2025-03-07 07:57:00,Other,38.74,Receipt,5
+952,8093,2025-06-29 07:08:00,Not wanted,63.67,Receipt,5
+953,8096,2025-08-25 05:09:00,Not wanted,62.66,Receipt,8
+954,8100,2025-04-06 22:05:00,Quality issue,4.55,Receipt,9
+955,8108,2025-08-25 06:20:00,Not wanted,42.46,Receipt,6
+956,8111,2025-03-11 06:20:00,Quality issue,12.15,Receipt,5
+957,8124,2025-12-11 00:54:00,Wrong item,38.37,Receipt,4
+958,8145,2025-11-24 11:32:00,Missing parts,50.56,Receipt,10
+959,8178,2025-10-24 09:47:00,Not wanted,9.93,Receipt,10
+960,8179,2025-11-26 19:15:00,Damaged item,23.42,Receipt,3
+961,8185,2025-04-04 05:42:00,Missing parts,53.56,Receipt,1
+962,8187,2025-11-07 17:23:00,Damaged item,52.46,Receipt,9
+963,8190,2025-05-01 15:03:00,Not wanted,127.66,No receipt,6
+964,8193,2025-11-10 23:57:00,Not wanted,12.03,Receipt,3
+965,8201,2025-07-12 17:58:00,Quality issue,81.49,Receipt,6
+966,8206,2025-12-09 09:20:00,Not wanted,5.23,Receipt,7
+967,8210,2025-05-02 13:27:00,Not wanted,11.1,Receipt,9
+968,8212,2025-10-20 00:54:00,Wrong item,32.42,Receipt,5
+969,8222,2025-03-07 01:58:00,Damaged item,89.12,Receipt,11
+970,8234,2025-03-07 10:47:00,Quality issue,89.26,Receipt,3
+971,8265,2026-01-10 11:45:00,Not wanted,30.6,Receipt,6
+972,8266,2025-10-23 11:38:00,Damaged item,28.03,Receipt,12
+973,8269,2026-01-14 03:02:00,Not wanted,11.31,Receipt,11
+974,8288,2025-08-06 19:58:00,Missing parts,101.86,Receipt,6
+975,8289,2025-10-09 23:10:00,Quality issue,5.35,Receipt,5
+976,8294,2025-06-21 21:55:00,Damaged item,3.25,Receipt,6
+977,8300,2026-01-12 12:02:00,Damaged item,31.18,Receipt,10
+978,8302,2025-12-31 17:46:00,Missing parts,22.96,Receipt,10
+979,8308,2025-11-04 15:30:00,Not wanted,17.59,No receipt,11
+980,8312,2025-10-24 06:16:00,Quality issue,40.64,Receipt,5
+981,8323,2025-03-10 18:23:00,Not wanted,35.96,Receipt,7
+982,8337,2025-09-02 12:34:00,Wrong item,2.54,Receipt,12
+983,8340,2025-05-23 17:59:00,Not wanted,57.95,Receipt,10
+984,8349,2025-06-13 09:33:00,Quality issue,77.45,Receipt,4
+985,8350,2025-07-28 06:52:00,Damaged item,10.88,Receipt,4
+986,8355,2025-10-12 03:36:00,Quality issue,49.59,Receipt,1
+987,8356,2025-05-21 00:18:00,Wrong item,86.18,Receipt,4
+988,8360,2025-10-08 16:24:00,Wrong item,92.22,Receipt,12
+989,8376,2025-04-09 06:54:00,Missing parts,14.97,Receipt,4
+990,8385,2025-03-03 01:24:00,Wrong item,6.69,Receipt,2
+991,8386,2025-06-17 03:16:00,Not wanted,13.79,Receipt,4
+992,8388,2025-09-19 09:18:00,Not wanted,8.68,Receipt,10
+993,8392,2025-09-13 08:12:00,Not wanted,44.51,Receipt,6
+994,8409,2025-11-05 10:46:00,Quality issue,76.24,Receipt,5
+995,8413,2025-12-09 06:35:00,Not wanted,47.35,Receipt,2
+996,8422,2026-01-15 12:00:00,Missing parts,7.33,Receipt,6
+997,8434,2025-02-05 03:18:00,Other,12.49,Receipt,9
+998,8451,2025-02-09 21:24:00,Not wanted,31.58,Receipt,9
+999,8454,2026-01-09 10:49:00,Damaged item,83.42,Receipt,7
+1000,8457,2025-11-25 14:57:00,Damaged item,44.29,Receipt,12
+1001,8462,2025-06-30 13:48:00,Not wanted,13.62,Receipt,6
+1002,8464,2026-01-08 09:18:00,Not wanted,33.95,Receipt,3
+1003,8485,2025-06-06 17:17:00,Wrong item,15.34,Receipt,6
+1004,8488,2025-10-16 01:12:00,Not wanted,18.92,Receipt,11
+1005,8491,2025-06-15 12:34:00,Quality issue,85.51,No receipt,2
+1006,8504,2025-07-02 04:59:00,Damaged item,41.92,Receipt,11
+1007,8506,2025-04-30 08:51:00,Wrong item,1.05,Receipt,5
+1008,8508,2025-06-03 22:04:00,Wrong item,112.79,Receipt,1
+1009,8514,2025-07-14 13:37:00,Not wanted,27.32,Receipt,6
+1010,8524,2025-01-29 17:54:00,Not wanted,12.44,Receipt,1
+1011,8531,2025-12-17 05:09:00,Damaged item,30.23,Receipt,8
+1012,8536,2025-02-02 20:46:00,Not wanted,54.17,Receipt,9
+1013,8541,2025-01-18 00:43:00,Not wanted,4.13,Receipt,10
+1014,8550,2025-09-25 16:48:00,Not wanted,8.14,Receipt,8
+1015,8566,2025-05-30 08:33:00,Missing parts,18.26,Receipt,4
+1016,8567,2025-02-06 13:42:00,Wrong item,93.18,Receipt,8
+1017,8571,2025-12-09 04:55:00,Quality issue,1.52,Receipt,8
+1018,8576,2026-01-03 08:10:00,Wrong item,17.32,Receipt,4
+1019,8587,2025-07-30 18:13:00,Quality issue,43.42,Receipt,3
+1020,8589,2025-08-25 09:35:00,Damaged item,72.31,No receipt,5
+1021,8600,2025-07-02 10:52:00,Not wanted,20.54,Receipt,5
+1022,8621,2025-07-06 05:13:00,Not wanted,41.74,Receipt,11
+1023,8624,2025-03-25 07:30:00,Not wanted,96.22,Receipt,11
+1024,8635,2025-06-25 05:20:00,Wrong item,6.07,Receipt,4
+1025,8645,2025-09-14 00:19:00,Quality issue,61.12,Receipt,4
+1026,8666,2025-05-08 19:58:00,Missing parts,63.34,Receipt,12
+1027,8679,2025-05-15 11:11:00,Wrong item,29.52,Receipt,6
+1028,8695,2025-12-18 13:23:00,Not wanted,4.01,Receipt,6
+1029,8699,2025-05-08 02:15:00,Quality issue,42.36,Receipt,1
+1030,8701,2025-06-22 03:33:00,Not wanted,64.16,Receipt,11
+1031,8703,2025-09-01 03:43:00,Wrong item,11.5,No receipt,5
+1032,8707,2025-07-10 17:54:00,Damaged item,14.9,Receipt,3
+1033,8739,2025-08-29 21:33:00,Quality issue,71.79,Receipt,10
+1034,8744,2025-10-07 23:46:00,Not wanted,46.06,Receipt,6
+1035,8748,2025-09-12 15:34:00,Quality issue,40.81,Receipt,2
+1036,8757,2025-09-09 06:04:00,Damaged item,36.83,Receipt,8
+1037,8763,2026-01-06 10:22:00,Damaged item,69.65,No receipt,4
+1038,8768,2025-12-03 19:11:00,Quality issue,18.12,No receipt,8
+1039,8769,2025-09-02 12:05:00,Wrong item,28.61,Receipt,3
+1040,8770,2025-09-26 09:01:00,Damaged item,117.68,Receipt,3
+1041,8783,2025-07-20 01:46:00,Wrong item,88.4,Receipt,1
+1042,8785,2025-06-05 23:02:00,Wrong item,36.17,Receipt,10
+1043,8791,2025-02-12 10:27:00,Wrong item,2.76,Receipt,12
+1044,8792,2025-03-30 07:27:00,Not wanted,4.17,Receipt,5
+1045,8811,2025-04-19 20:23:00,Damaged item,63.69,Receipt,4
+1046,8814,2025-11-13 22:08:00,Quality issue,10.86,Receipt,10
+1047,8844,2025-03-13 11:38:00,Quality issue,114.87,Receipt,9
+1048,8847,2025-08-26 04:52:00,Wrong item,16.71,Receipt,10
+1049,8851,2025-04-24 00:09:00,Damaged item,43.78,Receipt,5
+1050,8858,2026-01-04 21:36:00,Damaged item,31.67,Receipt,3
+1051,8870,2025-11-24 02:57:00,Other,61.02,Receipt,2
+1052,8873,2025-01-25 00:21:00,Not wanted,17.32,No receipt,6
+1053,8874,2025-08-25 21:46:00,Not wanted,13.32,Receipt,5
+1054,8877,2025-12-20 13:52:00,Other,15.11,Receipt,10
+1055,8878,2025-10-04 03:47:00,Not wanted,49.37,Receipt,12
+1056,8884,2025-04-06 17:00:00,Damaged item,81.06,Receipt,11
+1057,8895,2025-02-25 23:45:00,Not wanted,40.82,Receipt,1
+1058,8909,2025-09-04 07:50:00,Damaged item,48.34,Receipt,6
+1059,8913,2025-06-03 02:32:00,Not wanted,14.76,Receipt,7
+1060,8923,2025-04-08 11:38:00,Missing parts,24.7,Receipt,1
+1061,8933,2025-05-07 11:34:00,Quality issue,198.01,Receipt,8
+1062,8948,2025-10-22 09:15:00,Damaged item,25.48,Receipt,4
+1063,8949,2025-05-12 14:47:00,Quality issue,10.92,Receipt,5
+1064,8970,2025-07-04 09:32:00,Missing parts,153.39,Receipt,10
+1065,8976,2025-04-07 20:12:00,Other,12.43,Receipt,7
+1066,8985,2025-12-27 19:38:00,Quality issue,21.23,No receipt,4
+1067,8990,2025-03-08 23:54:00,Damaged item,36.79,Receipt,5
+1068,9002,2025-02-21 14:16:00,Other,72.16,Receipt,10
+1069,9010,2025-07-12 22:53:00,Not wanted,20.79,Receipt,2
+1070,9011,2025-06-10 22:58:00,Not wanted,41.57,Receipt,7
+1071,9021,2026-01-21 06:21:00,Not wanted,21.72,Receipt,5
+1072,9030,2025-06-14 07:16:00,Wrong item,17.69,Receipt,10
+1073,9034,2025-10-17 12:53:00,Other,61.07,Receipt,4
+1074,9035,2025-04-06 06:17:00,Damaged item,18.66,Receipt,8
+1075,9056,2025-11-21 20:35:00,Quality issue,59.99,Receipt,1
+1076,9059,2025-11-16 19:30:00,Wrong item,126.87,Receipt,8
+1077,9060,2025-03-14 21:59:00,Damaged item,25.61,Receipt,1
+1078,9073,2025-04-07 13:41:00,Damaged item,119.53,Receipt,2
+1079,9081,2025-10-11 10:14:00,Wrong item,8.99,No receipt,2
+1080,9105,2025-11-22 12:58:00,Damaged item,29.26,No receipt,10
+1081,9116,2025-01-16 03:55:00,Quality issue,6.12,Receipt,11
+1082,9121,2025-06-04 04:54:00,Other,15.13,Receipt,11
+1083,9122,2025-10-20 19:08:00,Quality issue,74.17,Receipt,3
+1084,9126,2025-08-23 22:22:00,Quality issue,0.94,Receipt,7
+1085,9135,2025-03-20 17:02:00,Wrong item,4.34,Receipt,1
+1086,9139,2026-01-02 04:57:00,Not wanted,16.18,Receipt,5
+1087,9144,2025-12-26 21:27:00,Other,77.75,Receipt,7
+1088,9146,2025-12-15 02:59:00,Damaged item,48.29,No receipt,5
+1089,9163,2025-03-07 16:16:00,Quality issue,40.25,Receipt,2
+1090,9173,2025-04-08 19:01:00,Not wanted,1.33,Receipt,10
+1091,9180,2025-06-30 09:32:00,Other,15.77,Receipt,11
+1092,9182,2025-07-27 19:45:00,Wrong item,19.0,Receipt,12
+1093,9184,2025-10-17 13:18:00,Quality issue,95.58,Receipt,7
+1094,9221,2025-08-23 19:37:00,Not wanted,5.73,No receipt,9
+1095,9224,2025-08-17 15:07:00,Damaged item,82.97,Receipt,12
+1096,9231,2025-04-18 10:37:00,Damaged item,18.46,Receipt,5
+1097,9237,2025-11-30 17:15:00,Missing parts,27.94,No receipt,7
+1098,9240,2025-08-18 18:22:00,Not wanted,155.29,Receipt,7
+1099,9242,2025-12-19 12:57:00,Damaged item,58.72,Receipt,9
+1100,9253,2025-08-24 04:38:00,Wrong item,9.75,No receipt,10
+1101,9256,2026-01-08 12:05:00,Damaged item,15.56,Receipt,2
+1102,9267,2025-11-08 23:44:00,Not wanted,150.4,Receipt,6
+1103,9279,2025-07-29 19:14:00,Damaged item,38.28,Receipt,8
+1104,9281,2025-08-01 11:04:00,Wrong item,16.07,Receipt,1
+1105,9294,2025-02-02 04:17:00,Quality issue,21.51,Receipt,5
+1106,9301,2025-10-06 01:03:00,Missing parts,33.12,Receipt,4
+1107,9306,2026-01-03 17:05:00,Not wanted,32.17,No receipt,5
+1108,9311,2025-12-23 04:22:00,Damaged item,2.0,Receipt,3
+1109,9315,2025-09-12 14:47:00,Quality issue,9.38,Receipt,4
+1110,9324,2025-03-29 18:09:00,Wrong item,5.58,Receipt,2
+1111,9336,2025-05-28 21:07:00,Quality issue,46.82,Receipt,4
+1112,9355,2025-04-24 00:17:00,Quality issue,6.5,Receipt,1
+1113,9356,2025-02-14 03:18:00,Quality issue,39.77,Receipt,7
+1114,9358,2025-08-12 12:02:00,Quality issue,9.55,Receipt,12
+1115,9363,2026-01-15 06:05:00,Wrong item,6.07,Receipt,11
+1116,9368,2025-10-17 20:41:00,Not wanted,25.84,Receipt,1
+1117,9374,2025-03-26 01:53:00,Damaged item,15.21,Receipt,5
+1118,9375,2025-01-23 13:40:00,Missing parts,24.45,Receipt,11
+1119,9392,2026-01-10 14:41:00,Wrong item,27.39,Receipt,6
+1120,9405,2025-09-12 17:34:00,Not wanted,43.92,Receipt,5
+1121,9425,2025-08-25 09:20:00,Quality issue,10.56,Receipt,3
+1122,9427,2025-09-08 11:54:00,Not wanted,16.12,Receipt,8
+1123,9429,2026-01-02 05:34:00,Wrong item,4.33,Receipt,5
+1124,9430,2025-12-30 13:44:00,Other,32.28,Receipt,9
+1125,9437,2025-08-07 18:07:00,Other,41.73,Receipt,3
+1126,9451,2025-09-17 20:23:00,Damaged item,35.19,Receipt,1
+1127,9456,2025-08-27 02:50:00,Quality issue,21.47,Receipt,4
+1128,9463,2025-11-07 21:05:00,Missing parts,28.86,Receipt,9
+1129,9465,2026-01-09 04:06:00,Not wanted,39.52,No receipt,1
+1130,9466,2025-05-19 22:01:00,Quality issue,28.92,Receipt,2
+1131,9468,2025-11-03 07:17:00,Quality issue,6.97,Receipt,9
+1132,9476,2025-09-11 17:41:00,Missing parts,44.2,Receipt,6
+1133,9488,2025-07-10 21:15:00,Not wanted,12.57,Receipt,10
+1134,9493,2025-11-16 20:50:00,Damaged item,109.65,Receipt,10
+1135,9499,2025-02-09 18:42:00,Damaged item,34.69,Receipt,2
+1136,9518,2025-11-29 20:43:00,Damaged item,16.54,Receipt,2
+1137,9528,2025-10-02 16:16:00,Not wanted,43.23,Receipt,1
+1138,9532,2025-04-23 00:40:00,Wrong item,20.91,Receipt,10
+1139,9534,2025-02-16 06:52:00,Not wanted,98.46,Receipt,11
+1140,9538,2025-05-26 12:23:00,Missing parts,33.2,Receipt,4
+1141,9551,2025-11-02 01:49:00,Wrong item,17.93,Receipt,1
+1142,9556,2025-10-28 18:34:00,Quality issue,60.92,Receipt,5
+1143,9561,2026-01-28 05:01:00,Not wanted,0.96,Receipt,2
+1144,9583,2025-03-18 17:25:00,Quality issue,18.95,Receipt,11
+1145,9594,2025-08-13 07:36:00,Quality issue,16.18,Receipt,5
+1146,9596,2025-06-23 22:09:00,Not wanted,52.55,Receipt,11
+1147,9605,2025-04-23 00:34:00,Other,69.0,Receipt,4
+1148,9608,2025-08-23 22:17:00,Wrong item,65.41,Receipt,10
+1149,9615,2025-02-13 05:00:00,Not wanted,70.63,No receipt,5
+1150,9620,2025-07-31 20:13:00,Quality issue,4.88,Receipt,2
+1151,9641,2025-10-19 08:10:00,Missing parts,54.09,Receipt,12
+1152,9651,2025-07-12 04:54:00,Quality issue,30.45,Receipt,3
+1153,9652,2025-10-15 01:37:00,Other,18.07,Receipt,6
+1154,9654,2025-11-27 16:32:00,Not wanted,138.5,Receipt,1
+1155,9664,2025-10-13 07:58:00,Missing parts,23.14,Receipt,10
+1156,9670,2025-06-27 10:13:00,Quality issue,30.04,Receipt,3
+1157,9688,2025-02-22 01:42:00,Not wanted,16.32,No receipt,4
+1158,9706,2025-12-01 12:11:00,Not wanted,20.65,Receipt,2
+1159,9710,2025-01-26 01:20:00,Damaged item,36.09,Receipt,8
+1160,9715,2025-05-10 15:20:00,Not wanted,59.23,Receipt,7
+1161,9716,2025-12-27 18:11:00,Not wanted,6.8,Receipt,2
+1162,9720,2025-12-04 01:09:00,Quality issue,16.67,Receipt,9
+1163,9724,2025-09-25 03:16:00,Damaged item,126.13,Receipt,11
+1164,9731,2025-12-05 23:23:00,Wrong item,94.6,Receipt,12
+1165,9740,2025-05-30 21:17:00,Not wanted,70.71,Receipt,9
+1166,9745,2025-04-21 00:38:00,Wrong item,16.61,Receipt,9
+1167,9746,2025-04-04 02:57:00,Wrong item,69.86,Receipt,3
+1168,9747,2025-07-17 22:46:00,Not wanted,17.11,Receipt,10
+1169,9782,2025-09-21 04:21:00,Damaged item,88.29,No receipt,6
+1170,9786,2025-06-27 11:05:00,Damaged item,3.1,Receipt,10
+1171,9792,2025-09-24 12:43:00,Other,7.69,Receipt,10
+1172,9796,2025-04-16 15:20:00,Other,16.36,Receipt,6
+1173,9799,2025-11-23 14:14:00,Damaged item,59.9,Receipt,8
+1174,9805,2025-05-28 08:50:00,Damaged item,3.52,Receipt,8
+1175,9807,2025-07-09 14:05:00,Not wanted,38.98,Receipt,10
+1176,9811,2025-07-02 09:56:00,Not wanted,17.81,Receipt,10
+1177,9826,2025-05-06 13:03:00,Wrong item,113.85,Receipt,5
+1178,9827,2025-08-20 17:16:00,Damaged item,11.94,Receipt,3
+1179,9832,2025-09-06 04:10:00,Not wanted,195.67,No receipt,10
+1180,9837,2025-11-19 13:50:00,Quality issue,63.99,Receipt,6
+1181,9861,2025-03-09 14:57:00,Wrong item,21.21,Receipt,7
+1182,9865,2025-06-17 18:58:00,Not wanted,3.04,Receipt,2
+1183,9876,2025-08-12 06:59:00,Not wanted,34.35,Receipt,10
+1184,9881,2025-05-05 01:42:00,Not wanted,21.55,No receipt,3
+1185,9886,2025-12-24 05:09:00,Quality issue,35.66,Receipt,3
+1186,9891,2025-11-26 16:23:00,Other,3.71,Receipt,11
+1187,9896,2025-05-21 01:03:00,Other,76.05,No receipt,8
+1188,9902,2025-01-20 09:17:00,Wrong item,8.68,Receipt,7
+1189,9909,2025-08-27 01:31:00,Not wanted,16.25,Receipt,3
+1190,9916,2025-07-11 05:27:00,Damaged item,12.57,Receipt,1
+1191,9924,2025-10-02 10:06:00,Missing parts,94.43,Receipt,4
+1192,9926,2025-08-08 08:20:00,Quality issue,63.55,Receipt,1
+1193,9929,2025-11-29 11:43:00,Wrong item,3.25,Receipt,10
+1194,9941,2025-09-16 13:53:00,Other,59.95,Receipt,4
+1195,9949,2025-05-08 01:07:00,Other,35.15,Receipt,3
+1196,9961,2026-01-04 17:28:00,Missing parts,45.88,No receipt,7
+1197,9963,2025-11-17 00:55:00,Damaged item,54.06,No receipt,10
+1198,9966,2025-11-26 14:20:00,Damaged item,37.02,Receipt,11
+1199,9972,2026-01-22 23:56:00,Damaged item,27.32,Receipt,11
+1200,9974,2025-04-25 03:16:00,Missing parts,95.77,Receipt,11
+1201,9989,2025-06-27 11:04:00,Not wanted,16.67,Receipt,10
+1202,9997,2025-05-31 18:08:00,Missing parts,67.92,Receipt,7
+1203,10010,2025-02-12 23:29:00,Wrong item,93.71,Receipt,5
+1204,10016,2025-06-13 23:34:00,Not wanted,50.73,Receipt,2
+1205,10018,2025-07-04 17:58:00,Wrong item,25.06,Receipt,4
+1206,10025,2025-03-29 03:36:00,Wrong item,18.28,Receipt,8
+1207,10028,2025-10-31 01:14:00,Missing parts,8.34,Receipt,4
+1208,10034,2025-07-08 20:38:00,Wrong item,2.59,Receipt,2
+1209,10046,2025-05-28 13:47:00,Other,41.06,Receipt,3
+1210,10047,2025-06-27 21:33:00,Damaged item,145.61,Receipt,11
+1211,10048,2025-02-25 11:49:00,Damaged item,11.29,Receipt,8
+1212,10057,2026-01-06 13:52:00,Damaged item,288.61,Receipt,3
+1213,10064,2025-09-11 07:46:00,Missing parts,18.82,Receipt,1
+1214,10066,2025-02-25 01:09:00,Wrong item,92.07,Receipt,1
+1215,10073,2025-03-05 17:34:00,Not wanted,4.02,Receipt,4
+1216,10082,2025-08-06 00:18:00,Damaged item,42.23,Receipt,10
+1217,10090,2025-12-11 13:08:00,Damaged item,47.79,Receipt,1
+1218,10092,2025-09-15 05:15:00,Not wanted,12.67,Receipt,7
+1219,10121,2025-08-20 03:13:00,Quality issue,8.6,Receipt,3
+1220,10131,2025-11-12 00:21:00,Other,86.06,Receipt,6
+1221,10142,2025-11-26 21:39:00,Not wanted,35.69,No receipt,8
+1222,10146,2025-12-21 12:34:00,Other,48.49,Receipt,4
+1223,10148,2025-05-12 04:50:00,Damaged item,134.34,No receipt,1
+1224,10152,2025-09-21 00:59:00,Damaged item,36.67,Receipt,5
+1225,10163,2025-01-25 07:31:00,Damaged item,10.66,Receipt,6
+1226,10179,2025-12-07 21:05:00,Other,13.56,Receipt,2
+1227,10183,2025-07-09 11:36:00,Not wanted,24.03,Receipt,3
+1228,10198,2025-10-04 16:03:00,Wrong item,33.71,Receipt,4
+1229,10200,2025-03-11 22:13:00,Not wanted,52.38,Receipt,11
+1230,10202,2025-08-24 13:41:00,Wrong item,8.99,Receipt,5
+1231,10219,2025-10-31 17:57:00,Wrong item,12.36,No receipt,8
+1232,10231,2025-09-05 18:34:00,Other,0.76,Receipt,11
+1233,10232,2025-06-02 00:21:00,Quality issue,7.2,Receipt,8
+1234,10233,2025-12-14 03:16:00,Quality issue,33.99,Receipt,3
+1235,10235,2025-10-20 18:34:00,Missing parts,60.88,Receipt,4
+1236,10238,2025-12-19 23:46:00,Damaged item,2.76,Receipt,5
+1237,10239,2025-04-09 09:59:00,Not wanted,40.59,Receipt,1
+1238,10248,2025-02-21 10:38:00,Damaged item,7.92,Receipt,7
+1239,10250,2025-03-24 02:31:00,Wrong item,69.95,Receipt,1
+1240,10251,2025-06-09 16:39:00,Not wanted,13.77,Receipt,7
+1241,10253,2025-02-23 09:04:00,Wrong item,9.48,No receipt,1
+1242,10257,2025-06-08 03:23:00,Wrong item,46.42,Receipt,9
+1243,10265,2025-03-09 10:09:00,Missing parts,66.5,Receipt,10
+1244,10279,2025-07-22 03:49:00,Wrong item,55.81,Receipt,7
+1245,10282,2026-01-24 23:57:00,Damaged item,72.05,Receipt,12
+1246,10288,2025-06-23 08:42:00,Not wanted,38.87,Receipt,6
+1247,10297,2025-09-17 16:58:00,Not wanted,2.89,Receipt,9
+1248,10300,2025-03-22 09:19:00,Not wanted,31.18,Receipt,8
+1249,10305,2026-01-04 21:13:00,Not wanted,47.86,No receipt,5
+1250,10308,2025-07-18 03:03:00,Not wanted,20.62,Receipt,10
+1251,10309,2025-10-01 08:26:00,Not wanted,13.8,Receipt,10
+1252,10322,2025-02-27 21:11:00,Damaged item,0.96,Receipt,11
+1253,10323,2025-02-05 19:20:00,Missing parts,10.74,Receipt,4
+1254,10333,2025-10-05 22:28:00,Not wanted,19.57,Receipt,2
+1255,10336,2025-08-09 07:32:00,Damaged item,5.46,Receipt,9
+1256,10347,2025-12-15 01:26:00,Wrong item,41.84,Receipt,2
+1257,10348,2025-11-30 13:01:00,Not wanted,18.41,No receipt,12
+1258,10361,2025-05-25 08:28:00,Not wanted,21.34,No receipt,5
+1259,10374,2025-04-06 05:10:00,Wrong item,21.99,Receipt,12
+1260,10380,2025-12-31 22:29:00,Damaged item,14.19,Receipt,10
+1261,10390,2025-05-24 00:42:00,Wrong item,4.01,Receipt,12
+1262,10410,2025-12-27 19:43:00,Quality issue,67.01,Receipt,7
+1263,10414,2025-12-29 17:25:00,Wrong item,3.14,Receipt,11
+1264,10416,2025-06-26 07:21:00,Damaged item,7.37,No receipt,4
+1265,10450,2025-10-13 20:27:00,Quality issue,6.82,Receipt,8
+1266,10457,2025-10-12 16:41:00,Not wanted,74.73,Receipt,11
+1267,10475,2025-07-23 16:24:00,Wrong item,72.26,Receipt,9
+1268,10485,2025-12-24 10:04:00,Wrong item,25.39,Receipt,11
+1269,10487,2025-12-01 16:42:00,Not wanted,42.57,Receipt,12
+1270,10495,2025-09-11 04:23:00,Not wanted,26.39,Receipt,1
+1271,10506,2025-12-10 22:57:00,Wrong item,13.39,Receipt,8
+1272,10511,2025-06-05 09:29:00,Quality issue,14.07,Receipt,6
+1273,10515,2025-11-04 19:56:00,Not wanted,27.0,Receipt,8
+1274,10517,2025-09-14 16:30:00,Wrong item,46.96,Receipt,9
+1275,10531,2025-07-24 20:22:00,Wrong item,41.26,Receipt,2
+1276,10542,2025-07-05 06:34:00,Missing parts,71.8,No receipt,3
+1277,10543,2025-12-27 13:25:00,Not wanted,72.85,Receipt,7
+1278,10556,2025-07-23 10:54:00,Damaged item,18.86,Receipt,3
+1279,10570,2025-11-28 15:35:00,Damaged item,12.75,Receipt,1
+1280,10575,2026-01-18 02:53:00,Quality issue,8.68,Receipt,2
+1281,10579,2025-09-11 20:28:00,Quality issue,22.89,Receipt,5
+1282,10589,2025-02-16 01:35:00,Other,166.47,Receipt,12
+1283,10594,2025-10-31 06:10:00,Damaged item,0.5,Receipt,7
+1284,10605,2025-11-23 01:02:00,Not wanted,89.54,Receipt,6
+1285,10611,2025-12-20 00:20:00,Wrong item,8.96,Receipt,7
+1286,10612,2025-10-23 02:34:00,Other,14.63,Receipt,1
+1287,10614,2025-04-15 11:13:00,Not wanted,58.3,Receipt,6
+1288,10616,2025-01-31 00:46:00,Damaged item,13.09,Receipt,8
+1289,10619,2025-12-31 23:57:00,Wrong item,8.04,Receipt,2
+1290,10623,2025-01-23 04:31:00,Damaged item,84.4,Receipt,4
+1291,10631,2025-04-10 07:38:00,Not wanted,34.98,Receipt,5
+1292,10640,2025-10-10 11:59:00,Wrong item,13.89,Receipt,6
+1293,10641,2025-11-10 17:16:00,Other,38.77,Receipt,7
+1294,10661,2025-09-24 08:41:00,Wrong item,47.22,Receipt,3
+1295,10667,2025-08-03 05:48:00,Missing parts,40.58,Receipt,4
+1296,10676,2025-04-16 09:50:00,Not wanted,26.3,Receipt,1
+1297,10689,2025-10-07 21:16:00,Not wanted,162.36,No receipt,9
+1298,10692,2025-05-10 05:34:00,Wrong item,8.09,Receipt,11
+1299,10698,2025-10-01 01:36:00,Quality issue,73.71,Receipt,1
+1300,10716,2025-09-05 15:17:00,Damaged item,4.54,Receipt,3
+1301,10731,2025-08-10 03:50:00,Damaged item,84.32,Receipt,11
+1302,10754,2025-11-01 04:56:00,Missing parts,12.23,Receipt,12
+1303,10756,2025-04-19 22:39:00,Damaged item,16.42,Receipt,11
+1304,10763,2025-12-20 19:36:00,Not wanted,10.06,No receipt,8
+1305,10769,2025-02-11 07:49:00,Damaged item,12.68,Receipt,12
+1306,10775,2025-01-17 16:41:00,Not wanted,18.86,Receipt,12
+1307,10778,2025-04-22 09:47:00,Wrong item,1.52,Receipt,12
+1308,10782,2026-01-01 09:12:00,Damaged item,2.1,Receipt,10
+1309,10783,2025-06-18 19:45:00,Other,1.43,Receipt,2
+1310,10788,2025-02-07 16:45:00,Damaged item,69.95,Receipt,9
+1311,10800,2025-09-28 19:22:00,Not wanted,26.07,No receipt,2
+1312,10804,2025-07-04 03:31:00,Wrong item,14.91,No receipt,8
+1313,10808,2025-11-30 02:05:00,Quality issue,8.09,Receipt,12
+1314,10810,2025-07-16 11:04:00,Not wanted,75.69,Receipt,10
+1315,10812,2025-02-15 20:32:00,Not wanted,17.45,Receipt,1
+1316,10828,2025-12-18 15:51:00,Not wanted,49.56,No receipt,3
+1317,10831,2025-04-30 02:14:00,Not wanted,12.57,Receipt,11
+1318,10836,2025-05-03 11:55:00,Other,86.38,Receipt,1
+1319,10837,2026-01-19 21:42:00,Not wanted,46.17,Receipt,4
+1320,10839,2025-12-29 01:14:00,Not wanted,63.45,Receipt,3
+1321,10847,2025-01-26 08:58:00,Other,10.29,Receipt,5
+1322,10855,2025-08-20 09:43:00,Not wanted,47.29,No receipt,9
+1323,10858,2025-08-03 22:41:00,Damaged item,2.17,Receipt,4
+1324,10866,2025-08-12 10:59:00,Not wanted,6.52,Receipt,4
+1325,10870,2025-09-28 07:24:00,Not wanted,61.36,Receipt,12
+1326,10874,2025-07-18 14:36:00,Other,46.23,Receipt,2
+1327,10882,2025-11-16 01:10:00,Damaged item,44.33,Receipt,11
+1328,10887,2025-11-02 07:23:00,Quality issue,25.14,Receipt,8
+1329,10890,2025-04-12 09:17:00,Wrong item,29.82,Receipt,8
+1330,10893,2025-11-27 00:26:00,Wrong item,56.26,Receipt,1
+1331,10896,2025-11-28 23:59:00,Not wanted,95.92,Receipt,11
+1332,10902,2025-02-02 02:21:00,Not wanted,97.13,Receipt,3
+1333,10904,2025-11-05 09:38:00,Wrong item,14.52,Receipt,5
+1334,10909,2025-06-22 22:55:00,Not wanted,10.33,Receipt,2
+1335,10917,2025-05-03 02:18:00,Quality issue,80.06,Receipt,11
+1336,10929,2025-10-24 10:04:00,Not wanted,98.51,Receipt,8
+1337,10955,2025-04-12 07:49:00,Wrong item,17.25,Receipt,8
+1338,10957,2025-11-15 10:09:00,Not wanted,19.37,Receipt,3
+1339,10972,2025-07-01 03:26:00,Damaged item,31.07,Receipt,9
+1340,11003,2025-05-30 13:01:00,Missing parts,1.52,Receipt,2
+1341,11010,2025-12-04 17:22:00,Other,8.34,Receipt,4
+1342,11017,2025-04-18 14:29:00,Damaged item,5.92,Receipt,2
+1343,11027,2025-03-08 07:32:00,Other,50.31,Receipt,4
+1344,11034,2026-01-04 19:01:00,Damaged item,53.57,Receipt,4
+1345,11050,2025-05-22 04:14:00,Quality issue,6.33,Receipt,12
+1346,11068,2025-05-01 17:35:00,Damaged item,35.2,Receipt,8
+1347,11074,2025-09-30 00:55:00,Not wanted,6.0,Receipt,8
+1348,11084,2025-07-30 11:26:00,Missing parts,15.93,Receipt,8
+1349,11092,2025-04-06 16:01:00,Not wanted,4.58,Receipt,3
+1350,11101,2025-10-11 04:56:00,Not wanted,61.76,Receipt,12
+1351,11108,2025-11-07 14:37:00,Not wanted,25.59,Receipt,4
+1352,11132,2025-08-14 01:48:00,Damaged item,25.48,Receipt,7
+1353,11140,2025-12-24 17:07:00,Wrong item,55.61,Receipt,9
+1354,11141,2025-07-29 21:27:00,Quality issue,32.48,Receipt,4
+1355,11150,2025-10-06 21:02:00,Damaged item,29.95,Receipt,8
+1356,11172,2025-04-30 00:00:00,Not wanted,16.56,Receipt,11
+1357,11188,2025-03-16 15:35:00,Damaged item,74.54,Receipt,11
+1358,11189,2025-10-12 17:51:00,Damaged item,41.88,No receipt,11
+1359,11206,2025-03-30 03:57:00,Damaged item,34.22,Receipt,5
+1360,11211,2025-07-29 23:16:00,Missing parts,77.65,Receipt,12
+1361,11222,2025-02-24 10:59:00,Wrong item,5.05,Receipt,8
+1362,11224,2025-02-18 23:44:00,Damaged item,11.51,Receipt,2
+1363,11235,2025-07-24 08:32:00,Damaged item,10.39,Receipt,4
+1364,11239,2025-08-31 22:35:00,Quality issue,60.16,Receipt,1
+1365,11240,2025-07-27 14:29:00,Other,6.5,Receipt,1
+1366,11245,2025-06-10 10:29:00,Other,30.11,Receipt,12
+1367,11251,2025-08-13 04:40:00,Damaged item,78.0,Receipt,4
+1368,11271,2025-06-11 05:32:00,Quality issue,120.93,Receipt,10
+1369,11280,2025-12-11 18:15:00,Missing parts,5.74,Receipt,12
+1370,11292,2025-11-12 05:09:00,Not wanted,7.41,Receipt,4
+1371,11293,2025-07-24 17:44:00,Missing parts,15.91,Receipt,5
+1372,11301,2025-11-14 22:44:00,Quality issue,43.59,No receipt,9
+1373,11321,2025-03-24 17:30:00,Wrong item,22.75,No receipt,10
+1374,11334,2025-10-13 03:24:00,Wrong item,2.79,Receipt,10
+1375,11342,2025-05-09 20:40:00,Quality issue,73.02,Receipt,5
+1376,11344,2025-02-15 20:13:00,Damaged item,12.67,Receipt,2
+1377,11345,2026-01-17 05:35:00,Wrong item,43.15,Receipt,1
+1378,11379,2025-10-28 02:35:00,Not wanted,15.16,Receipt,12
+1379,11381,2025-01-17 23:22:00,Wrong item,56.5,Receipt,8
+1380,11386,2025-11-02 10:18:00,Quality issue,8.73,Receipt,6
+1381,11413,2025-08-05 02:04:00,Wrong item,87.61,Receipt,8
+1382,11417,2025-09-29 02:32:00,Not wanted,71.42,Receipt,6
+1383,11443,2025-09-21 11:17:00,Not wanted,22.44,Receipt,2
+1384,11444,2025-12-29 02:35:00,Wrong item,32.14,Receipt,6
+1385,11451,2025-11-29 14:24:00,Wrong item,4.84,Receipt,10
+1386,11452,2025-06-17 00:38:00,Not wanted,3.04,Receipt,1
+1387,11457,2025-02-02 14:00:00,Missing parts,47.68,Receipt,1
+1388,11466,2025-05-17 16:43:00,Wrong item,38.01,Receipt,7
+1389,11470,2025-11-11 07:05:00,Damaged item,10.4,Receipt,6
+1390,11493,2025-12-26 12:05:00,Wrong item,101.94,Receipt,2
+1391,11508,2025-01-18 10:31:00,Damaged item,41.57,Receipt,2
+1392,11516,2025-11-23 00:32:00,Damaged item,20.3,Receipt,8
+1393,11519,2025-11-28 15:06:00,Wrong item,32.25,Receipt,8
+1394,11520,2025-11-19 10:24:00,Missing parts,6.29,Receipt,6
+1395,11559,2025-05-21 06:33:00,Other,2.89,Receipt,2
+1396,11575,2025-11-13 06:19:00,Not wanted,38.01,Receipt,1
+1397,11583,2025-10-24 04:37:00,Missing parts,38.35,Receipt,7
+1398,11592,2025-06-17 09:19:00,Other,32.54,Receipt,1
+1399,11600,2025-09-30 20:05:00,Quality issue,27.86,Receipt,1
+1400,11623,2025-12-05 04:52:00,Wrong item,86.2,Receipt,7
+1401,11628,2026-01-03 00:58:00,Missing parts,118.15,Receipt,5
+1402,11629,2025-11-04 07:10:00,Damaged item,15.28,Receipt,9
+1403,11633,2025-10-31 00:52:00,Not wanted,16.47,No receipt,5
+1404,11637,2025-02-02 22:04:00,Other,18.7,Receipt,4
+1405,11638,2025-07-02 09:06:00,Not wanted,45.65,Receipt,12
+1406,11642,2025-10-31 01:50:00,Other,27.78,Receipt,12
+1407,11647,2025-09-27 23:25:00,Not wanted,49.11,Receipt,12
+1408,11671,2025-03-09 16:24:00,Not wanted,94.18,Receipt,12
+1409,11676,2025-11-30 23:06:00,Not wanted,64.38,Receipt,2
+1410,11685,2025-07-06 14:19:00,Missing parts,22.52,Receipt,2
+1411,11687,2025-06-23 20:15:00,Not wanted,39.1,Receipt,11
+1412,11706,2026-01-10 21:48:00,Not wanted,75.97,Receipt,6
+1413,11714,2025-07-03 12:28:00,Damaged item,22.87,Receipt,4
+1414,11725,2025-05-25 22:12:00,Damaged item,46.51,Receipt,8
+1415,11728,2026-01-08 18:05:00,Not wanted,72.95,Receipt,5
+1416,11756,2025-01-22 01:06:00,Missing parts,42.7,Receipt,10
+1417,11758,2025-05-07 07:15:00,Not wanted,84.46,Receipt,2
+1418,11771,2025-03-04 00:07:00,Not wanted,7.86,Receipt,4
+1419,11773,2025-01-22 12:23:00,Not wanted,43.49,Receipt,9
+1420,11781,2025-11-10 11:47:00,Wrong item,25.3,No receipt,6
+1421,11792,2025-09-19 20:29:00,Other,16.9,No receipt,6
+1422,11796,2025-12-07 17:42:00,Not wanted,1.61,No receipt,3
+1423,11804,2025-07-29 12:44:00,Not wanted,20.41,No receipt,11
+1424,11833,2025-10-19 08:03:00,Damaged item,50.1,Receipt,8
+1425,11834,2025-11-20 13:29:00,Wrong item,73.35,Receipt,9
+1426,11847,2025-12-15 02:42:00,Other,54.8,Receipt,1
+1427,11849,2025-09-14 12:51:00,Other,45.7,Receipt,7
+1428,11852,2025-05-14 10:59:00,Not wanted,9.85,Receipt,12
+1429,11861,2025-05-18 18:53:00,Not wanted,9.87,Receipt,1
+1430,11866,2025-07-26 20:56:00,Quality issue,22.73,No receipt,11
+1431,11872,2025-09-18 02:50:00,Damaged item,17.75,Receipt,7
+1432,11882,2026-01-15 06:58:00,Damaged item,9.03,Receipt,12
+1433,11886,2025-03-20 13:40:00,Not wanted,37.24,Receipt,5
+1434,11893,2025-05-25 02:18:00,Damaged item,33.45,Receipt,10
+1435,11895,2025-08-06 08:45:00,Not wanted,32.02,Receipt,5
+1436,11903,2025-07-14 14:41:00,Damaged item,20.8,Receipt,9
+1437,11915,2025-04-09 07:16:00,Damaged item,31.39,Receipt,9
+1438,11917,2025-01-16 13:38:00,Missing parts,7.04,Receipt,1
+1439,11919,2025-09-18 15:35:00,Other,46.88,Receipt,1
+1440,11921,2025-11-15 00:08:00,Wrong item,37.56,Receipt,3
+1441,11924,2025-09-18 22:12:00,Damaged item,21.81,Receipt,6
+1442,11928,2025-04-15 19:03:00,Not wanted,50.66,Receipt,12
+1443,11929,2025-08-07 17:16:00,Quality issue,23.31,Receipt,10
+1444,11940,2025-07-21 10:06:00,Quality issue,16.48,Receipt,4
+1445,11951,2025-10-04 06:17:00,Not wanted,3.52,No receipt,1
+1446,11971,2025-04-07 23:19:00,Wrong item,14.72,Receipt,4
+1447,11973,2025-08-11 12:26:00,Other,71.35,Receipt,6
+1448,11977,2025-05-03 18:52:00,Damaged item,70.79,Receipt,10
+1449,11986,2025-09-12 14:30:00,Wrong item,31.58,Receipt,9
+1450,11995,2025-02-23 20:50:00,Not wanted,46.97,Receipt,3
+1451,12003,2025-09-15 03:59:00,Missing parts,28.33,No receipt,6
+1452,12004,2025-10-21 04:23:00,Damaged item,7.7,Receipt,5
+1453,12008,2025-11-16 02:29:00,Wrong item,11.43,No receipt,11
+1454,12015,2025-12-24 16:33:00,Quality issue,20.7,Receipt,3
+1455,12041,2025-03-07 16:51:00,Wrong item,5.45,No receipt,7
+1456,12048,2025-11-27 10:15:00,Damaged item,43.97,Receipt,2
+1457,12050,2025-09-26 16:01:00,Not wanted,39.25,Receipt,1
+1458,12073,2025-06-30 01:25:00,Damaged item,34.11,Receipt,7
+1459,12083,2025-11-29 07:06:00,Missing parts,70.86,Receipt,8
+1460,12091,2025-03-06 05:32:00,Not wanted,4.79,Receipt,9
+1461,12104,2025-12-16 13:53:00,Wrong item,7.75,Receipt,12
+1462,12113,2025-01-26 17:29:00,Missing parts,206.22,Receipt,10
+1463,12124,2025-11-14 13:07:00,Damaged item,24.89,Receipt,3
+1464,12134,2025-12-22 20:18:00,Quality issue,10.91,Receipt,9
+1465,12137,2025-08-08 16:49:00,Damaged item,13.54,Receipt,10
+1466,12146,2025-01-29 11:09:00,Not wanted,30.08,Receipt,1
+1467,12158,2025-11-09 17:44:00,Not wanted,131.2,Receipt,4
+1468,12159,2025-10-01 19:39:00,Damaged item,19.94,Receipt,4
+1469,12176,2025-12-05 10:27:00,Damaged item,15.1,Receipt,9
+1470,12182,2025-03-21 12:01:00,Not wanted,131.36,Receipt,2
+1471,12215,2025-05-01 17:42:00,Wrong item,22.32,No receipt,6
+1472,12220,2026-01-18 10:38:00,Quality issue,71.63,Receipt,8
+1473,12225,2025-03-06 00:15:00,Not wanted,15.8,Receipt,4
+1474,12227,2025-02-06 04:39:00,Wrong item,7.95,Receipt,4
+1475,12235,2025-03-29 02:57:00,Wrong item,57.84,Receipt,9
+1476,12266,2025-07-18 15:34:00,Quality issue,46.47,Receipt,11
+1477,12269,2025-02-26 13:34:00,Wrong item,12.67,Receipt,6
+1478,12289,2025-12-29 20:24:00,Not wanted,4.04,Receipt,5
+1479,12299,2025-10-26 02:08:00,Wrong item,30.66,Receipt,5
+1480,12315,2025-07-30 14:48:00,Wrong item,27.86,Receipt,1
+1481,12323,2025-02-18 14:36:00,Not wanted,20.85,Receipt,2
+1482,12334,2025-06-10 17:25:00,Not wanted,36.7,Receipt,9
+1483,12348,2025-07-04 00:12:00,Wrong item,49.02,Receipt,9
+1484,12356,2025-09-16 01:37:00,Other,69.95,Receipt,1
+1485,12360,2026-01-11 00:26:00,Not wanted,18.88,Receipt,2
+1486,12365,2025-05-11 13:58:00,Not wanted,10.9,Receipt,11
+1487,12380,2025-07-17 13:01:00,Missing parts,30.39,Receipt,3
+1488,12385,2025-10-25 23:25:00,Quality issue,88.75,Receipt,1
+1489,12393,2025-03-31 20:09:00,Wrong item,9.64,Receipt,6
+1490,12401,2025-03-24 06:07:00,Wrong item,34.45,Receipt,9
+1491,12431,2025-10-11 23:02:00,Damaged item,8.02,Receipt,6
+1492,12435,2025-09-05 15:50:00,Missing parts,33.6,Receipt,3
+1493,12470,2025-09-26 15:41:00,Not wanted,42.1,Receipt,11
+1494,12488,2025-01-06 01:13:00,Damaged item,20.01,Receipt,8
+1495,12494,2025-08-14 05:13:00,Wrong item,30.83,Receipt,8
+1496,12498,2026-01-12 19:25:00,Wrong item,28.34,Receipt,1
+1497,12506,2025-01-22 21:00:00,Not wanted,16.29,Receipt,12
+1498,12535,2025-03-06 01:04:00,Other,8.09,Receipt,7
+1499,12558,2025-07-21 23:38:00,Wrong item,38.94,Receipt,9
+1500,12561,2025-03-19 03:00:00,Not wanted,67.29,Receipt,10
+1501,12563,2025-10-17 18:02:00,Quality issue,51.42,Receipt,7
+1502,12564,2026-01-01 00:32:00,Wrong item,12.14,Receipt,2
+1503,12567,2026-01-26 06:18:00,Quality issue,39.21,Receipt,4
+1504,12572,2025-09-24 20:21:00,Damaged item,146.04,Receipt,8
+1505,12588,2025-05-23 15:52:00,Wrong item,36.27,Receipt,2
+1506,12591,2026-01-18 23:11:00,Damaged item,74.21,Receipt,2
+1507,12593,2025-05-03 19:36:00,Missing parts,40.35,Receipt,8
+1508,12596,2025-06-04 06:20:00,Not wanted,31.23,Receipt,12
+1509,12623,2026-01-07 03:46:00,Other,5.53,Receipt,5
+1510,12647,2025-09-13 09:49:00,Not wanted,9.14,Receipt,4
+1511,12684,2025-09-24 06:13:00,Damaged item,94.52,Receipt,2
+1512,12689,2025-08-18 00:15:00,Not wanted,7.95,Receipt,5
+1513,12711,2025-09-04 06:06:00,Not wanted,8.42,Receipt,7
+1514,12717,2025-04-18 01:20:00,Damaged item,26.39,Receipt,3
+1515,12741,2025-10-19 16:47:00,Other,12.57,Receipt,12
+1516,12743,2025-11-17 14:59:00,Quality issue,56.02,Receipt,10
+1517,12748,2025-08-14 07:12:00,Wrong item,21.93,Receipt,1
+1518,12755,2025-02-14 05:24:00,Quality issue,64.88,Receipt,2
+1519,12768,2025-06-15 01:54:00,Not wanted,11.21,Receipt,8
+1520,12770,2025-04-20 21:49:00,Quality issue,1.55,Receipt,11
+1521,12777,2025-03-16 01:39:00,Wrong item,8.2,Receipt,7
+1522,12780,2025-06-14 16:00:00,Damaged item,52.24,Receipt,6
+1523,12783,2025-03-13 10:10:00,Not wanted,16.34,Receipt,2
+1524,12786,2025-10-01 05:49:00,Damaged item,30.3,Receipt,5
+1525,12794,2025-10-21 09:10:00,Not wanted,162.51,Receipt,12
+1526,12806,2025-07-23 08:19:00,Other,25.78,Receipt,5
+1527,12843,2025-04-18 23:00:00,Quality issue,100.96,Receipt,12
+1528,12847,2025-12-31 16:57:00,Not wanted,51.49,Receipt,8
+1529,12851,2025-04-13 23:43:00,Wrong item,38.45,Receipt,8
+1530,12852,2025-08-06 22:57:00,Quality issue,22.64,Receipt,5
+1531,12855,2026-01-12 05:27:00,Quality issue,63.81,Receipt,1
+1532,12865,2025-09-12 19:15:00,Quality issue,3.08,Receipt,8
+1533,12871,2025-07-01 15:25:00,Wrong item,36.58,Receipt,3
+1534,12874,2025-05-17 17:13:00,Wrong item,46.74,Receipt,12
+1535,12878,2026-01-05 05:37:00,Damaged item,67.17,Receipt,1
+1536,12880,2025-06-15 05:34:00,Missing parts,82.06,Receipt,1
+1537,12884,2025-06-13 02:47:00,Other,13.29,Receipt,5
+1538,12888,2025-09-20 18:58:00,Not wanted,48.18,No receipt,7
+1539,12889,2025-08-26 17:57:00,Damaged item,4.04,Receipt,5
+1540,12895,2025-09-09 20:57:00,Not wanted,37.29,Receipt,2
+1541,12925,2025-07-12 03:09:00,Damaged item,2.59,Receipt,3
+1542,12931,2025-02-21 21:57:00,Quality issue,48.2,Receipt,1
+1543,12936,2025-01-29 11:23:00,Wrong item,255.31,No receipt,9
+1544,12939,2026-01-25 23:03:00,Not wanted,24.26,No receipt,9
+1545,12954,2025-11-10 06:29:00,Damaged item,13.11,Receipt,6
+1546,12991,2025-08-27 09:25:00,Wrong item,19.0,Receipt,8
+1547,13022,2025-10-30 15:18:00,Quality issue,2.29,No receipt,7
+1548,13036,2025-11-24 09:25:00,Quality issue,5.05,No receipt,3
+1549,13038,2025-06-06 21:21:00,Wrong item,206.29,Receipt,8
+1550,13041,2025-09-15 02:54:00,Missing parts,21.72,Receipt,3
+1551,13045,2025-11-21 21:12:00,Other,9.26,Receipt,2
+1552,13083,2025-07-06 20:35:00,Not wanted,0.76,Receipt,4
+1553,13091,2025-02-14 05:13:00,Wrong item,1.4,Receipt,7
+1554,13097,2025-12-19 17:24:00,Not wanted,58.63,Receipt,12
+1555,13105,2025-11-14 06:45:00,Damaged item,4.04,No receipt,4
+1556,13106,2025-11-16 10:24:00,Quality issue,9.26,Receipt,9
+1557,13117,2025-11-14 23:04:00,Not wanted,38.98,Receipt,1
+1558,13118,2025-05-01 16:33:00,Wrong item,4.95,Receipt,4
+1559,13139,2026-01-05 04:41:00,Wrong item,156.7,Receipt,4
+1560,13164,2025-05-04 05:09:00,Wrong item,9.58,Receipt,6
+1561,13172,2025-01-11 17:26:00,Not wanted,22.66,Receipt,6
+1562,13188,2025-11-17 01:19:00,Quality issue,2.17,Receipt,8
+1563,13197,2025-11-20 22:13:00,Quality issue,32.89,Receipt,8
+1564,13201,2025-08-25 03:34:00,Quality issue,42.08,Receipt,1
+1565,13204,2025-06-21 20:11:00,Damaged item,121.03,Receipt,6
+1566,13208,2026-01-03 19:24:00,Quality issue,30.74,Receipt,11
+1567,13212,2025-10-12 11:20:00,Damaged item,73.8,Receipt,8
+1568,13219,2025-11-23 19:08:00,Quality issue,41.57,Receipt,5
+1569,13220,2025-06-06 12:32:00,Wrong item,13.43,Receipt,1
+1570,13229,2025-09-01 04:27:00,Not wanted,24.92,Receipt,12
+1571,13250,2025-08-02 03:40:00,Not wanted,3.04,Receipt,8
+1572,13271,2025-08-25 15:21:00,Not wanted,40.12,Receipt,1
+1573,13311,2025-07-15 01:46:00,Damaged item,3.05,Receipt,3
+1574,13313,2025-12-16 12:08:00,Quality issue,22.78,Receipt,3
+1575,13332,2025-10-17 05:47:00,Damaged item,50.26,Receipt,3
+1576,13334,2026-01-14 10:44:00,Other,20.07,Receipt,7
+1577,13335,2025-04-07 19:12:00,Wrong item,51.37,Receipt,3
+1578,13343,2025-03-11 06:19:00,Wrong item,54.86,Receipt,12
+1579,13346,2025-11-09 17:13:00,Damaged item,19.19,Receipt,3
+1580,13353,2025-06-17 18:12:00,Not wanted,7.62,Receipt,10
+1581,13361,2025-04-27 01:14:00,Not wanted,65.92,Receipt,8
+1582,13375,2025-08-12 00:48:00,Not wanted,20.85,Receipt,4
+1583,13377,2025-06-21 13:25:00,Damaged item,4.58,Receipt,7
+1584,13386,2025-09-08 17:04:00,Wrong item,23.54,No receipt,3
+1585,13395,2025-07-19 06:26:00,Missing parts,4.63,Receipt,8
+1586,13418,2025-11-16 03:09:00,Not wanted,32.03,Receipt,7
+1587,13419,2025-08-12 10:39:00,Damaged item,45.5,No receipt,3
+1588,13425,2025-07-27 07:10:00,Quality issue,81.07,No receipt,3
+1589,13428,2026-01-24 00:25:00,Not wanted,25.54,Receipt,2
+1590,13448,2025-10-06 04:43:00,Wrong item,15.01,Receipt,3
+1591,13456,2025-03-02 21:02:00,Quality issue,18.52,No receipt,7
+1592,13461,2025-08-01 05:30:00,Wrong item,84.6,Receipt,5
+1593,13468,2025-02-28 03:09:00,Missing parts,105.53,Receipt,2
+1594,13473,2025-10-13 16:47:00,Other,22.75,Receipt,1
+1595,13474,2025-05-15 07:05:00,Damaged item,55.37,Receipt,1
+1596,13480,2025-10-21 23:49:00,Not wanted,39.1,No receipt,10
+1597,13495,2025-03-24 00:56:00,Damaged item,12.5,Receipt,1
+1598,13513,2025-05-26 19:26:00,Wrong item,24.77,Receipt,5
+1599,13524,2025-06-15 08:50:00,Damaged item,227.2,Receipt,8
+1600,13536,2025-07-26 09:19:00,Not wanted,15.3,Receipt,5
+1601,13561,2025-12-03 01:35:00,Missing parts,30.32,Receipt,11
+1602,13564,2025-05-20 20:42:00,Missing parts,29.52,Receipt,1
+1603,13566,2025-06-06 09:13:00,Damaged item,36.05,Receipt,7
+1604,13584,2025-08-30 05:57:00,Not wanted,98.64,Receipt,4
+1605,13585,2025-09-10 05:35:00,Wrong item,19.52,Receipt,11
+1606,13592,2025-09-24 20:14:00,Quality issue,51.48,Receipt,12
+1607,13603,2025-06-21 00:20:00,Missing parts,114.59,Receipt,6
+1608,13605,2025-12-30 11:59:00,Quality issue,3.85,Receipt,12
+1609,13610,2025-04-14 20:05:00,Missing parts,5.1,Receipt,6
+1610,13615,2025-07-04 08:03:00,Not wanted,32.6,Receipt,2
+1611,13617,2025-09-26 07:55:00,Damaged item,7.33,Receipt,9
+1612,13619,2025-04-15 12:45:00,Wrong item,4.04,Receipt,1
+1613,13627,2025-08-01 07:50:00,Quality issue,98.54,Receipt,4
+1614,13638,2025-09-27 04:24:00,Damaged item,5.44,Receipt,4
+1615,13641,2025-11-06 14:05:00,Not wanted,23.94,Receipt,6
+1616,13643,2025-03-17 03:34:00,Other,27.08,Receipt,6
+1617,13668,2025-04-07 21:03:00,Missing parts,39.87,Receipt,10
+1618,13673,2025-01-19 13:55:00,Quality issue,28.24,Receipt,9
+1619,13684,2026-01-02 13:58:00,Wrong item,36.36,No receipt,11
+1620,13689,2025-08-03 12:10:00,Damaged item,22.16,Receipt,9
+1621,13700,2025-09-23 00:09:00,Not wanted,118.96,Receipt,8
+1622,13706,2025-05-09 01:45:00,Not wanted,3.91,Receipt,10
+1623,13709,2025-05-30 11:07:00,Damaged item,2.0,Receipt,9
+1624,13724,2025-12-25 23:33:00,Not wanted,14.1,Receipt,7
+1625,13727,2025-10-30 18:57:00,Not wanted,17.36,Receipt,2
+1626,13736,2025-12-23 22:55:00,Missing parts,109.85,Receipt,6
+1627,13750,2025-07-07 02:34:00,Damaged item,6.7,Receipt,6
+1628,13770,2025-02-01 05:49:00,Quality issue,69.95,No receipt,7
+1629,13774,2025-09-14 02:10:00,Not wanted,27.01,No receipt,3
+1630,13790,2025-04-07 02:03:00,Quality issue,8.16,Receipt,12
+1631,13800,2025-04-30 12:48:00,Damaged item,31.8,Receipt,2
+1632,13801,2025-03-04 04:18:00,Damaged item,9.82,Receipt,5
+1633,13809,2025-04-18 17:58:00,Not wanted,13.48,No receipt,12
+1634,13810,2025-10-07 11:50:00,Wrong item,9.87,Receipt,10
+1635,13811,2025-05-29 23:29:00,Damaged item,11.89,Receipt,4
+1636,13812,2025-03-12 17:48:00,Damaged item,81.18,Receipt,6
+1637,13819,2025-05-03 04:23:00,Wrong item,21.18,Receipt,5
+1638,13822,2025-11-17 16:21:00,Quality issue,9.39,Receipt,8
+1639,13828,2026-01-24 14:51:00,Quality issue,6.5,Receipt,5
+1640,13829,2025-02-20 18:56:00,Wrong item,55.12,Receipt,7
+1641,13860,2025-12-05 22:37:00,Damaged item,6.26,Receipt,5
+1642,13861,2025-06-19 21:27:00,Missing parts,25.95,Receipt,3
+1643,13867,2025-10-09 17:45:00,Quality issue,50.68,No receipt,1
+1644,13871,2025-04-05 01:56:00,Quality issue,17.28,Receipt,4
+1645,13879,2026-01-09 03:40:00,Not wanted,10.11,Receipt,4
+1646,13881,2025-10-04 11:14:00,Quality issue,26.62,Receipt,2
+1647,13883,2026-01-13 11:45:00,Not wanted,23.68,Receipt,8
+1648,13900,2025-11-27 01:51:00,Not wanted,18.52,Receipt,7
+1649,13911,2025-12-13 09:11:00,Missing parts,10.58,Receipt,10
+1650,13912,2025-09-17 11:32:00,Not wanted,43.82,Receipt,12
+1651,13915,2025-04-27 10:48:00,Quality issue,12.67,Receipt,11
+1652,13921,2025-12-17 15:03:00,Wrong item,10.04,Receipt,3
+1653,13932,2025-04-01 04:01:00,Other,74.26,Receipt,11
+1654,13941,2025-12-24 01:16:00,Missing parts,83.46,Receipt,5
+1655,13946,2025-12-31 17:04:00,Wrong item,16.73,Receipt,6
+1656,13955,2025-08-02 20:46:00,Missing parts,34.56,Receipt,5
+1657,13957,2026-01-14 16:40:00,Damaged item,27.62,Receipt,10
+1658,13962,2025-10-30 08:39:00,Quality issue,67.58,Receipt,4
+1659,13969,2025-06-22 21:03:00,Missing parts,16.71,Receipt,9
+1660,13975,2025-11-12 08:48:00,Quality issue,18.66,Receipt,2
+1661,13978,2025-12-20 10:18:00,Wrong item,9.49,Receipt,11
+1662,13984,2025-08-22 07:00:00,Missing parts,11.04,Receipt,8
+1663,13995,2025-04-20 10:29:00,Wrong item,20.66,Receipt,3
+1664,13998,2025-09-20 21:46:00,Damaged item,30.62,Receipt,3
+1665,14019,2025-12-27 07:37:00,Wrong item,48.12,Receipt,7
+1666,14031,2025-12-13 12:59:00,Wrong item,17.98,Receipt,7
+1667,14046,2025-06-17 00:36:00,Wrong item,24.08,Receipt,12
+1668,14064,2025-10-25 05:30:00,Quality issue,121.77,Receipt,8
+1669,14077,2025-11-16 09:58:00,Other,14.02,Receipt,3
+1670,14084,2025-07-25 23:50:00,Not wanted,35.51,Receipt,9
+1671,14092,2025-07-18 23:38:00,Not wanted,26.5,Receipt,7
+1672,14094,2025-02-15 10:53:00,Damaged item,5.33,No receipt,8
+1673,14118,2025-05-28 12:28:00,Damaged item,83.5,Receipt,1
+1674,14131,2026-01-26 03:36:00,Other,36.66,Receipt,10
+1675,14157,2025-12-23 03:43:00,Damaged item,29.62,Receipt,1
+1676,14160,2025-09-23 02:52:00,Quality issue,44.69,Receipt,8
+1677,14163,2025-06-03 18:52:00,Wrong item,9.11,No receipt,6
+1678,14170,2025-08-25 04:22:00,Wrong item,25.67,Receipt,8
+1679,14195,2026-01-04 17:10:00,Wrong item,59.7,No receipt,4
+1680,14210,2025-09-08 15:48:00,Damaged item,175.86,Receipt,7
+1681,14215,2025-05-19 07:52:00,Not wanted,10.11,Receipt,9
+1682,14218,2025-12-14 09:33:00,Not wanted,28.06,Receipt,3
+1683,14226,2026-01-09 11:18:00,Not wanted,8.37,Receipt,8
+1684,14241,2025-07-04 03:37:00,Quality issue,12.67,Receipt,10
+1685,14245,2025-03-25 04:45:00,Quality issue,40.95,Receipt,5
+1686,14249,2025-07-13 11:16:00,Other,9.96,Receipt,12
+1687,14253,2025-10-14 16:31:00,Quality issue,77.56,Receipt,10
+1688,14256,2025-05-10 04:38:00,Quality issue,14.55,Receipt,10
+1689,14267,2025-02-12 17:18:00,Other,34.84,Receipt,5
+1690,14268,2025-03-19 03:41:00,Not wanted,22.47,Receipt,9
+1691,14284,2025-08-08 17:27:00,Missing parts,34.5,Receipt,4
+1692,14294,2025-12-23 23:19:00,Quality issue,17.32,Receipt,3
+1693,14296,2025-03-28 16:18:00,Damaged item,110.03,Receipt,4
+1694,14301,2025-10-06 03:42:00,Missing parts,24.08,Receipt,2
+1695,14308,2026-01-03 15:55:00,Wrong item,15.42,Receipt,9
+1696,14324,2025-08-12 02:13:00,Quality issue,132.9,Receipt,2
+1697,14327,2025-08-01 08:18:00,Quality issue,18.79,Receipt,8
+1698,14328,2025-05-02 12:02:00,Wrong item,1.96,Receipt,10
+1699,14329,2025-12-11 17:41:00,Not wanted,152.04,Receipt,7
+1700,14335,2025-12-15 22:19:00,Quality issue,52.7,Receipt,6
+1701,14358,2025-09-03 20:22:00,Quality issue,16.49,Receipt,9
+1702,14359,2026-01-01 16:59:00,Damaged item,40.85,Receipt,3
+1703,14361,2025-06-08 19:22:00,Quality issue,35.27,Receipt,2
+1704,14374,2025-10-26 06:05:00,Not wanted,22.2,Receipt,4
+1705,14375,2025-01-31 20:52:00,Damaged item,13.59,Receipt,1
+1706,14394,2025-12-18 21:39:00,Damaged item,36.94,Receipt,6
+1707,14396,2025-09-08 16:59:00,Damaged item,53.69,Receipt,12
+1708,14408,2025-07-30 03:54:00,Other,51.68,Receipt,3
+1709,14453,2025-05-18 07:56:00,Not wanted,104.11,Receipt,7
+1710,14462,2026-01-01 09:19:00,Wrong item,26.67,No receipt,10
+1711,14470,2025-08-16 11:53:00,Damaged item,53.94,Receipt,11
+1712,14486,2025-06-24 23:05:00,Damaged item,2.53,No receipt,1
+1713,14492,2025-09-04 03:38:00,Missing parts,99.1,Receipt,8
+1714,14499,2025-10-19 18:14:00,Quality issue,1.96,Receipt,9
+1715,14500,2025-09-03 04:51:00,Quality issue,47.5,No receipt,4
+1716,14538,2025-11-04 14:08:00,Not wanted,17.65,Receipt,2
+1717,14542,2025-06-15 19:33:00,Missing parts,38.42,Receipt,7
+1718,14548,2025-05-07 05:35:00,Other,25.67,Receipt,7
+1719,14554,2025-12-22 07:19:00,Missing parts,32.18,Receipt,8
+1720,14559,2026-01-05 18:07:00,Damaged item,19.49,Receipt,2
+1721,14564,2026-01-02 13:31:00,Quality issue,98.89,Receipt,9
+1722,14566,2025-07-01 15:17:00,Damaged item,99.41,Receipt,4
+1723,14586,2025-03-02 16:57:00,Not wanted,9.67,Receipt,8
+1724,14597,2025-02-27 19:21:00,Not wanted,83.55,Receipt,7
+1725,14617,2025-03-17 02:53:00,Quality issue,28.13,Receipt,12
+1726,14619,2025-01-31 19:39:00,Not wanted,46.28,Receipt,10
+1727,14621,2026-01-01 11:16:00,Not wanted,23.67,No receipt,4
+1728,14622,2025-12-04 15:06:00,Wrong item,19.87,No receipt,3
+1729,14635,2025-11-23 15:40:00,Not wanted,41.57,Receipt,10
+1730,14639,2026-01-12 04:04:00,Damaged item,47.3,Receipt,2
+1731,14652,2025-11-08 12:09:00,Wrong item,18.89,Receipt,8
+1732,14662,2025-01-26 14:22:00,Other,20.79,Receipt,6
+1733,14669,2025-07-30 07:37:00,Other,20.25,Receipt,10
+1734,14673,2025-09-01 01:05:00,Not wanted,9.11,Receipt,4
+1735,14681,2025-05-02 06:03:00,Not wanted,2.72,Receipt,6
+1736,14694,2025-10-28 10:01:00,Missing parts,53.88,Receipt,9
+1737,14697,2025-06-18 19:51:00,Wrong item,8.31,Receipt,12
+1738,14698,2025-11-28 02:59:00,Other,10.58,No receipt,10
+1739,14705,2025-05-28 19:55:00,Damaged item,16.2,Receipt,9
+1740,14720,2025-02-12 09:17:00,Wrong item,40.3,Receipt,8
+1741,14738,2025-04-02 11:51:00,Missing parts,6.5,Receipt,6
+1742,14740,2025-06-09 06:50:00,Quality issue,58.19,Receipt,6
+1743,14753,2025-08-12 18:28:00,Damaged item,47.77,Receipt,6
+1744,14760,2025-09-08 07:59:00,Wrong item,11.44,No receipt,5
+1745,14771,2025-09-30 10:25:00,Not wanted,6.06,Receipt,1
+1746,14773,2025-09-05 21:33:00,Not wanted,145.63,Receipt,4
+1747,14778,2025-04-13 11:52:00,Wrong item,96.94,Receipt,1
+1748,14820,2025-05-12 15:16:00,Other,13.6,Receipt,7
+1749,14830,2025-01-09 00:41:00,Quality issue,38.34,Receipt,9
+1750,14840,2025-11-22 23:01:00,Other,12.84,Receipt,10
+1751,14843,2025-05-08 18:55:00,Missing parts,101.95,Receipt,8
+1752,14852,2025-09-19 14:52:00,Quality issue,17.09,Receipt,9
+1753,14862,2026-01-17 19:30:00,Wrong item,15.16,Receipt,11
+1754,14868,2025-02-20 05:28:00,Not wanted,8.66,No receipt,3
+1755,14881,2025-01-13 14:11:00,Not wanted,31.78,Receipt,8
+1756,14911,2025-09-25 20:36:00,Quality issue,9.55,Receipt,3
+1757,14917,2025-05-19 06:30:00,Wrong item,16.9,Receipt,10
+1758,14918,2025-10-05 07:41:00,Not wanted,4.95,Receipt,1
+1759,14937,2025-01-26 03:22:00,Not wanted,10.05,Receipt,10
+1760,14938,2026-01-19 21:17:00,Quality issue,48.49,Receipt,11
+1761,14959,2025-02-24 01:54:00,Wrong item,125.91,No receipt,12
+1762,14961,2025-12-12 11:03:00,Not wanted,46.46,No receipt,5
+1763,14969,2025-10-25 13:05:00,Wrong item,33.76,Receipt,9
+1764,14973,2025-07-08 04:53:00,Damaged item,4.23,Receipt,4
+1765,14977,2025-06-06 07:35:00,Not wanted,29.6,Receipt,7
+1766,14978,2025-08-07 16:59:00,Damaged item,21.99,Receipt,10
+1767,14981,2025-12-05 06:20:00,Missing parts,34.19,Receipt,6
+1768,14983,2025-07-27 14:41:00,Not wanted,78.84,Receipt,11
+1769,14996,2025-12-30 20:23:00,Damaged item,73.81,Receipt,3
+1770,15016,2025-05-27 06:49:00,Missing parts,16.23,Receipt,5
+1771,15028,2025-09-14 05:28:00,Missing parts,37.0,Receipt,10
+1772,15030,2025-07-17 03:00:00,Quality issue,34.62,No receipt,9
+1773,15042,2025-10-26 05:20:00,Missing parts,6.5,Receipt,10
+1774,15060,2025-06-03 21:54:00,Not wanted,7.23,Receipt,3
+1775,15069,2025-08-30 18:48:00,Wrong item,42.23,Receipt,10
+1776,15081,2025-05-14 17:47:00,Not wanted,50.32,Receipt,10
+1777,15082,2026-01-10 23:19:00,Quality issue,79.33,Receipt,9
+1778,15085,2025-11-26 03:40:00,Wrong item,41.62,Receipt,7
+1779,15087,2025-02-11 10:04:00,Quality issue,16.49,Receipt,5
+1780,15088,2025-08-04 08:47:00,Quality issue,41.68,Receipt,8
+1781,15095,2025-07-29 05:34:00,Wrong item,37.16,Receipt,4
+1782,15102,2025-08-08 08:05:00,Missing parts,58.05,Receipt,9
+1783,15111,2025-07-11 08:33:00,Not wanted,19.28,No receipt,5
+1784,15123,2025-10-22 13:17:00,Damaged item,37.05,No receipt,5
+1785,15124,2025-11-13 19:48:00,Wrong item,43.44,Receipt,8
+1786,15136,2025-12-15 23:32:00,Not wanted,86.85,Receipt,12
+1787,15138,2025-08-18 01:33:00,Wrong item,22.46,Receipt,3
+1788,15140,2025-03-24 21:34:00,Wrong item,21.33,Receipt,10
+1789,15143,2026-01-08 14:48:00,Missing parts,4.69,Receipt,12
+1790,15144,2026-01-03 01:10:00,Not wanted,94.86,Receipt,9
+1791,15145,2025-07-11 11:36:00,Not wanted,42.61,Receipt,11
+1792,15157,2025-06-10 16:07:00,Wrong item,15.03,Receipt,1
+1793,15162,2025-12-22 18:05:00,Damaged item,0.76,Receipt,4
+1794,15168,2026-01-13 18:29:00,Wrong item,24.42,Receipt,2
+1795,15171,2025-03-01 04:05:00,Not wanted,56.59,Receipt,5
+1796,15179,2025-03-03 02:14:00,Damaged item,41.42,Receipt,2
+1797,15182,2025-05-07 05:25:00,Not wanted,61.49,Receipt,2
+1798,15193,2025-06-02 08:11:00,Not wanted,73.1,No receipt,4
+1799,15201,2025-05-09 06:10:00,Damaged item,14.13,Receipt,3
+1800,15203,2025-03-03 09:44:00,Missing parts,62.48,No receipt,4
+1801,15217,2025-05-16 17:03:00,Quality issue,16.9,Receipt,8
+1802,15221,2025-03-26 23:41:00,Wrong item,97.07,Receipt,4
+1803,15228,2025-11-20 04:39:00,Wrong item,24.57,Receipt,5
+1804,15229,2025-09-30 16:26:00,Damaged item,227.41,No receipt,3
+1805,15242,2025-05-13 17:52:00,Damaged item,68.25,Receipt,6
+1806,15307,2025-12-21 06:57:00,Not wanted,75.05,Receipt,9
+1807,15324,2025-12-20 05:19:00,Other,27.29,No receipt,4
+1808,15325,2025-10-31 03:51:00,Not wanted,5.73,Receipt,10
+1809,15332,2025-02-18 12:38:00,Missing parts,34.12,Receipt,10
+1810,15334,2025-07-20 23:15:00,Not wanted,98.54,Receipt,2
+1811,15343,2025-05-09 18:54:00,Wrong item,18.27,Receipt,4
+1812,15365,2025-01-20 17:43:00,Wrong item,22.31,Receipt,12
+1813,15377,2025-05-05 01:45:00,Not wanted,4.22,Receipt,11
+1814,15379,2025-06-24 14:53:00,Quality issue,23.55,Receipt,2
+1815,15381,2025-09-06 22:01:00,Quality issue,58.88,Receipt,6
+1816,15399,2025-07-23 21:28:00,Wrong item,27.96,Receipt,10
+1817,15401,2026-01-25 04:19:00,Quality issue,41.43,Receipt,10
+1818,15402,2025-09-17 08:41:00,Wrong item,20.3,Receipt,11
+1819,15407,2025-12-03 10:13:00,Damaged item,159.85,Receipt,5
+1820,15412,2025-12-04 00:01:00,Quality issue,18.76,No receipt,2
+1821,15415,2025-08-07 05:47:00,Quality issue,23.54,Receipt,11
+1822,15444,2026-01-04 00:00:00,Wrong item,26.59,Receipt,2
+1823,15453,2025-07-15 01:34:00,Quality issue,61.48,Receipt,9
+1824,15473,2025-10-31 05:15:00,Quality issue,14.87,No receipt,8
+1825,15478,2025-12-29 14:43:00,Wrong item,11.04,Receipt,8
+1826,15485,2025-06-16 16:13:00,Damaged item,60.25,Receipt,2
+1827,15492,2025-08-31 04:57:00,Quality issue,14.23,Receipt,11
+1828,15494,2025-12-04 06:18:00,Other,241.7,Receipt,9
+1829,15498,2025-05-24 03:51:00,Missing parts,36.13,Receipt,11
+1830,15499,2025-08-11 16:06:00,Damaged item,15.05,Receipt,12
+1831,15508,2026-01-23 18:11:00,Missing parts,9.1,Receipt,9
+1832,15519,2025-10-22 23:48:00,Damaged item,142.02,Receipt,1
+1833,15526,2026-01-24 18:31:00,Quality issue,141.7,Receipt,12
+1834,15533,2025-02-11 08:57:00,Missing parts,4.63,Receipt,5
+1835,15539,2025-12-13 19:27:00,Other,35.6,Receipt,2
+1836,15543,2025-08-26 08:37:00,Not wanted,8.97,Receipt,7
+1837,15546,2025-06-26 09:46:00,Not wanted,54.51,Receipt,2
+1838,15549,2025-07-07 01:06:00,Damaged item,18.46,Receipt,11
+1839,15563,2026-01-05 17:18:00,Damaged item,11.73,Receipt,5
+1840,15567,2025-09-17 08:04:00,Quality issue,23.38,Receipt,9
+1841,15581,2025-06-18 01:02:00,Not wanted,85.34,No receipt,1
+1842,15597,2025-11-14 11:10:00,Not wanted,9.17,Receipt,6
+1843,15618,2025-08-06 23:32:00,Damaged item,2.42,Receipt,1
+1844,15620,2025-03-07 04:54:00,Quality issue,40.78,Receipt,11
+1845,15630,2025-05-11 14:30:00,Missing parts,90.04,Receipt,7
+1846,15634,2025-05-03 03:48:00,Quality issue,61.46,Receipt,5
+1847,15652,2025-05-30 20:57:00,Wrong item,4.22,Receipt,1
+1848,15656,2025-11-18 14:39:00,Missing parts,9.85,Receipt,12
+1849,15675,2025-09-11 06:56:00,Missing parts,15.49,Receipt,10
+1850,15688,2025-08-30 18:06:00,Quality issue,19.04,Receipt,6
+1851,15692,2025-06-13 13:12:00,Damaged item,5.54,Receipt,1
+1852,15693,2025-04-17 16:00:00,Not wanted,7.58,Receipt,12
+1853,15715,2025-11-21 22:22:00,Not wanted,88.61,Receipt,10
+1854,15722,2025-12-08 04:43:00,Wrong item,14.71,Receipt,7
+1855,15739,2026-01-01 11:00:00,Not wanted,6.06,Receipt,5
+1856,15741,2026-01-10 01:59:00,Damaged item,7.26,Receipt,4
+1857,15742,2025-12-05 07:37:00,Damaged item,10.11,Receipt,8
+1858,15743,2025-09-09 14:48:00,Wrong item,97.94,Receipt,1
+1859,15761,2025-12-26 06:35:00,Wrong item,36.12,Receipt,3
+1860,15762,2025-03-25 22:52:00,Damaged item,5.4,Receipt,10
+1861,15765,2025-12-18 19:23:00,Not wanted,67.12,Receipt,4
+1862,15769,2025-08-17 20:15:00,Wrong item,29.9,Receipt,10
+1863,15773,2025-02-12 08:13:00,Quality issue,9.26,Receipt,6
+1864,15782,2025-06-05 22:10:00,Quality issue,58.06,Receipt,7
+1865,15784,2025-03-17 07:30:00,Other,66.55,Receipt,8
+1866,15785,2025-07-25 00:26:00,Quality issue,91.29,Receipt,12
+1867,15787,2025-03-10 19:20:00,Quality issue,15.07,Receipt,4
+1868,15799,2025-08-09 16:30:00,Damaged item,96.29,Receipt,10
+1869,15800,2025-10-16 16:20:00,Other,72.91,Receipt,1
+1870,15810,2025-08-17 00:57:00,Not wanted,107.13,Receipt,1
+1871,15815,2025-09-19 21:33:00,Damaged item,191.17,No receipt,12
+1872,15831,2025-08-19 02:38:00,Wrong item,10.07,No receipt,3
+1873,15832,2025-03-07 11:46:00,Wrong item,5.7,Receipt,9
+1874,15838,2025-09-18 10:28:00,Wrong item,30.05,Receipt,3
+1875,15850,2025-11-08 12:43:00,Damaged item,36.08,Receipt,4
+1876,15852,2025-12-22 22:40:00,Wrong item,42.52,Receipt,8
+1877,15858,2025-06-24 10:21:00,Quality issue,20.3,Receipt,1
+1878,15867,2025-10-07 03:54:00,Other,14.27,Receipt,9
+1879,15877,2025-11-22 18:52:00,Not wanted,150.77,Receipt,9
+1880,15887,2025-04-06 00:19:00,Wrong item,159.82,Receipt,7
+1881,15892,2026-01-17 05:04:00,Quality issue,16.9,Receipt,3
+1882,15893,2025-02-01 03:26:00,Wrong item,30.38,Receipt,7
+1883,15904,2025-08-11 11:57:00,Damaged item,96.42,Receipt,3
+1884,15906,2025-02-24 23:46:00,Not wanted,24.34,Receipt,8
+1885,15910,2025-12-22 13:56:00,Quality issue,4.3,Receipt,7
+1886,15915,2025-02-03 12:42:00,Other,17.06,Receipt,2
+1887,15934,2025-09-03 18:41:00,Other,21.54,No receipt,5
+1888,15935,2025-12-29 15:11:00,Quality issue,90.02,Receipt,1
+1889,15936,2025-11-06 01:38:00,Damaged item,35.07,Receipt,2
+1890,15938,2025-06-07 01:06:00,Damaged item,6.01,Receipt,3
+1891,15939,2025-12-22 17:25:00,Not wanted,20.41,Receipt,8
+1892,15942,2025-11-08 00:39:00,Wrong item,8.62,No receipt,10
+1893,15952,2025-12-03 11:10:00,Quality issue,87.75,Receipt,2
+1894,15954,2025-07-02 23:48:00,Not wanted,3.52,Receipt,5
+1895,15957,2025-10-11 03:56:00,Other,11.88,Receipt,7
+1896,15963,2025-02-16 17:31:00,Damaged item,81.18,Receipt,6
+1897,15966,2025-08-09 16:39:00,Wrong item,24.68,Receipt,4
+1898,15972,2025-05-01 02:32:00,Damaged item,30.34,Receipt,11
+1899,15974,2025-02-11 01:54:00,Not wanted,22.27,Receipt,10
+1900,15994,2025-06-27 01:48:00,Not wanted,24.77,Receipt,5
+1901,16022,2025-05-26 19:44:00,Damaged item,2.79,Receipt,10
+1902,16026,2025-01-26 12:37:00,Quality issue,6.47,Receipt,4
+1903,16029,2025-08-12 21:33:00,Not wanted,9.19,Receipt,11
+1904,16043,2025-10-16 02:33:00,Damaged item,34.47,Receipt,8
+1905,16063,2025-07-31 16:38:00,Other,43.96,No receipt,6
+1906,16064,2025-12-05 16:24:00,Damaged item,9.26,Receipt,4
+1907,16071,2025-02-15 16:45:00,Wrong item,24.69,Receipt,5
+1908,16074,2026-01-05 11:31:00,Not wanted,27.26,Receipt,5
+1909,16093,2025-12-21 18:35:00,Damaged item,64.74,Receipt,2
+1910,16094,2025-07-08 10:18:00,Quality issue,18.57,Receipt,10
+1911,16113,2025-06-19 02:27:00,Wrong item,154.86,Receipt,7
+1912,16130,2026-01-11 15:01:00,Damaged item,50.2,Receipt,1
+1913,16142,2025-03-04 07:08:00,Not wanted,59.06,Receipt,11
+1914,16146,2025-09-30 03:26:00,Wrong item,46.08,Receipt,6
+1915,16148,2025-06-17 00:29:00,Damaged item,141.67,Receipt,6
+1916,16165,2026-01-26 07:30:00,Other,15.38,Receipt,4
+1917,16171,2025-07-07 17:17:00,Quality issue,24.64,Receipt,9
+1918,16174,2025-05-07 18:28:00,Not wanted,7.23,Receipt,3
+1919,16177,2025-11-08 20:19:00,Damaged item,130.34,Receipt,5
+1920,16182,2025-03-22 10:28:00,Quality issue,5.96,No receipt,5
+1921,16188,2025-06-20 23:10:00,Not wanted,22.42,Receipt,1
+1922,16191,2025-07-07 06:22:00,Damaged item,86.57,Receipt,8
+1923,16210,2025-06-30 09:01:00,Not wanted,79.56,Receipt,1
+1924,16212,2025-10-21 16:04:00,Not wanted,1.05,Receipt,9
+1925,16219,2025-08-17 01:15:00,Wrong item,4.04,Receipt,10
+1926,16229,2025-11-01 17:03:00,Other,201.99,Receipt,3
+1927,16230,2025-10-01 20:29:00,Quality issue,52.3,Receipt,12
+1928,16234,2025-05-12 11:38:00,Quality issue,21.41,Receipt,7
+1929,16244,2025-02-03 21:52:00,Wrong item,6.5,Receipt,4
+1930,16250,2025-03-10 07:30:00,Missing parts,3.78,Receipt,12
+1931,16254,2025-11-07 08:44:00,Quality issue,9.5,Receipt,8
+1932,16258,2026-01-17 03:22:00,Damaged item,70.53,No receipt,5
+1933,16269,2025-09-13 03:57:00,Wrong item,5.73,Receipt,8
+1934,16285,2025-02-07 16:38:00,Not wanted,2.62,Receipt,8
+1935,16286,2025-02-11 01:08:00,Wrong item,13.73,Receipt,6
+1936,16291,2025-12-28 10:43:00,Quality issue,8.04,Receipt,6
+1937,16293,2025-09-14 09:53:00,Quality issue,57.77,Receipt,9
+1938,16298,2025-08-14 03:35:00,Quality issue,39.74,Receipt,10
+1939,16304,2026-01-10 13:55:00,Wrong item,50.27,Receipt,2
+1940,16307,2025-12-10 05:30:00,Other,1.32,Receipt,3
+1941,16331,2025-12-30 23:51:00,Other,14.23,Receipt,12
+1942,16363,2025-03-06 14:40:00,Damaged item,6.8,Receipt,6
+1943,16369,2025-07-08 05:17:00,Not wanted,67.64,Receipt,12
+1944,16371,2026-01-05 21:57:00,Quality issue,11.48,Receipt,9
+1945,16390,2025-05-05 01:27:00,Other,48.03,Receipt,5
+1946,16398,2025-12-29 10:20:00,Damaged item,57.32,Receipt,4
+1947,16399,2025-12-17 11:31:00,Not wanted,31.67,Receipt,7
+1948,16428,2025-05-10 08:50:00,Damaged item,1.44,No receipt,9
+1949,16437,2026-01-17 06:59:00,Not wanted,46.57,Receipt,8
+1950,16442,2025-04-13 17:21:00,Missing parts,3.52,Receipt,11
+1951,16443,2025-07-22 20:45:00,Not wanted,29.66,Receipt,4
+1952,16454,2025-02-13 02:33:00,Other,6.83,Receipt,10
+1953,16461,2025-11-18 18:13:00,Wrong item,9.23,Receipt,8
+1954,16463,2025-05-08 19:27:00,Other,33.26,Receipt,5
+1955,16467,2026-01-27 13:32:00,Not wanted,13.11,Receipt,3
+1956,16469,2025-04-28 12:42:00,Damaged item,21.21,Receipt,8
+1957,16474,2025-07-16 16:28:00,Other,31.67,Receipt,9
+1958,16476,2025-05-08 15:57:00,Wrong item,38.06,Receipt,12
+1959,16480,2025-10-29 22:46:00,Other,13.76,No receipt,1
+1960,16489,2025-12-26 14:38:00,Wrong item,65.16,Receipt,2
+1961,16493,2025-03-18 16:25:00,Not wanted,31.67,Receipt,3
+1962,16504,2025-04-09 07:39:00,Missing parts,22.75,Receipt,7
+1963,16510,2025-10-15 17:46:00,Wrong item,46.71,Receipt,6
+1964,16516,2025-04-30 15:09:00,Wrong item,121.98,Receipt,5
+1965,16520,2025-05-09 04:53:00,Other,65.15,Receipt,5
+1966,16528,2025-08-23 13:33:00,Quality issue,94.96,Receipt,11
+1967,16539,2025-07-09 06:14:00,Quality issue,8.68,Receipt,8
+1968,16553,2025-12-07 09:45:00,Other,168.45,Receipt,11
+1969,16563,2025-11-22 23:31:00,Damaged item,50.88,Receipt,10
+1970,16566,2025-10-11 17:12:00,Damaged item,12.57,Receipt,12
+1971,16575,2025-11-01 03:31:00,Wrong item,1.52,Receipt,8
+1972,16584,2025-09-26 01:03:00,Damaged item,19.06,Receipt,6
+1973,16590,2025-05-14 23:48:00,Quality issue,7.49,Receipt,5
+1974,16592,2025-04-06 09:03:00,Wrong item,33.34,Receipt,4
+1975,16601,2025-12-03 05:18:00,Quality issue,40.48,Receipt,11
+1976,16605,2025-08-06 22:35:00,Quality issue,39.64,Receipt,8
+1977,16613,2025-11-28 19:34:00,Damaged item,18.93,Receipt,9
+1978,16618,2025-05-24 18:00:00,Missing parts,26.86,Receipt,3
+1979,16621,2025-07-15 06:10:00,Damaged item,51.84,Receipt,9
+1980,16623,2025-02-14 04:38:00,Quality issue,9.48,Receipt,1
+1981,16639,2025-11-18 02:08:00,Not wanted,43.78,Receipt,3
+1982,16656,2025-04-07 11:13:00,Wrong item,57.95,Receipt,3
+1983,16659,2025-06-08 08:15:00,Other,54.8,Receipt,12
+1984,16666,2025-08-25 10:01:00,Damaged item,122.03,Receipt,2
+1985,16674,2025-09-27 22:35:00,Damaged item,5.58,Receipt,6
+1986,16675,2025-08-20 13:26:00,Quality issue,7.96,Receipt,6
+1987,16686,2025-03-04 19:56:00,Quality issue,8.68,Receipt,6
+1988,16690,2025-09-14 23:29:00,Wrong item,10.62,Receipt,12
+1989,16699,2025-03-14 02:13:00,Not wanted,80.24,Receipt,6
+1990,16704,2025-12-03 19:12:00,Wrong item,56.32,Receipt,10
+1991,16706,2025-04-03 12:11:00,Damaged item,34.53,No receipt,7
+1992,16712,2025-11-18 10:08:00,Damaged item,25.34,Receipt,9
+1993,16722,2025-08-24 03:37:00,Damaged item,6.63,Receipt,5
+1994,16735,2025-12-22 02:23:00,Damaged item,12.47,Receipt,8
+1995,16737,2025-12-29 09:56:00,Wrong item,66.95,No receipt,10
+1996,16763,2025-09-04 09:01:00,Quality issue,8.45,Receipt,9
+1997,16764,2025-06-04 03:09:00,Damaged item,38.03,No receipt,4
+1998,16774,2025-09-07 21:04:00,Damaged item,10.38,Receipt,2
+1999,16792,2025-12-16 10:42:00,Quality issue,125.49,Receipt,1
+2000,16795,2025-09-24 11:38:00,Quality issue,64.56,Receipt,7
+2001,16796,2025-04-13 08:00:00,Wrong item,57.52,Receipt,8
+2002,16800,2025-04-19 12:14:00,Missing parts,31.48,Receipt,12
+2003,16802,2025-12-10 07:32:00,Not wanted,25.01,Receipt,7
+2004,16805,2025-11-18 08:16:00,Not wanted,16.06,Receipt,9
+2005,16808,2025-12-24 13:32:00,Not wanted,97.67,Receipt,1
+2006,16809,2025-12-20 23:58:00,Missing parts,69.43,Receipt,11
+2007,16832,2026-01-11 18:23:00,Wrong item,77.08,Receipt,3
+2008,16833,2025-05-05 08:45:00,Not wanted,25.95,Receipt,9
+2009,16834,2025-06-27 02:18:00,Not wanted,50.33,No receipt,4
+2010,16839,2025-04-23 07:37:00,Not wanted,10.34,Receipt,12
+2011,16845,2025-01-22 10:30:00,Damaged item,16.49,Receipt,7
+2012,16857,2025-12-12 13:45:00,Quality issue,63.92,Receipt,9
+2013,16869,2025-08-17 10:54:00,Quality issue,41.64,Receipt,6
+2014,16872,2025-11-07 21:23:00,Damaged item,45.77,No receipt,11
+2015,16884,2025-09-04 09:46:00,Other,10.56,Receipt,6
+2016,16886,2026-01-11 05:34:00,Not wanted,18.52,Receipt,8
+2017,16904,2025-02-13 02:18:00,Not wanted,49.21,Receipt,5
+2018,16910,2025-08-22 14:24:00,Damaged item,27.2,Receipt,7
+2019,16915,2025-12-07 21:29:00,Not wanted,14.46,Receipt,2
+2020,16921,2025-06-05 12:58:00,Wrong item,16.05,Receipt,9
+2021,16925,2025-07-19 00:42:00,Not wanted,168.12,Receipt,12
+2022,16926,2025-01-19 18:53:00,Wrong item,12.92,Receipt,11
+2023,16934,2025-10-12 18:03:00,Quality issue,19.95,Receipt,1
+2024,16943,2026-01-03 11:57:00,Not wanted,51.86,Receipt,12
+2025,16958,2025-10-14 12:16:00,Not wanted,49.18,Receipt,1
+2026,16959,2025-03-05 19:33:00,Quality issue,37.44,Receipt,3
+2027,16964,2025-11-04 21:14:00,Other,74.05,Receipt,5
+2028,16966,2025-03-04 02:27:00,Other,53.83,Receipt,5
+2029,16967,2026-01-24 16:33:00,Not wanted,18.52,Receipt,3
+2030,16968,2025-01-31 01:00:00,Damaged item,24.86,Receipt,10
+2031,16991,2025-08-20 00:47:00,Not wanted,37.67,Receipt,5
+2032,17007,2025-04-24 13:18:00,Damaged item,29.33,Receipt,9
+2033,17014,2025-06-18 17:03:00,Not wanted,19.55,Receipt,4
+2034,17017,2025-02-21 19:08:00,Wrong item,56.71,No receipt,5
+2035,17018,2025-09-04 02:40:00,Not wanted,4.57,Receipt,10
+2036,17026,2025-01-20 23:10:00,Damaged item,21.4,Receipt,6
+2037,17029,2025-02-15 16:53:00,Damaged item,6.03,No receipt,11
+2038,17037,2025-02-12 04:17:00,Damaged item,35.47,Receipt,8
+2039,17039,2025-12-20 10:07:00,Quality issue,57.21,Receipt,3
+2040,17044,2025-04-23 17:04:00,Wrong item,16.9,Receipt,2
+2041,17073,2025-06-05 07:45:00,Not wanted,5.43,Receipt,5
+2042,17119,2025-04-21 08:32:00,Not wanted,36.91,Receipt,4
+2043,17126,2025-10-19 09:21:00,Wrong item,32.36,Receipt,8
+2044,17132,2026-01-20 01:10:00,Wrong item,163.53,No receipt,12
+2045,17135,2025-06-04 03:53:00,Wrong item,18.95,Receipt,1
+2046,17142,2025-10-01 14:36:00,Not wanted,20.63,No receipt,7
+2047,17149,2025-06-29 11:58:00,Wrong item,55.38,Receipt,7
+2048,17166,2025-10-11 03:03:00,Damaged item,16.1,Receipt,12
+2049,17170,2026-01-25 19:10:00,Other,0.76,Receipt,2
+2050,17193,2025-08-20 03:35:00,Wrong item,6.07,Receipt,9
+2051,17200,2025-10-05 05:20:00,Quality issue,26.27,Receipt,8
+2052,17209,2025-08-27 06:28:00,Damaged item,106.97,Receipt,10
+2053,17215,2025-12-31 15:22:00,Not wanted,42.85,Receipt,2
+2054,17217,2025-10-11 17:24:00,Wrong item,17.57,Receipt,2
+2055,17220,2025-10-04 08:34:00,Not wanted,8.59,Receipt,2
+2056,17230,2025-06-11 09:12:00,Not wanted,40.92,Receipt,1
+2057,17237,2025-01-31 01:22:00,Wrong item,5.41,Receipt,11
+2058,17248,2025-02-01 12:09:00,Not wanted,66.17,No receipt,6
+2059,17253,2025-10-29 05:06:00,Damaged item,39.85,No receipt,7
+2060,17259,2025-11-15 00:16:00,Wrong item,2.79,Receipt,3
+2061,17265,2025-12-30 21:37:00,Quality issue,52.24,No receipt,12
+2062,17312,2025-05-11 16:23:00,Wrong item,11.04,Receipt,8
+2063,17320,2025-01-20 12:00:00,Damaged item,159.81,Receipt,10
+2064,17328,2025-05-10 12:15:00,Quality issue,3.91,Receipt,8
+2065,17334,2025-11-26 13:03:00,Wrong item,2.93,Receipt,7
+2066,17340,2025-07-28 23:29:00,Damaged item,25.02,Receipt,7
+2067,17343,2025-06-14 19:53:00,Not wanted,17.98,Receipt,5
+2068,17363,2025-04-28 12:10:00,Damaged item,25.63,Receipt,8
+2069,17365,2025-09-21 23:29:00,Damaged item,90.67,Receipt,5
+2070,17380,2025-10-20 13:09:00,Not wanted,2.1,Receipt,6
+2071,17382,2025-08-12 18:12:00,Damaged item,30.78,Receipt,8
+2072,17398,2025-08-31 23:15:00,Damaged item,28.16,Receipt,9
+2073,17403,2025-12-12 22:31:00,Other,12.2,Receipt,11
+2074,17408,2025-03-14 02:13:00,Quality issue,8.97,Receipt,1
+2075,17413,2026-01-02 03:01:00,Damaged item,59.2,Receipt,2
+2076,17420,2025-12-15 14:00:00,Damaged item,20.8,Receipt,8
+2077,17427,2025-09-18 06:44:00,Damaged item,34.95,Receipt,10
+2078,17429,2025-04-12 17:27:00,Damaged item,4.16,Receipt,12
+2079,17443,2025-12-31 04:35:00,Quality issue,98.35,No receipt,7
+2080,17459,2025-08-19 20:25:00,Quality issue,118.78,Receipt,12
+2081,17465,2025-07-28 14:06:00,Missing parts,22.29,Receipt,3
+2082,17471,2025-08-21 15:48:00,Quality issue,1.43,Receipt,9
+2083,17477,2025-01-23 14:19:00,Not wanted,28.11,Receipt,7
+2084,17480,2025-06-14 12:57:00,Wrong item,9.1,Receipt,9
+2085,17486,2025-08-22 08:08:00,Wrong item,98.54,Receipt,3
+2086,17509,2025-01-27 22:34:00,Wrong item,163.44,Receipt,11
+2087,17531,2025-12-23 10:52:00,Quality issue,30.97,Receipt,1
+2088,17534,2025-02-21 00:37:00,Not wanted,77.39,Receipt,12
+2089,17538,2025-11-07 08:10:00,Damaged item,6.06,Receipt,2
+2090,17539,2025-08-14 20:00:00,Not wanted,33.59,Receipt,1
+2091,17551,2025-08-08 07:16:00,Damaged item,17.08,Receipt,10
+2092,17566,2025-12-13 13:10:00,Quality issue,23.64,Receipt,11
+2093,17567,2025-12-24 10:44:00,Wrong item,11.04,Receipt,11
+2094,17569,2025-03-19 23:26:00,Not wanted,17.44,Receipt,6
+2095,17572,2025-04-13 12:30:00,Quality issue,35.54,Receipt,1
+2096,17573,2025-10-15 05:24:00,Other,36.98,Receipt,12
+2097,17589,2025-01-28 01:51:00,Wrong item,14.56,No receipt,7
+2098,17597,2025-09-16 00:44:00,Not wanted,3.79,Receipt,1
+2099,17604,2025-02-11 13:53:00,Missing parts,9.1,Receipt,10
+2100,17611,2025-09-12 10:48:00,Not wanted,43.01,No receipt,11
+2101,17618,2025-06-08 00:23:00,Not wanted,6.8,Receipt,6
+2102,17621,2025-06-04 19:49:00,Other,14.08,Receipt,6
+2103,17653,2025-03-15 00:27:00,Other,65.48,Receipt,5
+2104,17676,2025-06-20 22:07:00,Quality issue,106.55,No receipt,6
+2105,17689,2026-01-08 11:26:00,Wrong item,82.91,Receipt,2
+2106,17690,2025-07-05 05:11:00,Damaged item,36.87,Receipt,3
+2107,17692,2025-10-29 16:01:00,Other,22.9,Receipt,3
+2108,17735,2025-09-15 14:00:00,Not wanted,32.36,Receipt,10
+2109,17736,2025-08-25 16:31:00,Damaged item,5.73,No receipt,4
+2110,17738,2025-10-29 08:39:00,Not wanted,0.89,No receipt,5
+2111,17742,2025-05-19 23:31:00,Quality issue,84.49,No receipt,1
+2112,17757,2025-12-16 12:28:00,Not wanted,37.32,Receipt,4
+2113,17758,2025-11-14 02:35:00,Not wanted,4.96,Receipt,2
+2114,17766,2025-12-31 19:21:00,Wrong item,8.09,Receipt,12
+2115,17773,2025-02-15 05:14:00,Missing parts,29.74,Receipt,3
+2116,17778,2025-02-21 18:20:00,Not wanted,62.53,Receipt,9
+2117,17782,2025-09-04 17:03:00,Wrong item,33.11,Receipt,11
+2118,17788,2026-01-06 06:27:00,Wrong item,60.44,No receipt,3
+2119,17817,2026-01-07 17:08:00,Missing parts,59.02,No receipt,6
+2120,17821,2025-10-18 21:11:00,Not wanted,19.71,Receipt,4
+2121,17823,2025-11-05 22:09:00,Wrong item,24.4,No receipt,7
+2122,17832,2025-07-13 04:46:00,Quality issue,14.35,Receipt,7
+2123,17836,2025-12-24 06:16:00,Damaged item,1.05,Receipt,8
+2124,17838,2025-11-09 17:20:00,Damaged item,30.49,Receipt,8
+2125,17845,2025-12-27 12:43:00,Damaged item,33.18,Receipt,11
+2126,17848,2025-03-04 20:59:00,Other,36.35,Receipt,4
+2127,17857,2025-10-13 11:15:00,Damaged item,22.75,Receipt,4
+2128,17883,2025-03-22 18:24:00,Quality issue,5.69,Receipt,6
+2129,17893,2025-06-14 09:24:00,Not wanted,35.94,Receipt,4
+2130,17896,2025-04-20 08:29:00,Damaged item,25.3,Receipt,7
+2131,17898,2025-11-15 00:46:00,Wrong item,48.52,Receipt,11
+2132,17899,2025-11-27 23:22:00,Wrong item,12.05,Receipt,2
+2133,17903,2025-10-10 10:07:00,Not wanted,52.77,Receipt,5
+2134,17912,2025-06-09 14:52:00,Damaged item,13.02,No receipt,2
+2135,17920,2025-03-04 13:46:00,Other,3.85,Receipt,1
+2136,17923,2025-02-15 15:00:00,Not wanted,159.97,Receipt,7
+2137,17946,2025-01-24 18:55:00,Missing parts,16.9,Receipt,3
+2138,17959,2025-12-19 20:47:00,Not wanted,4.33,Receipt,12
+2139,17971,2025-12-13 00:18:00,Quality issue,11.91,Receipt,9
+2140,17972,2025-09-08 08:29:00,Quality issue,17.06,Receipt,11
+2141,17979,2025-10-22 19:29:00,Not wanted,112.94,Receipt,9
+2142,17987,2025-04-20 04:10:00,Quality issue,13.16,No receipt,6
+2143,17993,2025-10-13 10:00:00,Not wanted,30.45,Receipt,6
+2144,17997,2025-10-03 21:31:00,Not wanted,83.46,Receipt,8
+2145,18004,2025-11-08 03:04:00,Quality issue,9.84,Receipt,10
+2146,18013,2025-10-10 03:04:00,Damaged item,47.62,Receipt,12
+2147,18035,2025-10-08 13:43:00,Damaged item,25.74,Receipt,1
+2148,18037,2025-06-23 23:37:00,Other,126.28,Receipt,1
+2149,18055,2025-05-05 17:54:00,Quality issue,58.29,Receipt,2
+2150,18056,2025-04-09 08:15:00,Quality issue,81.53,Receipt,12
+2151,18070,2025-05-18 10:39:00,Not wanted,7.58,Receipt,8
+2152,18079,2025-12-18 09:02:00,Damaged item,25.09,Receipt,3
+2153,18081,2026-01-06 10:30:00,Other,16.04,Receipt,8
+2154,18092,2026-01-26 04:14:00,Wrong item,1.93,Receipt,9
+2155,18097,2025-07-03 05:33:00,Quality issue,2.9,Receipt,8
+2156,18111,2025-06-01 09:52:00,Damaged item,14.2,Receipt,5
+2157,18112,2026-01-30 09:38:00,Quality issue,24.73,Receipt,2
+2158,18115,2025-08-24 20:08:00,Missing parts,16.02,Receipt,5
+2159,18121,2025-10-19 22:39:00,Damaged item,13.82,Receipt,5
+2160,18128,2025-08-03 04:44:00,Other,64.45,Receipt,1
+2161,18130,2025-05-08 22:55:00,Missing parts,53.12,Receipt,11
+2162,18137,2025-01-27 05:32:00,Not wanted,37.2,Receipt,1
+2163,18147,2025-08-12 18:14:00,Not wanted,42.23,Receipt,12
+2164,18151,2025-08-20 23:43:00,Wrong item,18.52,Receipt,3
+2165,18152,2025-05-31 10:18:00,Quality issue,28.64,No receipt,12
+2166,18154,2025-11-09 23:18:00,Damaged item,38.67,Receipt,2
+2167,18173,2025-12-03 19:52:00,Not wanted,34.33,Receipt,8
+2168,18208,2025-10-30 12:46:00,Wrong item,36.92,Receipt,7
+2169,18209,2025-06-08 17:53:00,Damaged item,31.3,Receipt,5
+2170,18212,2025-11-06 14:12:00,Not wanted,44.49,Receipt,1
+2171,18252,2025-08-16 13:37:00,Wrong item,11.46,Receipt,2
+2172,18259,2025-11-01 07:56:00,Wrong item,5.28,Receipt,1
+2173,18260,2025-07-14 09:55:00,Other,17.2,No receipt,9
+2174,18263,2025-08-22 03:29:00,Damaged item,76.78,Receipt,8
+2175,18268,2025-03-17 07:03:00,Other,5.69,Receipt,11
+2176,18286,2025-11-03 02:13:00,Not wanted,29.3,Receipt,4
+2177,18309,2025-05-25 04:25:00,Not wanted,16.63,Receipt,4
+2178,18313,2025-07-01 05:58:00,Not wanted,74.02,Receipt,4
+2179,18323,2025-09-29 03:54:00,Missing parts,28.04,No receipt,12
+2180,18326,2025-04-25 04:06:00,Quality issue,11.46,Receipt,4
+2181,18329,2025-12-16 08:27:00,Damaged item,19.57,Receipt,12
+2182,18341,2025-03-31 04:40:00,Quality issue,7.99,Receipt,8
+2183,18357,2025-02-18 18:31:00,Not wanted,2.29,Receipt,8
+2184,18365,2025-12-10 13:50:00,Other,25.12,Receipt,2
+2185,18381,2025-12-01 19:59:00,Damaged item,27.64,Receipt,10
+2186,18392,2025-12-10 08:25:00,Not wanted,5.16,Receipt,2
+2187,18422,2025-07-13 19:28:00,Wrong item,37.49,Receipt,4
+2188,18436,2025-03-28 18:48:00,Other,115.54,Receipt,4
+2189,18438,2025-02-26 20:49:00,Wrong item,39.95,Receipt,8
+2190,18439,2026-01-02 14:17:00,Not wanted,10.95,Receipt,9
+2191,18440,2025-09-08 22:29:00,Missing parts,8.16,Receipt,2
+2192,18441,2025-09-29 16:05:00,Not wanted,27.14,Receipt,7
+2193,18460,2025-06-14 22:29:00,Other,18.7,Receipt,8
+2194,18474,2026-01-23 03:27:00,Damaged item,27.18,Receipt,2
+2195,18476,2025-10-08 13:20:00,Not wanted,37.26,No receipt,3
+2196,18478,2025-02-07 19:25:00,Missing parts,41.35,No receipt,10
+2197,18480,2025-05-10 20:05:00,Damaged item,53.29,Receipt,1
+2198,18483,2025-02-06 00:42:00,Damaged item,25.55,Receipt,12
+2199,18487,2025-04-20 19:58:00,Not wanted,4.97,Receipt,5
+2200,18491,2025-08-25 03:49:00,Quality issue,89.61,Receipt,11
+2201,18494,2025-02-24 12:01:00,Not wanted,65.13,Receipt,5
+2202,18496,2026-01-14 06:14:00,Quality issue,20.59,Receipt,1
+2203,18510,2025-11-18 20:56:00,Other,90.25,Receipt,5
+2204,18560,2025-06-27 22:01:00,Quality issue,58.17,No receipt,4
+2205,18576,2025-05-30 03:35:00,Quality issue,117.4,No receipt,1
+2206,18582,2025-03-11 04:19:00,Wrong item,25.69,Receipt,4
+2207,18585,2025-09-13 10:26:00,Not wanted,37.59,Receipt,8
+2208,18611,2025-08-05 03:56:00,Wrong item,66.94,Receipt,1
+2209,18612,2025-03-01 02:11:00,Other,28.17,Receipt,4
+2210,18613,2025-02-19 14:53:00,Missing parts,1.93,No receipt,4
+2211,18618,2025-10-11 03:52:00,Not wanted,21.84,Receipt,4
+2212,18625,2025-12-21 08:59:00,Damaged item,67.4,Receipt,12
+2213,18627,2025-03-04 03:53:00,Damaged item,37.91,Receipt,3
+2214,18632,2025-01-23 03:27:00,Other,5.99,Receipt,9
+2215,18641,2025-05-01 04:37:00,Wrong item,5.15,Receipt,2
+2216,18652,2025-12-03 10:54:00,Quality issue,2.53,Receipt,2
+2217,18654,2025-09-23 15:07:00,Missing parts,39.56,Receipt,7
+2218,18660,2025-08-18 06:36:00,Quality issue,21.22,Receipt,5
+2219,18661,2025-10-27 16:43:00,Damaged item,14.96,No receipt,12
+2220,18666,2025-09-12 00:07:00,Wrong item,49.28,Receipt,9
+2221,18667,2025-04-18 03:04:00,Wrong item,50.66,No receipt,4
+2222,18668,2025-12-19 20:22:00,Wrong item,22.0,Receipt,10
+2223,18676,2025-06-09 02:12:00,Wrong item,63.13,Receipt,5
+2224,18683,2025-09-18 06:50:00,Not wanted,6.06,No receipt,4
+2225,18685,2025-11-19 11:19:00,Damaged item,49.5,Receipt,12
+2226,18692,2025-10-19 04:19:00,Not wanted,116.98,Receipt,1
+2227,18704,2025-12-19 23:48:00,Not wanted,48.73,Receipt,10
+2228,18708,2025-07-01 22:38:00,Damaged item,16.14,No receipt,3
+2229,18735,2025-05-13 23:05:00,Missing parts,85.15,Receipt,8
+2230,18747,2025-07-22 07:46:00,Not wanted,18.2,Receipt,11
+2231,18752,2025-07-28 23:37:00,Not wanted,9.96,Receipt,5
+2232,18754,2025-10-16 21:42:00,Wrong item,15.27,Receipt,9
+2233,18788,2025-12-26 22:51:00,Missing parts,26.01,No receipt,1
+2234,18790,2026-01-19 00:29:00,Damaged item,47.51,No receipt,11
+2235,18791,2025-08-24 18:34:00,Wrong item,30.19,Receipt,12
+2236,18816,2025-11-27 06:51:00,Damaged item,3.05,No receipt,3
+2237,18822,2025-03-20 21:19:00,Other,23.91,Receipt,4
+2238,18827,2025-11-10 00:32:00,Not wanted,163.71,Receipt,3
+2239,18835,2025-07-18 01:06:00,Missing parts,75.05,Receipt,5
+2240,18852,2025-02-10 23:51:00,Not wanted,23.87,No receipt,8
+2241,18865,2025-09-25 13:56:00,Damaged item,10.6,Receipt,4
+2242,18869,2025-05-08 23:11:00,Not wanted,22.2,Receipt,10
+2243,18876,2025-01-21 14:12:00,Damaged item,4.23,Receipt,10
+2244,18896,2025-12-10 14:42:00,Quality issue,74.4,Receipt,5
+2245,18905,2025-10-11 02:52:00,Wrong item,7.67,Receipt,9
+2246,18910,2025-08-15 02:05:00,Wrong item,51.22,Receipt,8
+2247,18925,2025-02-18 13:40:00,Not wanted,17.08,Receipt,9
+2248,18932,2026-01-09 06:59:00,Not wanted,57.02,Receipt,4
+2249,18934,2025-10-04 02:25:00,Not wanted,67.46,Receipt,5
+2250,18948,2025-03-25 12:43:00,Damaged item,6.93,No receipt,1
+2251,18956,2025-11-18 19:23:00,Quality issue,21.27,Receipt,10
+2252,18973,2025-05-30 11:49:00,Wrong item,54.82,Receipt,1
+2253,18992,2025-06-08 06:25:00,Not wanted,7.72,Receipt,6
+2254,19003,2025-03-06 07:15:00,Damaged item,78.05,No receipt,12
+2255,19010,2025-08-17 00:37:00,Other,25.26,Receipt,10
+2256,19011,2025-07-17 22:47:00,Damaged item,3.04,Receipt,8
+2257,19020,2025-08-25 10:39:00,Damaged item,45.56,No receipt,1
+2258,19041,2025-12-03 18:44:00,Other,15.07,Receipt,12
+2259,19054,2025-03-26 15:41:00,Damaged item,2.53,Receipt,5
+2260,19059,2025-11-19 06:08:00,Damaged item,14.41,Receipt,3
+2261,19061,2025-11-27 19:04:00,Quality issue,21.95,Receipt,1
+2262,19069,2025-02-16 05:43:00,Not wanted,11.93,Receipt,5
+2263,19085,2025-08-02 08:30:00,Other,21.66,Receipt,6
+2264,19096,2025-10-04 18:15:00,Quality issue,62.95,Receipt,1
+2265,19099,2025-06-08 14:55:00,Damaged item,5.02,Receipt,10
+2266,19109,2025-08-02 12:36:00,Wrong item,84.67,Receipt,2
+2267,19114,2025-09-24 11:32:00,Missing parts,18.52,No receipt,7
+2268,19115,2025-05-05 10:34:00,Damaged item,17.06,Receipt,3
+2269,19124,2025-01-15 12:30:00,Not wanted,12.92,Receipt,12
+2270,19131,2025-08-19 08:10:00,Wrong item,33.06,Receipt,1
+2271,19137,2025-10-19 16:38:00,Quality issue,32.01,Receipt,7
+2272,19143,2025-08-06 23:20:00,Damaged item,4.54,Receipt,10
+2273,19152,2025-04-15 15:49:00,Not wanted,10.11,Receipt,2
+2274,19160,2025-12-07 21:30:00,Quality issue,38.0,Receipt,9
+2275,19221,2025-01-27 00:24:00,Damaged item,36.75,Receipt,12
+2276,19222,2025-11-04 01:15:00,Missing parts,36.72,Receipt,3
+2277,19226,2025-06-06 19:03:00,Not wanted,41.23,Receipt,5
+2278,19239,2025-02-24 12:03:00,Damaged item,25.41,No receipt,7
+2279,19247,2025-11-07 09:39:00,Not wanted,12.35,Receipt,8
+2280,19265,2025-08-10 18:36:00,Not wanted,12.97,Receipt,5
+2281,19286,2025-03-07 13:34:00,Missing parts,26.97,Receipt,10
+2282,19313,2025-09-19 14:52:00,Damaged item,44.73,Receipt,7
+2283,19327,2025-03-22 22:29:00,Damaged item,7.58,No receipt,9
+2284,19328,2025-03-13 06:13:00,Quality issue,82.04,Receipt,3
+2285,19331,2025-12-03 10:51:00,Not wanted,29.25,Receipt,8
+2286,19335,2025-07-30 05:46:00,Damaged item,9.21,Receipt,1
+2287,19336,2025-12-07 22:49:00,Not wanted,2.1,Receipt,3
+2288,19341,2025-12-16 09:27:00,Quality issue,14.1,Receipt,8
+2289,19344,2025-05-12 22:13:00,Damaged item,26.36,Receipt,8
+2290,19359,2025-12-02 05:58:00,Other,75.73,Receipt,6
+2291,19360,2025-02-08 11:56:00,Missing parts,103.59,Receipt,5
+2292,19369,2025-11-29 10:12:00,Damaged item,6.12,Receipt,6
+2293,19376,2025-06-07 05:09:00,Missing parts,30.01,Receipt,11
+2294,19381,2025-06-03 12:55:00,Damaged item,32.79,Receipt,4
+2295,19389,2025-02-02 10:27:00,Wrong item,23.59,Receipt,6
+2296,19396,2025-08-14 20:02:00,Damaged item,153.06,Receipt,5
+2297,19408,2026-01-12 02:03:00,Wrong item,14.37,Receipt,8
+2298,19411,2025-11-23 05:41:00,Damaged item,11.37,Receipt,2
+2299,19423,2025-04-30 10:55:00,Wrong item,1.82,No receipt,3
+2300,19433,2025-03-05 12:09:00,Wrong item,7.13,Receipt,11
+2301,19460,2025-06-28 22:56:00,Damaged item,49.71,Receipt,11
+2302,19466,2025-04-15 17:23:00,Not wanted,20.89,Receipt,7
+2303,19468,2025-02-21 20:17:00,Wrong item,9.27,Receipt,3
+2304,19472,2025-09-17 06:12:00,Wrong item,51.73,Receipt,7
+2305,19475,2025-12-10 13:59:00,Not wanted,32.11,Receipt,7
+2306,19476,2025-11-03 23:41:00,Other,109.91,Receipt,1
+2307,19484,2025-09-15 16:53:00,Wrong item,51.76,Receipt,12
+2308,19502,2025-06-12 12:00:00,Damaged item,39.28,Receipt,2
+2309,19523,2025-08-18 15:42:00,Not wanted,162.36,Receipt,3
+2310,19532,2025-12-19 12:23:00,Other,85.16,Receipt,3
+2311,19542,2025-11-16 09:01:00,Quality issue,12.04,Receipt,2
+2312,19547,2025-07-29 16:31:00,Not wanted,29.02,Receipt,10
+2313,19558,2025-02-04 03:00:00,Wrong item,21.65,Receipt,8
+2314,19563,2025-11-08 22:50:00,Quality issue,133.39,Receipt,8
+2315,19569,2025-08-01 11:20:00,Missing parts,48.41,Receipt,12
+2316,19577,2025-12-13 10:04:00,Quality issue,6.13,Receipt,4
+2317,19581,2025-08-13 03:14:00,Damaged item,30.02,Receipt,10
+2318,19607,2025-04-12 11:46:00,Not wanted,39.4,Receipt,6
+2319,19617,2025-05-01 02:28:00,Quality issue,128.58,Receipt,4
+2320,19636,2025-12-30 14:42:00,Damaged item,27.53,Receipt,4
+2321,19660,2025-11-07 15:44:00,Damaged item,58.34,Receipt,1
+2322,19664,2025-01-17 16:20:00,Not wanted,107.39,Receipt,10
+2323,19674,2026-01-04 21:10:00,Not wanted,34.11,Receipt,6
+2324,19686,2025-01-26 02:29:00,Quality issue,62.4,Receipt,3
+2325,19691,2025-04-28 18:25:00,Not wanted,65.34,Receipt,9
+2326,19710,2025-04-13 16:34:00,Other,107.28,Receipt,4
+2327,19713,2025-08-15 14:28:00,Wrong item,47.81,Receipt,1
+2328,19722,2025-02-18 02:33:00,Damaged item,9.12,No receipt,9
+2329,19723,2025-11-01 05:53:00,Not wanted,2.89,Receipt,3
+2330,19726,2025-09-11 19:03:00,Other,16.67,Receipt,6
+2331,19743,2025-03-20 02:05:00,Other,118.7,Receipt,2
+2332,19745,2025-12-12 20:35:00,Quality issue,134.27,Receipt,3
+2333,19765,2025-12-19 20:06:00,Other,3.52,Receipt,10
+2334,19770,2025-08-25 21:16:00,Missing parts,30.18,Receipt,10
+2335,19772,2025-06-03 07:59:00,Missing parts,10.43,Receipt,11
+2336,19784,2025-12-07 03:57:00,Damaged item,35.09,Receipt,1
+2337,19786,2025-08-25 16:56:00,Missing parts,10.31,Receipt,8
+2338,19793,2025-11-14 04:41:00,Not wanted,86.47,No receipt,4
+2339,19798,2025-11-10 02:37:00,Not wanted,19.48,Receipt,3
+2340,19802,2025-07-26 16:45:00,Quality issue,60.52,No receipt,11
+2341,19812,2025-09-29 23:31:00,Damaged item,22.3,Receipt,3
+2342,19813,2025-10-04 19:53:00,Wrong item,12.14,Receipt,5
+2343,19814,2025-11-28 06:50:00,Not wanted,16.84,Receipt,12
+2344,19825,2025-06-18 08:45:00,Wrong item,84.24,No receipt,2
+2345,19833,2025-06-08 01:58:00,Damaged item,131.86,Receipt,1
+2346,19835,2025-08-13 14:43:00,Wrong item,98.09,Receipt,8
+2347,19840,2025-08-15 03:07:00,Not wanted,48.99,No receipt,4
+2348,19867,2026-01-11 00:50:00,Quality issue,34.2,Receipt,5
+2349,19869,2025-12-07 17:13:00,Missing parts,39.17,Receipt,12
+2350,19870,2025-12-23 14:51:00,Not wanted,47.1,Receipt,7
+2351,19883,2025-03-23 18:19:00,Not wanted,28.81,Receipt,8
+2352,19907,2025-12-03 22:16:00,Quality issue,44.77,Receipt,7
+2353,19909,2025-07-16 09:45:00,Missing parts,94.03,Receipt,4
+2354,19914,2025-03-09 22:43:00,Not wanted,5.16,Receipt,10
+2355,19915,2025-05-26 08:10:00,Other,31.67,Receipt,6
+2356,19922,2025-12-31 17:02:00,Damaged item,10.56,Receipt,11
+2357,19927,2025-09-02 15:54:00,Not wanted,26.23,Receipt,5
+2358,19934,2025-03-14 19:08:00,Missing parts,115.8,Receipt,10
+2359,19946,2025-02-17 22:04:00,Not wanted,261.86,Receipt,8
+2360,19963,2025-10-15 06:21:00,Not wanted,23.02,Receipt,6
+2361,19973,2025-12-22 06:10:00,Wrong item,3.46,Receipt,12

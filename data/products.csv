@@ -1,0 +1,32 @@
+product_id,product_name,category,standard_price
+1,Milk,Fresh Food,3.05
+2,Bread,Fresh Food,3.91
+3,Eggs,Fresh Food,3.85
+4,Chicken,Fresh Food,2.1
+5,Fruit,Fresh Food,4.33
+6,Vegetables,Fresh Food,8.09
+7,Laundry detergent,Household,17.36
+8,Kitchen roll,Household,16.07
+9,Dish soap,Household,11.04
+10,Bin bags,Household,6.06
+11,Cleaning spray,Household,6.8
+12,Shampoo,Health & Beauty,17.98
+13,Toothpaste,Health & Beauty,12.14
+14,Skincare,Health & Beauty,6.5
+15,Deodorant,Health & Beauty,14.08
+16,Body wash,Health & Beauty,16.9
+17,Headphones,Electronics,41.73
+18,Phone charger,Electronics,10.11
+19,Power bank,Electronics,14.55
+20,USB cable,Electronics,81.18
+21,Small appliance,Electronics,69.95
+22,T-shirt,Clothing,21.72
+23,Socks,Clothing,41.57
+24,Hoodie,Clothing,22.75
+25,Pyjamas,Clothing,12.57
+26,Umbrella,Clothing,42.23
+27,Nappies,Baby,5.58
+28,Baby wipes,Baby,18.52
+29,Formula,Baby,22.3
+30,Baby lotion,Baby,5.73
+31,Baby food,Baby,8.02

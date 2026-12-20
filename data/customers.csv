@@ -1,0 +1,2501 @@
+customer_id,signup_date,loyalty_tier,home_borough
+1,2023-02-10,Nectar,Southwark
+2,2023-01-27,Basic,Newham
+3,2022-10-14,Basic,Southwark
+4,2025-11-26,Basic,Ealing
+5,2024-04-10,Basic,Tower Hamlets
+6,2023-12-17,Gold,Tower Hamlets
+7,2022-08-30,Basic,Newham
+8,2023-04-08,Basic,Newham
+9,2025-04-04,Nectar,Islington
+10,2024-05-08,Silver,Ealing
+11,2022-01-18,Gold,Lambeth
+12,2024-08-22,Nectar,Southwark
+13,2023-03-02,Basic,Southwark
+14,2023-03-12,Silver,Ealing
+15,2024-08-26,Basic,Newham
+16,2024-03-08,Nectar,Camden
+17,2025-03-27,Basic,Newham
+18,2025-02-21,Basic,Hackney
+19,2025-02-10,Silver,Hounslow
+20,2024-09-22,Basic,Islington
+21,2024-04-05,Basic,Tower Hamlets
+22,2023-04-30,Basic,Westminster
+23,2025-10-04,Gold,Tower Hamlets
+24,2023-01-02,Basic,Southwark
+25,2025-12-07,Basic,Newham
+26,2025-04-09,Basic,Ealing
+27,2023-06-06,Basic,Westminster
+28,2023-02-08,Gold,Islington
+29,2024-07-17,Gold,Camden
+30,2023-12-12,Nectar,Southwark
+31,2023-02-03,Basic,Ealing
+32,2024-05-23,Silver,Camden
+33,2023-12-21,Basic,Newham
+34,2022-07-03,Basic,Tower Hamlets
+35,2025-08-31,Basic,Ealing
+36,2023-09-20,Basic,Ealing
+37,2023-08-14,Basic,Westminster
+38,2023-01-12,Basic,Westminster
+39,2024-06-04,Silver,Ealing
+40,2023-03-26,Basic,Newham
+41,2025-03-15,Basic,Tower Hamlets
+42,2025-02-20,Silver,Tower Hamlets
+43,2022-09-11,Basic,Hounslow
+44,2024-07-13,Basic,Hounslow
+45,2022-07-01,Basic,Southwark
+46,2022-03-30,Basic,Tower Hamlets
+47,2024-04-07,Basic,Ealing
+48,2022-10-30,Basic,Westminster
+49,2025-12-06,Basic,Tower Hamlets
+50,2023-06-23,Basic,Westminster
+51,2023-06-15,Basic,Westminster
+52,2025-01-30,Gold,Camden
+53,2023-09-10,Basic,Tower Hamlets
+54,2022-06-12,Basic,Lambeth
+55,2023-04-01,Nectar,Ealing
+56,2022-08-30,Basic,Newham
+57,2025-09-24,Basic,Islington
+58,2023-11-22,Basic,Westminster
+59,2022-10-31,Basic,Hounslow
+60,2024-10-01,Nectar,Newham
+61,2025-09-14,Nectar,Westminster
+62,2022-08-24,Silver,Lambeth
+63,2023-01-12,Basic,Hackney
+64,2024-11-05,Silver,Ealing
+65,2024-09-01,Basic,Lambeth
+66,2023-07-25,Basic,Islington
+67,2023-11-11,Gold,Hounslow
+68,2022-09-17,Basic,Islington
+69,2022-02-03,Basic,Hackney
+70,2022-12-19,Basic,Lambeth
+71,2023-10-02,Basic,Camden
+72,2024-06-12,Basic,Islington
+73,2023-07-15,Silver,Lambeth
+74,2023-01-02,Basic,Newham
+75,2023-04-15,Nectar,Islington
+76,2022-08-29,Basic,Newham
+77,2022-05-26,Silver,Westminster
+78,2024-02-26,Nectar,Hackney
+79,2023-12-24,Silver,Islington
+80,2023-01-30,Gold,Westminster
+81,2024-06-26,Silver,Islington
+82,2025-10-02,Gold,Tower Hamlets
+83,2024-09-29,Basic,Hackney
+84,2024-11-26,Basic,Hounslow
+85,2025-08-29,Basic,Islington
+86,2022-07-10,Basic,Tower Hamlets
+87,2022-11-01,Basic,Hounslow
+88,2024-05-12,Basic,Tower Hamlets
+89,2024-01-06,Nectar,Hackney
+90,2022-10-02,Silver,Hounslow
+91,2023-03-21,Silver,Camden
+92,2024-08-27,Basic,Hounslow
+93,2024-05-09,Basic,Tower Hamlets
+94,2024-11-22,Basic,Camden
+95,2023-08-13,Nectar,Southwark
+96,2022-08-22,Basic,Lambeth
+97,2022-07-22,Gold,Tower Hamlets
+98,2023-12-19,Silver,Hackney
+99,2024-08-31,Silver,Lambeth
+100,2022-04-08,Basic,Lambeth
+101,2023-04-13,Nectar,Lambeth
+102,2022-06-28,Basic,Newham
+103,2022-10-22,Silver,Islington
+104,2024-06-29,Basic,Southwark
+105,2022-09-27,Nectar,Hounslow
+106,2025-02-14,Silver,Lambeth
+107,2024-05-25,Basic,Westminster
+108,2025-04-08,Basic,Hounslow
+109,2023-07-24,Gold,Southwark
+110,2023-02-02,Basic,Southwark
+111,2025-12-03,Silver,Hounslow
+112,2023-04-08,Silver,Camden
+113,2023-04-26,Basic,Southwark
+114,2023-05-08,Gold,Hounslow
+115,2025-04-03,Basic,Tower Hamlets
+116,2022-05-18,Gold,Newham
+117,2022-11-17,Basic,Camden
+118,2023-03-19,Basic,Camden
+119,2022-02-02,Gold,Westminster
+120,2022-09-13,Silver,Ealing
+121,2025-07-13,Basic,Lambeth
+122,2025-08-20,Gold,Ealing
+123,2023-06-21,Silver,Islington
+124,2022-03-05,Silver,Lambeth
+125,2023-03-09,Basic,Hackney
+126,2023-06-18,Gold,Newham
+127,2023-05-26,Gold,Camden
+128,2023-06-24,Basic,Westminster
+129,2023-03-17,Gold,Lambeth
+130,2023-08-10,Silver,Newham
+131,2022-07-05,Silver,Camden
+132,2022-08-15,Basic,Hackney
+133,2024-01-16,Gold,Hounslow
+134,2022-03-01,Silver,Hounslow
+135,2023-03-05,Basic,Lambeth
+136,2025-04-04,Basic,Westminster
+137,2024-11-02,Gold,Hackney
+138,2022-08-08,Gold,Southwark
+139,2025-09-19,Basic,Ealing
+140,2023-08-22,Gold,Camden
+141,2023-12-30,Gold,Westminster
+142,2025-01-02,Silver,Southwark
+143,2022-10-27,Basic,Southwark
+144,2023-06-03,Basic,Newham
+145,2023-08-02,Basic,Newham
+146,2022-09-07,Basic,Lambeth
+147,2024-09-16,Silver,Tower Hamlets
+148,2023-02-24,Basic,Hounslow
+149,2025-01-28,Gold,Newham
+150,2024-05-03,Basic,Southwark
+151,2024-08-10,Basic,Lambeth
+152,2022-02-20,Basic,Hackney
+153,2023-03-04,Basic,Islington
+154,2023-05-19,Gold,Hackney
+155,2025-12-13,Basic,Ealing
+156,2024-06-16,Basic,Southwark
+157,2022-07-31,Basic,Tower Hamlets
+158,2023-03-28,Silver,Tower Hamlets
+159,2025-07-20,Basic,Tower Hamlets
+160,2023-03-09,Basic,Camden
+161,2024-12-31,Basic,Newham
+162,2024-06-11,Basic,Ealing
+163,2023-08-13,Basic,Hackney
+164,2023-04-15,Silver,Newham
+165,2023-01-09,Gold,Hackney
+166,2023-01-05,Silver,Ealing
+167,2025-06-28,Basic,Newham
+168,2025-04-12,Gold,Southwark
+169,2025-09-21,Basic,Camden
+170,2025-01-20,Basic,Ealing
+171,2023-06-16,Silver,Hounslow
+172,2025-07-22,Basic,Southwark
+173,2022-04-27,Basic,Newham
+174,2024-04-13,Nectar,Tower Hamlets
+175,2024-02-16,Basic,Islington
+176,2024-01-13,Silver,Tower Hamlets
+177,2023-10-27,Silver,Tower Hamlets
+178,2025-05-05,Basic,Lambeth
+179,2023-06-13,Nectar,Southwark
+180,2022-06-17,Silver,Newham
+181,2024-06-20,Silver,Tower Hamlets
+182,2022-10-08,Silver,Tower Hamlets
+183,2025-10-27,Basic,Newham
+184,2023-02-10,Basic,Tower Hamlets
+185,2025-06-21,Silver,Camden
+186,2022-01-20,Silver,Camden
+187,2023-12-25,Gold,Islington
+188,2023-12-20,Silver,Islington
+189,2024-12-05,Silver,Hounslow
+190,2025-12-05,Basic,Lambeth
+191,2022-11-15,Nectar,Southwark
+192,2022-10-26,Silver,Hackney
+193,2022-02-11,Basic,Hounslow
+194,2022-08-20,Basic,Westminster
+195,2025-05-21,Basic,Islington
+196,2024-07-26,Basic,Islington
+197,2022-03-24,Silver,Camden
+198,2024-02-03,Basic,Islington
+199,2022-01-19,Gold,Camden
+200,2025-05-04,Gold,Southwark
+201,2024-05-09,Basic,Hackney
+202,2022-01-20,Basic,Tower Hamlets
+203,2022-11-25,Silver,Hounslow
+204,2024-10-26,Basic,Hackney
+205,2023-09-10,Basic,Lambeth
+206,2025-03-15,Silver,Ealing
+207,2024-12-04,Silver,Islington
+208,2024-09-28,Nectar,Islington
+209,2025-09-23,Nectar,Tower Hamlets
+210,2025-04-07,Basic,Lambeth
+211,2022-01-20,Silver,Hounslow
+212,2022-10-01,Basic,Newham
+213,2025-04-21,Gold,Hounslow
+214,2025-10-08,Basic,Hounslow
+215,2022-07-17,Basic,Newham
+216,2024-10-22,Basic,Ealing
+217,2024-09-04,Basic,Islington
+218,2025-01-14,Basic,Camden
+219,2025-12-07,Nectar,Camden
+220,2022-05-18,Silver,Camden
+221,2023-08-09,Nectar,Tower Hamlets
+222,2023-02-06,Silver,Westminster
+223,2022-08-31,Silver,Tower Hamlets
+224,2025-01-11,Basic,Islington
+225,2025-08-12,Basic,Camden
+226,2023-01-25,Silver,Hounslow
+227,2024-06-26,Gold,Newham
+228,2024-06-11,Basic,Tower Hamlets
+229,2024-03-13,Basic,Islington
+230,2022-04-05,Basic,Southwark
+231,2024-03-22,Silver,Ealing
+232,2022-06-12,Gold,Newham
+233,2023-09-06,Gold,Westminster
+234,2022-01-19,Basic,Hounslow
+235,2022-07-24,Basic,Westminster
+236,2024-03-16,Nectar,Hounslow
+237,2025-11-24,Basic,Ealing
+238,2024-10-16,Basic,Hounslow
+239,2022-01-17,Silver,Hackney
+240,2025-09-26,Basic,Camden
+241,2025-06-13,Silver,Ealing
+242,2025-05-26,Nectar,Hackney
+243,2025-02-10,Basic,Westminster
+244,2023-01-09,Gold,Southwark
+245,2023-03-24,Basic,Newham
+246,2023-04-05,Gold,Tower Hamlets
+247,2024-08-19,Silver,Ealing
+248,2024-01-23,Nectar,Hackney
+249,2025-08-07,Basic,Tower Hamlets
+250,2023-06-23,Basic,Hounslow
+251,2025-11-16,Basic,Islington
+252,2023-09-02,Basic,Tower Hamlets
+253,2025-12-24,Gold,Ealing
+254,2022-09-12,Basic,Islington
+255,2023-12-15,Gold,Hackney
+256,2023-03-19,Basic,Lambeth
+257,2024-12-05,Basic,Southwark
+258,2025-04-08,Silver,Ealing
+259,2025-05-28,Basic,Newham
+260,2022-01-25,Silver,Islington
+261,2025-12-29,Silver,Camden
+262,2025-06-25,Basic,Westminster
+263,2022-01-25,Gold,Ealing
+264,2024-07-16,Silver,Islington
+265,2023-03-09,Silver,Newham
+266,2023-02-03,Silver,Hounslow
+267,2025-05-15,Basic,Lambeth
+268,2024-10-07,Nectar,Camden
+269,2022-07-05,Basic,Hounslow
+270,2023-06-13,Basic,Ealing
+271,2024-04-01,Basic,Hounslow
+272,2024-01-13,Basic,Ealing
+273,2022-04-21,Silver,Southwark
+274,2025-03-09,Basic,Tower Hamlets
+275,2024-02-14,Basic,Hounslow
+276,2022-07-29,Basic,Southwark
+277,2025-08-28,Nectar,Hounslow
+278,2022-07-31,Basic,Lambeth
+279,2024-03-25,Basic,Hounslow
+280,2023-06-23,Basic,Hackney
+281,2025-07-03,Basic,Hounslow
+282,2023-01-21,Basic,Camden
+283,2022-08-05,Gold,Camden
+284,2024-07-24,Gold,Islington
+285,2024-03-07,Silver,Hounslow
+286,2025-08-09,Nectar,Lambeth
+287,2025-01-05,Gold,Ealing
+288,2022-12-28,Basic,Tower Hamlets
+289,2022-04-18,Silver,Hounslow
+290,2022-11-08,Nectar,Lambeth
+291,2023-11-19,Basic,Islington
+292,2024-02-08,Silver,Camden
+293,2023-06-26,Silver,Hackney
+294,2024-09-28,Silver,Islington
+295,2024-12-12,Gold,Islington
+296,2022-04-26,Nectar,Hounslow
+297,2022-07-01,Basic,Hounslow
+298,2024-12-24,Basic,Ealing
+299,2022-10-08,Basic,Lambeth
+300,2022-08-17,Gold,Islington
+301,2023-06-11,Silver,Ealing
+302,2024-01-06,Silver,Hounslow
+303,2022-06-30,Silver,Ealing
+304,2025-10-20,Basic,Hackney
+305,2024-01-20,Nectar,Tower Hamlets
+306,2023-06-25,Nectar,Tower Hamlets
+307,2025-12-09,Gold,Lambeth
+308,2025-07-07,Gold,Southwark
+309,2025-06-07,Gold,Lambeth
+310,2023-10-27,Basic,Newham
+311,2025-12-05,Basic,Hounslow
+312,2024-04-08,Gold,Tower Hamlets
+313,2024-11-23,Silver,Ealing
+314,2024-12-02,Silver,Islington
+315,2022-11-07,Basic,Hackney
+316,2024-03-10,Gold,Hackney
+317,2023-01-31,Basic,Lambeth
+318,2024-07-20,Nectar,Hackney
+319,2023-08-19,Silver,Islington
+320,2023-10-08,Gold,Ealing
+321,2025-05-01,Basic,Southwark
+322,2023-07-24,Basic,Ealing
+323,2023-07-10,Silver,Islington
+324,2025-02-03,Basic,Hackney
+325,2022-06-08,Basic,Hounslow
+326,2024-02-07,Basic,Southwark
+327,2023-07-19,Basic,Hounslow
+328,2022-06-16,Basic,Tower Hamlets
+329,2022-07-18,Basic,Southwark
+330,2022-02-28,Gold,Tower Hamlets
+331,2024-12-08,Basic,Westminster
+332,2022-01-06,Nectar,Hounslow
+333,2023-10-03,Gold,Tower Hamlets
+334,2024-10-22,Basic,Camden
+335,2022-12-27,Basic,Newham
+336,2024-09-13,Basic,Lambeth
+337,2025-06-02,Silver,Tower Hamlets
+338,2024-06-27,Nectar,Islington
+339,2023-03-04,Basic,Ealing
+340,2022-10-11,Gold,Westminster
+341,2024-05-30,Silver,Islington
+342,2023-09-10,Nectar,Tower Hamlets
+343,2022-01-28,Basic,Ealing
+344,2023-02-22,Nectar,Hackney
+345,2023-02-18,Silver,Lambeth
+346,2024-03-31,Silver,Tower Hamlets
+347,2024-06-02,Silver,Tower Hamlets
+348,2024-11-14,Gold,Tower Hamlets
+349,2024-11-27,Basic,Tower Hamlets
+350,2022-01-03,Basic,Camden
+351,2022-06-10,Basic,Westminster
+352,2024-02-07,Gold,Hounslow
+353,2023-11-18,Basic,Westminster
+354,2023-08-15,Basic,Westminster
+355,2024-10-27,Basic,Newham
+356,2022-11-18,Gold,Lambeth
+357,2025-07-17,Basic,Hounslow
+358,2023-01-06,Gold,Ealing
+359,2023-06-03,Basic,Westminster
+360,2023-05-30,Silver,Southwark
+361,2025-06-17,Basic,Lambeth
+362,2023-08-24,Basic,Tower Hamlets
+363,2023-08-08,Basic,Lambeth
+364,2023-10-28,Silver,Ealing
+365,2024-10-03,Basic,Tower Hamlets
+366,2023-07-21,Basic,Westminster
+367,2025-12-05,Gold,Hounslow
+368,2023-04-17,Silver,Hounslow
+369,2023-06-10,Nectar,Southwark
+370,2022-02-19,Basic,Hounslow
+371,2022-11-16,Nectar,Ealing
+372,2022-03-05,Gold,Hounslow
+373,2025-09-08,Gold,Newham
+374,2023-09-02,Basic,Southwark
+375,2022-05-25,Silver,Westminster
+376,2023-02-22,Silver,Ealing
+377,2022-01-24,Silver,Camden
+378,2023-11-28,Basic,Hounslow
+379,2025-06-08,Basic,Southwark
+380,2023-06-04,Silver,Hounslow
+381,2024-12-24,Basic,Islington
+382,2022-10-02,Nectar,Islington
+383,2024-05-14,Basic,Islington
+384,2023-02-18,Basic,Islington
+385,2023-12-22,Silver,Southwark
+386,2022-04-21,Silver,Newham
+387,2024-11-28,Basic,Tower Hamlets
+388,2025-09-21,Basic,Ealing
+389,2023-07-10,Silver,Newham
+390,2023-05-13,Basic,Westminster
+391,2025-04-13,Basic,Hackney
+392,2022-12-15,Gold,Westminster
+393,2025-10-11,Silver,Hounslow
+394,2023-11-24,Nectar,Southwark
+395,2025-01-22,Basic,Camden
+396,2023-01-21,Silver,Hackney
+397,2022-08-20,Gold,Hackney
+398,2022-01-02,Silver,Ealing
+399,2025-07-24,Gold,Lambeth
+400,2022-07-07,Basic,Ealing
+401,2023-03-03,Gold,Southwark
+402,2022-09-20,Gold,Ealing
+403,2022-05-07,Basic,Hounslow
+404,2024-04-07,Basic,Camden
+405,2022-07-05,Silver,Hackney
+406,2024-02-03,Basic,Islington
+407,2025-11-06,Basic,Camden
+408,2024-01-29,Basic,Hackney
+409,2023-06-14,Silver,Camden
+410,2022-04-29,Basic,Ealing
+411,2022-02-18,Gold,Newham
+412,2023-08-30,Silver,Lambeth
+413,2025-06-04,Basic,Westminster
+414,2022-05-13,Basic,Hackney
+415,2025-03-27,Gold,Hackney
+416,2024-06-18,Basic,Newham
+417,2022-08-08,Gold,Camden
+418,2022-04-26,Basic,Tower Hamlets
+419,2024-01-21,Gold,Lambeth
+420,2023-10-03,Basic,Newham
+421,2022-12-01,Silver,Westminster
+422,2025-08-27,Nectar,Westminster
+423,2025-07-14,Basic,Westminster
+424,2023-07-02,Gold,Tower Hamlets
+425,2024-03-20,Basic,Islington
+426,2023-03-14,Basic,Ealing
+427,2023-06-04,Basic,Westminster
+428,2025-10-17,Basic,Lambeth
+429,2023-04-30,Silver,Ealing
+430,2025-01-24,Silver,Hackney
+431,2023-05-23,Nectar,Ealing
+432,2025-11-06,Basic,Islington
+433,2025-08-15,Gold,Lambeth
+434,2023-06-24,Basic,Islington
+435,2022-01-17,Basic,Lambeth
+436,2025-09-17,Gold,Hounslow
+437,2022-02-28,Basic,Ealing
+438,2023-07-22,Basic,Tower Hamlets
+439,2023-09-05,Basic,Hackney
+440,2022-06-14,Silver,Newham
+441,2025-03-19,Silver,Islington
+442,2024-06-10,Nectar,Camden
+443,2023-02-06,Basic,Hackney
+444,2022-03-27,Silver,Camden
+445,2023-10-03,Basic,Newham
+446,2025-03-18,Silver,Islington
+447,2023-01-26,Gold,Islington
+448,2022-03-22,Basic,Westminster
+449,2023-01-31,Basic,Hackney
+450,2025-07-21,Basic,Lambeth
+451,2025-01-30,Nectar,Islington
+452,2022-09-30,Silver,Islington
+453,2024-09-04,Basic,Southwark
+454,2025-01-01,Silver,Tower Hamlets
+455,2022-03-25,Basic,Hounslow
+456,2023-03-25,Gold,Lambeth
+457,2024-08-18,Silver,Southwark
+458,2025-11-08,Silver,Hackney
+459,2023-03-10,Basic,Camden
+460,2023-04-29,Basic,Tower Hamlets
+461,2025-10-20,Basic,Ealing
+462,2024-03-06,Basic,Hackney
+463,2025-09-13,Gold,Islington
+464,2022-03-29,Basic,Ealing
+465,2023-09-30,Basic,Islington
+466,2024-10-25,Basic,Westminster
+467,2022-05-23,Silver,Camden
+468,2023-11-19,Basic,Camden
+469,2024-10-30,Gold,Camden
+470,2024-05-20,Basic,Hounslow
+471,2024-08-16,Basic,Hounslow
+472,2023-12-30,Basic,Hounslow
+473,2023-05-12,Silver,Ealing
+474,2024-08-30,Gold,Southwark
+475,2023-03-23,Silver,Lambeth
+476,2025-11-06,Basic,Hounslow
+477,2022-05-27,Gold,Tower Hamlets
+478,2022-04-17,Basic,Tower Hamlets
+479,2022-01-04,Gold,Camden
+480,2024-09-11,Nectar,Westminster
+481,2023-05-10,Basic,Hackney
+482,2025-09-28,Basic,Hackney
+483,2025-10-25,Gold,Hounslow
+484,2025-09-24,Basic,Lambeth
+485,2025-04-03,Nectar,Newham
+486,2024-04-10,Basic,Newham
+487,2023-09-26,Basic,Camden
+488,2025-12-13,Gold,Hounslow
+489,2023-11-20,Gold,Southwark
+490,2025-02-05,Silver,Newham
+491,2022-10-14,Silver,Newham
+492,2022-04-16,Basic,Hackney
+493,2023-12-11,Basic,Hackney
+494,2024-08-07,Basic,Ealing
+495,2022-01-13,Silver,Westminster
+496,2025-01-31,Gold,Tower Hamlets
+497,2024-04-24,Basic,Newham
+498,2022-05-12,Basic,Camden
+499,2023-08-06,Basic,Ealing
+500,2023-03-27,Basic,Westminster
+501,2024-09-07,Silver,Hounslow
+502,2025-05-19,Gold,Camden
+503,2022-11-23,Basic,Southwark
+504,2025-03-24,Gold,Islington
+505,2025-04-30,Nectar,Lambeth
+506,2022-07-03,Basic,Westminster
+507,2022-10-10,Silver,Newham
+508,2022-11-15,Basic,Newham
+509,2023-07-12,Nectar,Hounslow
+510,2023-03-05,Gold,Tower Hamlets
+511,2025-08-24,Nectar,Southwark
+512,2024-11-21,Basic,Lambeth
+513,2024-08-30,Silver,Hounslow
+514,2023-06-19,Gold,Islington
+515,2025-02-22,Silver,Camden
+516,2025-07-21,Basic,Hackney
+517,2023-03-05,Basic,Camden
+518,2024-06-19,Silver,Southwark
+519,2022-06-03,Basic,Hackney
+520,2023-03-17,Nectar,Lambeth
+521,2022-08-23,Basic,Newham
+522,2024-08-01,Silver,Westminster
+523,2022-11-03,Basic,Westminster
+524,2025-06-18,Gold,Islington
+525,2024-02-23,Silver,Newham
+526,2024-07-04,Silver,Newham
+527,2025-01-25,Basic,Camden
+528,2024-03-28,Basic,Newham
+529,2024-02-05,Gold,Hackney
+530,2023-12-10,Basic,Westminster
+531,2024-05-31,Gold,Hackney
+532,2022-10-31,Silver,Westminster
+533,2025-12-10,Gold,Tower Hamlets
+534,2023-03-26,Basic,Hackney
+535,2025-12-07,Basic,Lambeth
+536,2024-07-12,Basic,Ealing
+537,2023-06-22,Basic,Newham
+538,2025-05-15,Silver,Camden
+539,2025-09-30,Basic,Islington
+540,2023-12-10,Basic,Newham
+541,2023-10-24,Basic,Tower Hamlets
+542,2022-10-16,Gold,Southwark
+543,2022-01-16,Basic,Newham
+544,2024-04-08,Basic,Ealing
+545,2023-10-13,Silver,Southwark
+546,2023-12-20,Basic,Lambeth
+547,2025-02-17,Gold,Hackney
+548,2024-01-07,Basic,Westminster
+549,2023-06-07,Gold,Ealing
+550,2025-06-01,Basic,Hounslow
+551,2022-10-08,Basic,Southwark
+552,2022-11-27,Basic,Hounslow
+553,2023-10-04,Basic,Hackney
+554,2023-11-13,Basic,Camden
+555,2023-05-19,Basic,Newham
+556,2023-06-04,Basic,Hounslow
+557,2023-01-29,Nectar,Camden
+558,2022-12-29,Silver,Tower Hamlets
+559,2025-05-30,Basic,Hounslow
+560,2025-12-28,Silver,Islington
+561,2022-04-13,Basic,Islington
+562,2023-09-29,Basic,Westminster
+563,2025-10-14,Basic,Hounslow
+564,2024-03-12,Basic,Newham
+565,2022-11-01,Gold,Hackney
+566,2022-09-01,Nectar,Islington
+567,2025-08-03,Basic,Hounslow
+568,2023-03-07,Silver,Islington
+569,2024-12-14,Basic,Hounslow
+570,2024-03-06,Basic,Newham
+571,2025-10-19,Nectar,Southwark
+572,2023-01-17,Basic,Hackney
+573,2023-12-16,Basic,Ealing
+574,2022-02-03,Basic,Hounslow
+575,2023-01-09,Basic,Camden
+576,2024-08-15,Basic,Islington
+577,2024-07-27,Basic,Ealing
+578,2024-12-01,Silver,Islington
+579,2024-12-14,Basic,Ealing
+580,2023-07-04,Basic,Lambeth
+581,2023-03-21,Basic,Camden
+582,2024-09-09,Gold,Tower Hamlets
+583,2023-12-19,Basic,Islington
+584,2023-04-06,Gold,Newham
+585,2024-11-13,Basic,Lambeth
+586,2022-03-21,Silver,Southwark
+587,2024-06-28,Silver,Lambeth
+588,2023-01-07,Gold,Lambeth
+589,2023-08-06,Basic,Hackney
+590,2023-04-30,Silver,Islington
+591,2023-08-21,Nectar,Camden
+592,2025-06-19,Silver,Newham
+593,2022-04-17,Silver,Hackney
+594,2023-03-19,Basic,Lambeth
+595,2023-12-08,Gold,Ealing
+596,2025-06-01,Silver,Hackney
+597,2025-02-19,Silver,Camden
+598,2023-09-24,Gold,Westminster
+599,2025-08-22,Nectar,Lambeth
+600,2025-02-12,Silver,Islington
+601,2024-08-12,Basic,Tower Hamlets
+602,2022-10-18,Basic,Hackney
+603,2025-06-26,Basic,Tower Hamlets
+604,2023-01-28,Basic,Westminster
+605,2024-06-20,Basic,Lambeth
+606,2022-03-28,Gold,Ealing
+607,2022-02-27,Silver,Lambeth
+608,2024-02-06,Basic,Southwark
+609,2024-12-29,Silver,Southwark
+610,2023-03-11,Basic,Tower Hamlets
+611,2023-10-22,Basic,Islington
+612,2022-01-20,Basic,Hackney
+613,2024-12-18,Silver,Islington
+614,2024-11-26,Basic,Newham
+615,2023-07-22,Nectar,Ealing
+616,2022-06-08,Gold,Hackney
+617,2022-06-30,Silver,Southwark
+618,2023-05-31,Basic,Ealing
+619,2023-01-10,Basic,Hackney
+620,2025-11-10,Gold,Ealing
+621,2024-02-15,Basic,Westminster
+622,2022-09-28,Basic,Westminster
+623,2023-07-27,Basic,Newham
+624,2025-02-25,Basic,Hackney
+625,2023-12-13,Basic,Westminster
+626,2023-01-18,Basic,Hounslow
+627,2023-06-08,Silver,Islington
+628,2022-06-06,Basic,Newham
+629,2024-08-31,Basic,Newham
+630,2025-03-21,Nectar,Hackney
+631,2025-08-15,Basic,Islington
+632,2024-12-24,Silver,Southwark
+633,2024-02-19,Basic,Tower Hamlets
+634,2025-05-27,Gold,Newham
+635,2023-09-13,Basic,Tower Hamlets
+636,2024-08-16,Silver,Tower Hamlets
+637,2024-06-07,Basic,Camden
+638,2023-11-03,Basic,Ealing
+639,2025-02-06,Basic,Westminster
+640,2022-04-27,Basic,Tower Hamlets
+641,2022-03-30,Nectar,Camden
+642,2022-11-02,Basic,Camden
+643,2024-09-25,Gold,Islington
+644,2025-03-30,Basic,Southwark
+645,2025-10-19,Gold,Southwark
+646,2024-05-20,Basic,Camden
+647,2023-01-29,Basic,Southwark
+648,2025-08-04,Gold,Tower Hamlets
+649,2025-07-21,Basic,Camden
+650,2025-11-25,Nectar,Lambeth
+651,2024-02-01,Basic,Westminster
+652,2025-08-07,Basic,Newham
+653,2025-08-03,Silver,Newham
+654,2025-07-09,Basic,Camden
+655,2024-07-13,Basic,Hounslow
+656,2024-09-19,Basic,Ealing
+657,2024-12-12,Basic,Islington
+658,2024-01-13,Basic,Lambeth
+659,2023-02-01,Nectar,Newham
+660,2023-04-21,Basic,Westminster
+661,2023-11-24,Gold,Hackney
+662,2022-06-22,Basic,Newham
+663,2023-11-15,Gold,Westminster
+664,2025-03-22,Basic,Westminster
+665,2024-02-06,Basic,Camden
+666,2022-03-02,Silver,Hounslow
+667,2024-03-16,Basic,Camden
+668,2024-04-18,Basic,Southwark
+669,2025-01-03,Basic,Hackney
+670,2025-04-26,Basic,Islington
+671,2023-02-17,Basic,Hackney
+672,2024-12-23,Basic,Newham
+673,2022-01-26,Nectar,Ealing
+674,2025-01-13,Basic,Hackney
+675,2025-04-17,Basic,Tower Hamlets
+676,2024-08-23,Basic,Hackney
+677,2023-12-30,Basic,Tower Hamlets
+678,2024-03-18,Basic,Tower Hamlets
+679,2023-01-07,Gold,Newham
+680,2025-06-06,Silver,Islington
+681,2025-01-01,Basic,Camden
+682,2022-07-07,Basic,Hackney
+683,2025-05-19,Silver,Tower Hamlets
+684,2024-10-12,Nectar,Hackney
+685,2024-12-17,Basic,Ealing
+686,2022-04-12,Basic,Ealing
+687,2025-01-24,Silver,Westminster
+688,2023-11-04,Basic,Islington
+689,2025-03-31,Nectar,Camden
+690,2024-09-18,Silver,Westminster
+691,2024-12-18,Gold,Ealing
+692,2024-08-31,Silver,Lambeth
+693,2025-04-22,Nectar,Newham
+694,2022-06-08,Silver,Southwark
+695,2023-01-28,Silver,Ealing
+696,2024-10-06,Basic,Hackney
+697,2022-11-22,Gold,Newham
+698,2024-06-16,Nectar,Newham
+699,2022-06-15,Basic,Islington
+700,2024-07-18,Nectar,Camden
+701,2025-05-15,Silver,Islington
+702,2023-10-25,Silver,Westminster
+703,2024-04-11,Gold,Tower Hamlets
+704,2024-06-05,Nectar,Ealing
+705,2023-01-28,Silver,Hounslow
+706,2022-07-16,Silver,Southwark
+707,2022-03-22,Basic,Southwark
+708,2022-07-08,Basic,Hackney
+709,2025-01-25,Silver,Camden
+710,2023-03-19,Silver,Westminster
+711,2022-04-02,Silver,Tower Hamlets
+712,2024-07-11,Silver,Westminster
+713,2023-05-31,Silver,Lambeth
+714,2022-02-16,Basic,Hackney
+715,2024-07-16,Basic,Hackney
+716,2025-09-28,Basic,Camden
+717,2025-05-06,Basic,Tower Hamlets
+718,2022-09-19,Basic,Newham
+719,2024-08-19,Nectar,Islington
+720,2023-11-25,Basic,Islington
+721,2023-06-02,Basic,Ealing
+722,2022-09-01,Silver,Tower Hamlets
+723,2025-04-10,Gold,Ealing
+724,2025-06-13,Silver,Hounslow
+725,2023-11-29,Basic,Lambeth
+726,2024-09-14,Silver,Lambeth
+727,2025-11-08,Gold,Hounslow
+728,2025-01-30,Basic,Tower Hamlets
+729,2023-12-12,Basic,Ealing
+730,2023-06-17,Nectar,Newham
+731,2025-01-14,Basic,Hounslow
+732,2025-12-21,Gold,Westminster
+733,2025-07-30,Silver,Ealing
+734,2024-05-20,Nectar,Tower Hamlets
+735,2025-02-13,Basic,Newham
+736,2025-12-11,Gold,Islington
+737,2023-04-23,Basic,Hackney
+738,2024-04-07,Basic,Hounslow
+739,2022-02-18,Silver,Southwark
+740,2024-07-30,Basic,Hackney
+741,2024-12-04,Nectar,Ealing
+742,2025-09-15,Basic,Hackney
+743,2024-05-04,Silver,Lambeth
+744,2022-01-26,Gold,Newham
+745,2025-09-12,Basic,Ealing
+746,2025-08-02,Gold,Hackney
+747,2023-07-13,Basic,Hackney
+748,2024-10-29,Basic,Hackney
+749,2024-09-03,Silver,Westminster
+750,2023-04-01,Basic,Ealing
+751,2023-05-26,Nectar,Westminster
+752,2024-12-03,Nectar,Lambeth
+753,2022-10-05,Silver,Islington
+754,2024-08-19,Basic,Hackney
+755,2023-10-31,Nectar,Ealing
+756,2024-12-08,Basic,Camden
+757,2023-01-10,Silver,Westminster
+758,2023-11-18,Basic,Newham
+759,2024-07-29,Basic,Hackney
+760,2025-08-28,Silver,Tower Hamlets
+761,2023-11-18,Gold,Hounslow
+762,2022-05-09,Nectar,Westminster
+763,2023-09-17,Basic,Ealing
+764,2024-02-06,Basic,Camden
+765,2023-05-11,Basic,Camden
+766,2022-09-07,Silver,Hackney
+767,2023-03-07,Silver,Ealing
+768,2025-09-30,Silver,Lambeth
+769,2024-01-24,Basic,Camden
+770,2024-10-16,Gold,Hounslow
+771,2023-08-17,Nectar,Camden
+772,2023-05-23,Basic,Tower Hamlets
+773,2024-04-02,Basic,Tower Hamlets
+774,2022-05-23,Gold,Islington
+775,2024-01-22,Basic,Newham
+776,2025-02-06,Basic,Ealing
+777,2023-03-10,Basic,Hackney
+778,2025-02-15,Silver,Lambeth
+779,2023-08-24,Nectar,Camden
+780,2024-11-08,Gold,Southwark
+781,2024-06-27,Basic,Ealing
+782,2023-06-23,Basic,Hackney
+783,2024-07-22,Basic,Hounslow
+784,2022-01-16,Basic,Islington
+785,2022-08-11,Basic,Newham
+786,2022-04-14,Gold,Tower Hamlets
+787,2024-12-31,Basic,Southwark
+788,2025-05-14,Basic,Newham
+789,2022-03-15,Nectar,Hackney
+790,2023-11-17,Nectar,Tower Hamlets
+791,2023-05-10,Gold,Ealing
+792,2025-07-08,Nectar,Tower Hamlets
+793,2022-09-27,Silver,Southwark
+794,2022-01-26,Silver,Tower Hamlets
+795,2023-06-02,Silver,Ealing
+796,2025-02-24,Silver,Islington
+797,2024-10-16,Silver,Ealing
+798,2022-05-11,Silver,Ealing
+799,2023-04-25,Gold,Southwark
+800,2025-07-06,Gold,Ealing
+801,2023-05-24,Basic,Southwark
+802,2023-12-19,Basic,Hackney
+803,2024-12-15,Silver,Islington
+804,2025-12-20,Silver,Tower Hamlets
+805,2023-11-03,Silver,Ealing
+806,2023-03-01,Silver,Ealing
+807,2025-12-05,Nectar,Camden
+808,2024-07-19,Silver,Westminster
+809,2024-07-02,Nectar,Ealing
+810,2025-07-26,Gold,Islington
+811,2023-09-01,Basic,Hounslow
+812,2023-08-25,Gold,Islington
+813,2023-07-29,Basic,Southwark
+814,2023-05-06,Basic,Islington
+815,2022-02-20,Basic,Tower Hamlets
+816,2024-01-08,Basic,Hackney
+817,2025-11-12,Silver,Southwark
+818,2025-01-12,Silver,Newham
+819,2023-09-03,Gold,Camden
+820,2025-11-15,Basic,Hackney
+821,2022-03-22,Basic,Ealing
+822,2023-12-30,Basic,Southwark
+823,2025-09-08,Gold,Southwark
+824,2024-12-26,Basic,Westminster
+825,2024-10-24,Gold,Lambeth
+826,2024-12-03,Basic,Ealing
+827,2023-09-20,Basic,Tower Hamlets
+828,2022-05-28,Gold,Lambeth
+829,2022-02-14,Nectar,Tower Hamlets
+830,2022-10-02,Basic,Lambeth
+831,2022-05-04,Silver,Camden
+832,2024-02-24,Silver,Hackney
+833,2022-07-20,Basic,Hackney
+834,2024-03-11,Basic,Camden
+835,2023-03-18,Basic,Hounslow
+836,2025-08-01,Basic,Lambeth
+837,2022-04-15,Gold,Westminster
+838,2025-07-31,Basic,Ealing
+839,2022-11-14,Basic,Westminster
+840,2023-10-20,Silver,Southwark
+841,2025-04-27,Silver,Ealing
+842,2024-12-24,Silver,Islington
+843,2022-09-01,Silver,Ealing
+844,2023-12-13,Basic,Hounslow
+845,2023-08-20,Gold,Hackney
+846,2023-12-11,Gold,Southwark
+847,2022-10-28,Basic,Ealing
+848,2023-09-15,Gold,Tower Hamlets
+849,2022-11-26,Basic,Southwark
+850,2023-06-12,Silver,Ealing
+851,2022-12-13,Gold,Lambeth
+852,2023-06-17,Basic,Camden
+853,2023-04-05,Nectar,Newham
+854,2024-11-03,Basic,Hounslow
+855,2023-07-27,Basic,Newham
+856,2024-08-17,Nectar,Islington
+857,2022-05-20,Silver,Islington
+858,2024-09-08,Silver,Newham
+859,2024-01-10,Silver,Newham
+860,2023-01-27,Gold,Tower Hamlets
+861,2022-10-17,Basic,Camden
+862,2025-03-31,Nectar,Hounslow
+863,2022-01-21,Nectar,Westminster
+864,2023-06-06,Silver,Camden
+865,2025-07-01,Basic,Westminster
+866,2025-10-01,Basic,Hackney
+867,2025-09-14,Basic,Newham
+868,2023-09-10,Gold,Southwark
+869,2022-10-01,Basic,Westminster
+870,2025-07-06,Basic,Ealing
+871,2022-07-07,Basic,Islington
+872,2022-09-26,Basic,Tower Hamlets
+873,2022-05-08,Gold,Tower Hamlets
+874,2022-12-25,Gold,Hounslow
+875,2023-11-27,Gold,Westminster
+876,2023-12-06,Basic,Camden
+877,2022-01-05,Silver,Islington
+878,2022-02-15,Silver,Newham
+879,2025-12-13,Silver,Tower Hamlets
+880,2025-08-20,Silver,Southwark
+881,2023-01-22,Silver,Hackney
+882,2023-09-29,Silver,Lambeth
+883,2025-07-14,Basic,Westminster
+884,2024-10-10,Gold,Hounslow
+885,2022-09-07,Nectar,Newham
+886,2025-08-27,Silver,Lambeth
+887,2025-06-29,Basic,Southwark
+888,2025-10-31,Silver,Lambeth
+889,2023-06-21,Silver,Islington
+890,2022-07-28,Silver,Islington
+891,2024-06-20,Nectar,Westminster
+892,2025-03-17,Silver,Newham
+893,2023-09-26,Silver,Newham
+894,2024-11-24,Basic,Tower Hamlets
+895,2024-06-04,Gold,Lambeth
+896,2024-03-25,Silver,Ealing
+897,2025-03-31,Basic,Southwark
+898,2024-09-16,Gold,Lambeth
+899,2023-03-30,Silver,Lambeth
+900,2024-01-31,Gold,Newham
+901,2023-01-13,Basic,Lambeth
+902,2025-12-31,Basic,Ealing
+903,2024-08-27,Basic,Ealing
+904,2024-12-16,Basic,Tower Hamlets
+905,2024-08-07,Basic,Ealing
+906,2025-07-23,Gold,Southwark
+907,2024-10-08,Basic,Newham
+908,2022-02-13,Basic,Newham
+909,2025-01-17,Basic,Newham
+910,2023-09-22,Gold,Southwark
+911,2023-01-12,Nectar,Westminster
+912,2024-02-13,Gold,Islington
+913,2024-10-10,Basic,Tower Hamlets
+914,2024-09-13,Basic,Camden
+915,2022-10-09,Basic,Islington
+916,2025-08-04,Nectar,Islington
+917,2024-01-13,Basic,Tower Hamlets
+918,2023-03-16,Silver,Hackney
+919,2025-11-26,Silver,Westminster
+920,2022-10-24,Silver,Southwark
+921,2024-08-18,Silver,Ealing
+922,2024-10-14,Basic,Southwark
+923,2022-11-26,Basic,Lambeth
+924,2023-08-31,Silver,Hounslow
+925,2024-02-25,Silver,Tower Hamlets
+926,2022-09-06,Basic,Ealing
+927,2023-02-21,Gold,Hounslow
+928,2022-04-16,Basic,Camden
+929,2025-04-07,Nectar,Islington
+930,2023-05-28,Basic,Newham
+931,2025-07-28,Gold,Tower Hamlets
+932,2022-03-25,Nectar,Southwark
+933,2023-02-17,Silver,Tower Hamlets
+934,2024-07-07,Basic,Newham
+935,2025-05-06,Gold,Newham
+936,2022-07-09,Basic,Newham
+937,2024-11-05,Basic,Tower Hamlets
+938,2025-03-20,Silver,Islington
+939,2025-10-09,Basic,Westminster
+940,2023-09-25,Basic,Tower Hamlets
+941,2024-05-07,Silver,Westminster
+942,2022-10-19,Basic,Hounslow
+943,2023-06-23,Basic,Tower Hamlets
+944,2022-03-20,Silver,Ealing
+945,2024-04-01,Basic,Lambeth
+946,2024-09-02,Basic,Hackney
+947,2022-12-08,Basic,Ealing
+948,2025-08-31,Nectar,Camden
+949,2022-01-19,Basic,Westminster
+950,2022-12-23,Basic,Ealing
+951,2025-01-08,Silver,Lambeth
+952,2022-04-19,Gold,Ealing
+953,2024-10-23,Silver,Newham
+954,2025-07-27,Silver,Southwark
+955,2023-12-01,Silver,Newham
+956,2023-06-30,Basic,Westminster
+957,2024-10-11,Basic,Westminster
+958,2022-12-17,Basic,Tower Hamlets
+959,2024-06-26,Gold,Hounslow
+960,2024-05-23,Silver,Lambeth
+961,2024-02-13,Basic,Islington
+962,2025-07-26,Basic,Camden
+963,2025-03-17,Gold,Ealing
+964,2023-01-06,Silver,Southwark
+965,2022-05-22,Gold,Hounslow
+966,2023-09-14,Gold,Camden
+967,2025-08-01,Basic,Camden
+968,2024-09-20,Gold,Hackney
+969,2024-12-26,Basic,Hounslow
+970,2024-02-21,Gold,Newham
+971,2024-08-11,Nectar,Southwark
+972,2023-01-22,Silver,Westminster
+973,2024-07-23,Silver,Lambeth
+974,2023-05-23,Basic,Hackney
+975,2025-05-15,Basic,Hounslow
+976,2023-09-29,Gold,Southwark
+977,2024-07-08,Gold,Hounslow
+978,2022-04-12,Gold,Hounslow
+979,2022-09-20,Basic,Camden
+980,2024-08-03,Gold,Southwark
+981,2024-08-14,Silver,Tower Hamlets
+982,2022-03-17,Basic,Camden
+983,2024-12-13,Gold,Westminster
+984,2024-08-15,Gold,Ealing
+985,2025-06-06,Silver,Newham
+986,2024-12-14,Basic,Ealing
+987,2025-11-03,Basic,Ealing
+988,2024-09-19,Basic,Southwark
+989,2022-08-04,Silver,Camden
+990,2022-03-30,Gold,Lambeth
+991,2023-05-27,Basic,Ealing
+992,2022-06-13,Nectar,Hackney
+993,2024-07-21,Silver,Hackney
+994,2024-05-26,Basic,Islington
+995,2022-02-28,Silver,Camden
+996,2024-06-12,Basic,Westminster
+997,2024-10-17,Basic,Southwark
+998,2024-02-22,Gold,Hackney
+999,2024-04-06,Silver,Hackney
+1000,2024-05-11,Silver,Newham
+1001,2025-08-15,Basic,Tower Hamlets
+1002,2025-03-27,Basic,Southwark
+1003,2024-03-01,Basic,Ealing
+1004,2022-01-28,Gold,Ealing
+1005,2022-07-01,Silver,Newham
+1006,2025-10-08,Silver,Southwark
+1007,2024-04-10,Silver,Ealing
+1008,2023-04-04,Basic,Camden
+1009,2025-12-05,Basic,Ealing
+1010,2023-01-18,Silver,Tower Hamlets
+1011,2023-07-18,Silver,Lambeth
+1012,2022-09-04,Silver,Lambeth
+1013,2025-02-01,Nectar,Westminster
+1014,2025-03-29,Basic,Tower Hamlets
+1015,2024-11-30,Basic,Lambeth
+1016,2025-01-25,Basic,Ealing
+1017,2024-09-26,Nectar,Ealing
+1018,2022-11-12,Basic,Tower Hamlets
+1019,2024-05-20,Nectar,Hounslow
+1020,2022-04-14,Silver,Westminster
+1021,2024-03-25,Gold,Newham
+1022,2025-05-06,Silver,Westminster
+1023,2023-04-09,Basic,Hackney
+1024,2025-04-06,Basic,Hounslow
+1025,2023-06-20,Basic,Hounslow
+1026,2023-06-09,Basic,Southwark
+1027,2024-06-11,Basic,Westminster
+1028,2022-02-08,Silver,Camden
+1029,2023-10-07,Basic,Camden
+1030,2023-11-01,Silver,Hounslow
+1031,2024-02-08,Basic,Southwark
+1032,2023-06-29,Basic,Lambeth
+1033,2022-12-31,Silver,Hackney
+1034,2025-11-27,Basic,Ealing
+1035,2022-12-28,Basic,Hackney
+1036,2022-02-02,Gold,Islington
+1037,2025-07-14,Silver,Southwark
+1038,2022-04-10,Nectar,Hounslow
+1039,2025-02-27,Basic,Tower Hamlets
+1040,2024-01-28,Gold,Camden
+1041,2023-01-13,Basic,Hounslow
+1042,2023-09-28,Nectar,Southwark
+1043,2025-07-31,Basic,Newham
+1044,2022-01-07,Silver,Ealing
+1045,2023-09-04,Basic,Camden
+1046,2025-02-11,Basic,Southwark
+1047,2024-08-05,Basic,Newham
+1048,2024-04-01,Basic,Westminster
+1049,2022-01-13,Gold,Tower Hamlets
+1050,2023-10-28,Silver,Hackney
+1051,2023-03-09,Basic,Islington
+1052,2025-01-03,Silver,Newham
+1053,2022-02-08,Basic,Islington
+1054,2025-06-04,Basic,Islington
+1055,2023-12-31,Silver,Southwark
+1056,2025-03-17,Nectar,Westminster
+1057,2025-07-22,Gold,Newham
+1058,2024-04-09,Gold,Newham
+1059,2024-04-10,Basic,Newham
+1060,2025-12-17,Silver,Lambeth
+1061,2022-07-24,Basic,Newham
+1062,2025-01-12,Silver,Ealing
+1063,2025-09-14,Nectar,Newham
+1064,2024-03-16,Basic,Lambeth
+1065,2022-01-08,Basic,Tower Hamlets
+1066,2022-12-02,Gold,Camden
+1067,2025-04-18,Basic,Ealing
+1068,2023-01-04,Basic,Lambeth
+1069,2025-09-05,Basic,Lambeth
+1070,2024-07-12,Basic,Hounslow
+1071,2022-07-09,Basic,Lambeth
+1072,2023-08-27,Gold,Hounslow
+1073,2023-01-24,Gold,Newham
+1074,2025-10-11,Silver,Islington
+1075,2022-04-10,Silver,Islington
+1076,2025-11-13,Nectar,Islington
+1077,2024-10-14,Nectar,Camden
+1078,2024-02-14,Basic,Lambeth
+1079,2024-05-06,Silver,Newham
+1080,2022-03-27,Silver,Islington
+1081,2022-05-16,Basic,Southwark
+1082,2022-10-14,Silver,Islington
+1083,2023-04-22,Basic,Southwark
+1084,2024-04-21,Basic,Camden
+1085,2023-06-26,Basic,Tower Hamlets
+1086,2022-08-28,Basic,Camden
+1087,2025-08-08,Silver,Islington
+1088,2025-10-01,Silver,Islington
+1089,2022-05-29,Basic,Southwark
+1090,2025-05-28,Gold,Ealing
+1091,2022-12-20,Silver,Southwark
+1092,2024-04-28,Silver,Lambeth
+1093,2022-07-27,Basic,Hackney
+1094,2022-03-12,Basic,Camden
+1095,2023-09-30,Silver,Newham
+1096,2024-08-29,Basic,Ealing
+1097,2022-01-04,Silver,Hackney
+1098,2023-08-25,Silver,Camden
+1099,2024-04-05,Gold,Tower Hamlets
+1100,2023-05-22,Silver,Westminster
+1101,2024-01-17,Basic,Newham
+1102,2024-11-01,Silver,Westminster
+1103,2024-08-23,Silver,Lambeth
+1104,2025-11-21,Basic,Westminster
+1105,2022-06-11,Basic,Camden
+1106,2023-02-26,Gold,Tower Hamlets
+1107,2024-10-23,Silver,Southwark
+1108,2024-12-28,Basic,Tower Hamlets
+1109,2022-09-25,Silver,Southwark
+1110,2022-03-11,Basic,Westminster
+1111,2024-05-16,Basic,Southwark
+1112,2024-05-15,Nectar,Newham
+1113,2024-11-23,Gold,Camden
+1114,2024-12-05,Gold,Ealing
+1115,2022-07-08,Basic,Camden
+1116,2023-12-14,Basic,Westminster
+1117,2023-08-29,Basic,Westminster
+1118,2022-03-25,Gold,Newham
+1119,2023-03-05,Silver,Ealing
+1120,2025-06-30,Gold,Tower Hamlets
+1121,2022-11-26,Silver,Islington
+1122,2025-07-22,Gold,Southwark
+1123,2024-05-11,Basic,Hackney
+1124,2022-05-01,Basic,Newham
+1125,2025-04-01,Basic,Lambeth
+1126,2022-01-02,Nectar,Westminster
+1127,2024-10-20,Silver,Camden
+1128,2025-04-20,Basic,Southwark
+1129,2024-01-27,Silver,Hackney
+1130,2023-01-28,Basic,Southwark
+1131,2023-08-21,Nectar,Tower Hamlets
+1132,2024-03-06,Silver,Tower Hamlets
+1133,2022-09-12,Silver,Newham
+1134,2025-05-24,Basic,Hounslow
+1135,2023-08-10,Nectar,Ealing
+1136,2023-09-11,Basic,Hounslow
+1137,2023-03-20,Basic,Newham
+1138,2023-03-17,Silver,Ealing
+1139,2024-07-20,Gold,Tower Hamlets
+1140,2024-04-20,Basic,Newham
+1141,2022-06-08,Basic,Tower Hamlets
+1142,2024-06-11,Gold,Westminster
+1143,2024-02-19,Basic,Westminster
+1144,2023-01-05,Basic,Southwark
+1145,2025-04-12,Basic,Westminster
+1146,2024-01-17,Silver,Tower Hamlets
+1147,2022-11-06,Silver,Westminster
+1148,2024-04-15,Silver,Newham
+1149,2023-11-25,Silver,Lambeth
+1150,2025-11-30,Nectar,Hackney
+1151,2022-08-14,Basic,Islington
+1152,2024-01-19,Basic,Camden
+1153,2023-06-06,Silver,Islington
+1154,2022-05-23,Gold,Ealing
+1155,2022-05-03,Basic,Tower Hamlets
+1156,2025-03-19,Basic,Ealing
+1157,2022-04-29,Silver,Camden
+1158,2024-03-15,Silver,Newham
+1159,2022-10-17,Basic,Ealing
+1160,2024-09-19,Basic,Islington
+1161,2025-06-04,Basic,Camden
+1162,2022-06-30,Gold,Islington
+1163,2022-02-13,Silver,Tower Hamlets
+1164,2022-05-24,Silver,Ealing
+1165,2025-11-16,Basic,Westminster
+1166,2025-03-16,Basic,Westminster
+1167,2024-02-22,Silver,Newham
+1168,2024-02-07,Silver,Hackney
+1169,2024-10-31,Basic,Hounslow
+1170,2023-08-04,Basic,Camden
+1171,2025-08-25,Gold,Lambeth
+1172,2023-05-24,Basic,Hackney
+1173,2024-07-10,Basic,Southwark
+1174,2022-09-22,Silver,Southwark
+1175,2024-10-05,Nectar,Hackney
+1176,2022-06-20,Silver,Islington
+1177,2024-10-05,Nectar,Camden
+1178,2023-03-14,Basic,Camden
+1179,2023-10-14,Gold,Hounslow
+1180,2024-07-14,Silver,Southwark
+1181,2025-10-14,Silver,Newham
+1182,2025-05-05,Gold,Ealing
+1183,2025-12-09,Basic,Lambeth
+1184,2025-01-22,Basic,Hounslow
+1185,2025-09-09,Silver,Tower Hamlets
+1186,2022-09-27,Silver,Southwark
+1187,2025-07-15,Gold,Islington
+1188,2025-12-07,Basic,Lambeth
+1189,2025-03-20,Basic,Tower Hamlets
+1190,2022-01-17,Silver,Southwark
+1191,2024-04-22,Silver,Lambeth
+1192,2024-01-05,Gold,Islington
+1193,2025-05-30,Basic,Ealing
+1194,2024-05-23,Basic,Ealing
+1195,2022-03-23,Basic,Hackney
+1196,2025-11-11,Basic,Hackney
+1197,2023-05-24,Nectar,Hackney
+1198,2022-05-26,Basic,Newham
+1199,2022-03-11,Silver,Lambeth
+1200,2025-04-24,Basic,Camden
+1201,2023-06-01,Basic,Hackney
+1202,2022-07-27,Basic,Islington
+1203,2022-02-24,Silver,Lambeth
+1204,2022-09-20,Nectar,Southwark
+1205,2023-05-19,Basic,Tower Hamlets
+1206,2025-04-03,Basic,Lambeth
+1207,2023-07-07,Gold,Hounslow
+1208,2024-09-07,Silver,Lambeth
+1209,2023-06-26,Silver,Newham
+1210,2023-02-16,Silver,Ealing
+1211,2024-07-28,Basic,Newham
+1212,2022-07-10,Silver,Hackney
+1213,2025-05-12,Basic,Ealing
+1214,2025-10-19,Basic,Tower Hamlets
+1215,2025-08-07,Basic,Newham
+1216,2023-07-22,Basic,Islington
+1217,2022-11-04,Nectar,Lambeth
+1218,2022-07-17,Silver,Tower Hamlets
+1219,2024-05-20,Gold,Ealing
+1220,2023-09-09,Basic,Westminster
+1221,2024-09-14,Silver,Hackney
+1222,2025-04-29,Basic,Islington
+1223,2022-11-29,Nectar,Southwark
+1224,2022-12-03,Basic,Hounslow
+1225,2025-05-02,Basic,Hackney
+1226,2024-04-19,Gold,Lambeth
+1227,2024-11-05,Silver,Lambeth
+1228,2024-12-01,Silver,Islington
+1229,2022-11-01,Basic,Southwark
+1230,2023-06-17,Nectar,Camden
+1231,2025-02-13,Basic,Hounslow
+1232,2022-06-02,Silver,Camden
+1233,2024-05-29,Silver,Newham
+1234,2022-07-03,Nectar,Islington
+1235,2024-06-26,Nectar,Hounslow
+1236,2022-04-18,Silver,Southwark
+1237,2023-01-07,Basic,Newham
+1238,2022-03-19,Basic,Westminster
+1239,2023-08-23,Basic,Westminster
+1240,2025-08-22,Basic,Westminster
+1241,2024-03-28,Silver,Hackney
+1242,2023-04-24,Basic,Tower Hamlets
+1243,2025-02-12,Basic,Camden
+1244,2024-09-12,Basic,Hackney
+1245,2025-01-30,Silver,Ealing
+1246,2022-03-09,Gold,Camden
+1247,2023-08-09,Gold,Hounslow
+1248,2023-11-09,Basic,Islington
+1249,2022-09-07,Basic,Camden
+1250,2022-01-22,Silver,Hounslow
+1251,2022-03-21,Nectar,Southwark
+1252,2023-06-13,Basic,Hounslow
+1253,2022-05-30,Silver,Ealing
+1254,2024-11-29,Gold,Ealing
+1255,2022-04-02,Silver,Hounslow
+1256,2024-08-25,Silver,Ealing
+1257,2024-07-21,Basic,Islington
+1258,2025-05-27,Basic,Camden
+1259,2023-05-17,Gold,Southwark
+1260,2022-10-18,Silver,Tower Hamlets
+1261,2023-06-20,Gold,Hackney
+1262,2025-07-16,Nectar,Hackney
+1263,2023-03-22,Gold,Southwark
+1264,2024-03-06,Nectar,Islington
+1265,2024-11-07,Basic,Westminster
+1266,2024-06-09,Basic,Southwark
+1267,2022-07-23,Basic,Camden
+1268,2023-06-21,Gold,Tower Hamlets
+1269,2023-10-15,Nectar,Tower Hamlets
+1270,2025-02-08,Basic,Southwark
+1271,2022-12-26,Basic,Tower Hamlets
+1272,2024-07-20,Silver,Ealing
+1273,2024-06-13,Nectar,Camden
+1274,2025-01-07,Gold,Tower Hamlets
+1275,2024-02-03,Basic,Westminster
+1276,2022-02-15,Basic,Southwark
+1277,2025-07-25,Nectar,Camden
+1278,2025-06-20,Gold,Hackney
+1279,2024-10-21,Silver,Tower Hamlets
+1280,2023-10-04,Nectar,Westminster
+1281,2023-12-25,Nectar,Westminster
+1282,2022-08-19,Gold,Tower Hamlets
+1283,2022-01-09,Basic,Islington
+1284,2025-12-14,Basic,Hackney
+1285,2022-03-17,Silver,Tower Hamlets
+1286,2023-01-03,Basic,Lambeth
+1287,2023-11-24,Silver,Lambeth
+1288,2025-11-08,Nectar,Ealing
+1289,2025-11-27,Basic,Ealing
+1290,2024-04-24,Silver,Newham
+1291,2023-02-20,Basic,Westminster
+1292,2025-09-22,Silver,Hackney
+1293,2024-08-23,Nectar,Islington
+1294,2024-03-28,Basic,Newham
+1295,2025-02-10,Silver,Southwark
+1296,2024-02-19,Basic,Islington
+1297,2024-05-22,Silver,Hounslow
+1298,2025-03-10,Basic,Lambeth
+1299,2024-01-28,Silver,Islington
+1300,2025-01-17,Silver,Camden
+1301,2025-05-20,Basic,Tower Hamlets
+1302,2022-08-19,Gold,Southwark
+1303,2022-09-02,Basic,Camden
+1304,2023-11-17,Silver,Westminster
+1305,2022-01-11,Gold,Ealing
+1306,2025-10-11,Basic,Newham
+1307,2024-09-16,Silver,Camden
+1308,2022-08-13,Basic,Camden
+1309,2025-07-18,Basic,Islington
+1310,2023-07-12,Silver,Hounslow
+1311,2022-12-13,Basic,Newham
+1312,2023-07-26,Basic,Ealing
+1313,2025-10-30,Silver,Islington
+1314,2022-08-18,Basic,Camden
+1315,2022-02-09,Nectar,Islington
+1316,2023-12-13,Nectar,Lambeth
+1317,2022-07-10,Gold,Westminster
+1318,2025-10-29,Silver,Hackney
+1319,2022-08-30,Basic,Hackney
+1320,2023-02-02,Basic,Newham
+1321,2024-06-27,Basic,Tower Hamlets
+1322,2024-01-10,Silver,Islington
+1323,2024-10-05,Basic,Islington
+1324,2023-10-19,Gold,Westminster
+1325,2024-06-11,Basic,Westminster
+1326,2025-08-31,Basic,Islington
+1327,2024-03-05,Nectar,Southwark
+1328,2022-11-18,Basic,Tower Hamlets
+1329,2025-05-11,Gold,Camden
+1330,2022-11-23,Silver,Hounslow
+1331,2025-10-26,Basic,Newham
+1332,2024-11-13,Nectar,Ealing
+1333,2023-03-03,Basic,Southwark
+1334,2025-01-10,Basic,Ealing
+1335,2022-06-29,Nectar,Hounslow
+1336,2025-04-02,Silver,Camden
+1337,2022-08-06,Basic,Camden
+1338,2022-08-08,Basic,Southwark
+1339,2023-05-11,Basic,Hackney
+1340,2022-07-23,Basic,Newham
+1341,2025-01-17,Basic,Newham
+1342,2024-10-16,Gold,Ealing
+1343,2022-11-08,Silver,Hounslow
+1344,2025-03-22,Gold,Newham
+1345,2023-04-09,Gold,Newham
+1346,2024-10-03,Silver,Newham
+1347,2024-03-18,Silver,Hounslow
+1348,2023-04-15,Silver,Tower Hamlets
+1349,2023-12-05,Silver,Islington
+1350,2022-10-14,Basic,Westminster
+1351,2024-03-15,Nectar,Islington
+1352,2025-06-14,Basic,Islington
+1353,2024-11-09,Silver,Southwark
+1354,2022-11-20,Basic,Ealing
+1355,2023-07-17,Basic,Southwark
+1356,2023-06-30,Basic,Lambeth
+1357,2025-10-18,Basic,Hackney
+1358,2024-12-16,Basic,Hackney
+1359,2023-03-14,Basic,Islington
+1360,2023-07-23,Basic,Hackney
+1361,2022-09-09,Silver,Ealing
+1362,2024-11-14,Silver,Hounslow
+1363,2025-06-05,Silver,Southwark
+1364,2023-12-23,Basic,Tower Hamlets
+1365,2023-04-17,Basic,Lambeth
+1366,2022-01-14,Basic,Southwark
+1367,2022-12-29,Basic,Newham
+1368,2025-03-28,Basic,Islington
+1369,2025-11-14,Basic,Westminster
+1370,2023-04-01,Basic,Westminster
+1371,2023-01-28,Basic,Islington
+1372,2024-03-12,Basic,Southwark
+1373,2023-10-25,Silver,Hackney
+1374,2023-06-23,Silver,Tower Hamlets
+1375,2024-08-28,Basic,Westminster
+1376,2024-05-28,Silver,Islington
+1377,2025-11-28,Basic,Southwark
+1378,2024-10-09,Basic,Newham
+1379,2022-04-28,Basic,Westminster
+1380,2025-07-01,Basic,Ealing
+1381,2022-09-09,Silver,Camden
+1382,2025-01-23,Basic,Hackney
+1383,2024-12-16,Basic,Southwark
+1384,2022-04-15,Nectar,Westminster
+1385,2022-07-13,Basic,Tower Hamlets
+1386,2022-11-22,Basic,Tower Hamlets
+1387,2025-09-14,Basic,Lambeth
+1388,2024-02-20,Basic,Camden
+1389,2025-12-11,Gold,Lambeth
+1390,2022-03-26,Basic,Tower Hamlets
+1391,2025-11-30,Basic,Newham
+1392,2023-06-22,Basic,Hounslow
+1393,2024-08-26,Basic,Tower Hamlets
+1394,2022-07-03,Silver,Hounslow
+1395,2023-03-07,Basic,Ealing
+1396,2025-08-24,Basic,Hackney
+1397,2022-02-26,Silver,Hounslow
+1398,2022-04-06,Gold,Tower Hamlets
+1399,2023-08-16,Silver,Islington
+1400,2025-01-29,Gold,Islington
+1401,2025-09-03,Nectar,Ealing
+1402,2024-04-23,Basic,Hounslow
+1403,2024-05-20,Gold,Westminster
+1404,2022-08-04,Silver,Tower Hamlets
+1405,2024-11-11,Silver,Tower Hamlets
+1406,2022-08-27,Silver,Tower Hamlets
+1407,2024-09-23,Silver,Lambeth
+1408,2025-03-17,Gold,Hackney
+1409,2025-02-12,Nectar,Camden
+1410,2025-07-31,Basic,Lambeth
+1411,2023-09-04,Basic,Islington
+1412,2023-08-07,Gold,Southwark
+1413,2025-04-21,Silver,Hackney
+1414,2023-05-02,Basic,Tower Hamlets
+1415,2024-10-10,Basic,Lambeth
+1416,2022-01-11,Basic,Ealing
+1417,2023-11-21,Gold,Hackney
+1418,2025-04-10,Basic,Hackney
+1419,2024-09-29,Basic,Westminster
+1420,2022-03-29,Basic,Southwark
+1421,2024-08-18,Basic,Islington
+1422,2023-11-19,Basic,Lambeth
+1423,2024-07-15,Nectar,Lambeth
+1424,2025-04-24,Silver,Hackney
+1425,2024-06-14,Silver,Lambeth
+1426,2023-09-08,Silver,Tower Hamlets
+1427,2022-06-03,Basic,Newham
+1428,2023-03-16,Basic,Lambeth
+1429,2025-03-23,Basic,Southwark
+1430,2025-08-16,Silver,Tower Hamlets
+1431,2025-09-23,Silver,Camden
+1432,2022-05-19,Nectar,Ealing
+1433,2022-02-18,Basic,Lambeth
+1434,2022-03-15,Silver,Camden
+1435,2025-07-02,Basic,Lambeth
+1436,2025-06-16,Nectar,Newham
+1437,2024-01-20,Gold,Westminster
+1438,2025-09-17,Basic,Camden
+1439,2024-05-17,Basic,Camden
+1440,2025-12-08,Basic,Camden
+1441,2025-02-18,Gold,Ealing
+1442,2025-09-17,Basic,Southwark
+1443,2022-09-13,Basic,Camden
+1444,2022-11-28,Basic,Hackney
+1445,2024-02-15,Silver,Westminster
+1446,2023-01-30,Basic,Hounslow
+1447,2024-04-23,Gold,Islington
+1448,2023-02-05,Basic,Tower Hamlets
+1449,2023-11-28,Basic,Westminster
+1450,2023-04-23,Silver,Newham
+1451,2024-02-03,Basic,Lambeth
+1452,2022-08-28,Basic,Hounslow
+1453,2022-06-09,Basic,Southwark
+1454,2025-11-03,Basic,Westminster
+1455,2024-10-29,Basic,Westminster
+1456,2025-11-07,Gold,Tower Hamlets
+1457,2025-04-08,Silver,Southwark
+1458,2024-01-03,Silver,Hounslow
+1459,2022-08-22,Silver,Lambeth
+1460,2025-06-01,Gold,Islington
+1461,2023-10-17,Basic,Newham
+1462,2022-10-24,Nectar,Westminster
+1463,2022-01-15,Basic,Hackney
+1464,2023-03-06,Silver,Lambeth
+1465,2024-12-08,Silver,Camden
+1466,2022-06-11,Silver,Southwark
+1467,2025-08-26,Gold,Hounslow
+1468,2024-01-04,Silver,Camden
+1469,2023-04-11,Basic,Islington
+1470,2024-08-05,Silver,Hackney
+1471,2023-04-17,Silver,Hounslow
+1472,2022-12-16,Basic,Southwark
+1473,2025-03-05,Gold,Hackney
+1474,2024-09-15,Basic,Lambeth
+1475,2025-06-26,Gold,Islington
+1476,2025-07-23,Silver,Hackney
+1477,2025-10-31,Silver,Hounslow
+1478,2025-05-26,Nectar,Tower Hamlets
+1479,2025-06-01,Silver,Islington
+1480,2025-01-18,Nectar,Westminster
+1481,2022-04-20,Nectar,Tower Hamlets
+1482,2024-08-24,Basic,Westminster
+1483,2025-12-16,Basic,Ealing
+1484,2025-07-05,Gold,Southwark
+1485,2023-07-22,Silver,Camden
+1486,2025-02-26,Basic,Lambeth
+1487,2022-03-23,Basic,Ealing
+1488,2025-12-30,Silver,Westminster
+1489,2024-01-29,Gold,Islington
+1490,2023-06-06,Gold,Hackney
+1491,2022-02-17,Nectar,Hackney
+1492,2023-01-04,Silver,Lambeth
+1493,2022-07-06,Silver,Newham
+1494,2025-08-04,Basic,Southwark
+1495,2025-08-21,Gold,Tower Hamlets
+1496,2023-11-13,Basic,Islington
+1497,2025-12-19,Basic,Tower Hamlets
+1498,2023-11-01,Silver,Ealing
+1499,2024-10-07,Basic,Islington
+1500,2023-10-01,Silver,Lambeth
+1501,2025-05-01,Basic,Southwark
+1502,2025-08-03,Silver,Southwark
+1503,2022-12-06,Silver,Westminster
+1504,2024-08-01,Silver,Lambeth
+1505,2025-12-15,Basic,Hounslow
+1506,2024-12-06,Silver,Southwark
+1507,2022-01-06,Silver,Hounslow
+1508,2024-11-01,Silver,Southwark
+1509,2025-05-05,Gold,Hounslow
+1510,2025-12-26,Basic,Ealing
+1511,2024-07-08,Gold,Tower Hamlets
+1512,2022-11-29,Basic,Ealing
+1513,2024-06-11,Nectar,Hackney
+1514,2025-08-03,Basic,Westminster
+1515,2023-12-06,Silver,Ealing
+1516,2024-08-24,Gold,Newham
+1517,2023-08-04,Silver,Islington
+1518,2023-10-28,Nectar,Camden
+1519,2025-02-23,Gold,Westminster
+1520,2025-08-17,Silver,Islington
+1521,2024-03-30,Gold,Islington
+1522,2025-10-09,Nectar,Hounslow
+1523,2025-08-20,Silver,Southwark
+1524,2023-12-11,Basic,Newham
+1525,2025-08-05,Basic,Southwark
+1526,2025-03-08,Basic,Ealing
+1527,2022-03-10,Nectar,Newham
+1528,2024-12-27,Nectar,Islington
+1529,2023-07-11,Silver,Ealing
+1530,2023-01-28,Silver,Lambeth
+1531,2023-06-04,Silver,Islington
+1532,2023-10-16,Basic,Newham
+1533,2025-06-18,Basic,Ealing
+1534,2024-02-23,Nectar,Tower Hamlets
+1535,2024-10-16,Silver,Tower Hamlets
+1536,2024-08-25,Basic,Ealing
+1537,2023-03-06,Gold,Ealing
+1538,2022-02-09,Basic,Hackney
+1539,2023-11-20,Basic,Newham
+1540,2022-09-24,Silver,Ealing
+1541,2023-04-26,Silver,Tower Hamlets
+1542,2023-06-30,Silver,Hackney
+1543,2023-12-06,Gold,Ealing
+1544,2024-08-03,Silver,Ealing
+1545,2023-08-31,Silver,Islington
+1546,2023-04-09,Basic,Westminster
+1547,2025-11-29,Basic,Southwark
+1548,2023-11-19,Nectar,Newham
+1549,2024-09-25,Basic,Lambeth
+1550,2022-05-14,Silver,Hounslow
+1551,2024-02-28,Gold,Westminster
+1552,2022-06-22,Gold,Islington
+1553,2024-10-10,Basic,Ealing
+1554,2022-04-16,Basic,Westminster
+1555,2025-03-10,Basic,Westminster
+1556,2022-12-14,Basic,Tower Hamlets
+1557,2023-04-11,Basic,Westminster
+1558,2024-12-30,Nectar,Newham
+1559,2023-02-06,Nectar,Islington
+1560,2023-01-16,Gold,Tower Hamlets
+1561,2025-07-02,Gold,Southwark
+1562,2022-09-29,Gold,Westminster
+1563,2023-07-10,Basic,Camden
+1564,2025-07-11,Silver,Camden
+1565,2022-08-25,Silver,Hounslow
+1566,2025-05-21,Silver,Tower Hamlets
+1567,2024-07-23,Basic,Southwark
+1568,2022-11-21,Basic,Hackney
+1569,2022-04-17,Gold,Tower Hamlets
+1570,2022-08-19,Basic,Camden
+1571,2022-01-09,Silver,Ealing
+1572,2025-05-04,Silver,Newham
+1573,2022-11-21,Silver,Tower Hamlets
+1574,2024-10-07,Gold,Ealing
+1575,2025-09-09,Silver,Camden
+1576,2023-03-22,Basic,Hackney
+1577,2022-05-10,Basic,Islington
+1578,2025-08-08,Basic,Islington
+1579,2025-07-03,Silver,Ealing
+1580,2023-06-20,Silver,Hackney
+1581,2025-01-08,Basic,Tower Hamlets
+1582,2022-12-16,Gold,Westminster
+1583,2025-11-20,Basic,Hounslow
+1584,2025-12-11,Basic,Islington
+1585,2024-04-12,Basic,Lambeth
+1586,2024-08-19,Basic,Hackney
+1587,2023-03-14,Basic,Islington
+1588,2022-03-17,Basic,Hackney
+1589,2022-12-25,Nectar,Islington
+1590,2022-12-05,Basic,Lambeth
+1591,2024-12-01,Basic,Lambeth
+1592,2024-05-27,Basic,Southwark
+1593,2025-08-15,Basic,Hackney
+1594,2023-02-23,Basic,Camden
+1595,2023-02-01,Basic,Hounslow
+1596,2025-12-18,Basic,Camden
+1597,2025-03-17,Basic,Newham
+1598,2022-06-14,Nectar,Westminster
+1599,2023-05-18,Basic,Hackney
+1600,2025-05-29,Basic,Newham
+1601,2022-07-04,Basic,Newham
+1602,2024-11-11,Basic,Tower Hamlets
+1603,2025-01-04,Gold,Islington
+1604,2022-10-13,Basic,Lambeth
+1605,2024-03-20,Silver,Southwark
+1606,2022-10-14,Basic,Hounslow
+1607,2025-01-26,Basic,Camden
+1608,2022-06-25,Basic,Camden
+1609,2024-11-29,Silver,Westminster
+1610,2022-10-11,Silver,Westminster
+1611,2024-12-18,Silver,Ealing
+1612,2025-12-05,Basic,Islington
+1613,2022-04-22,Silver,Southwark
+1614,2022-11-14,Silver,Ealing
+1615,2022-02-15,Nectar,Hounslow
+1616,2025-04-21,Basic,Hackney
+1617,2022-09-20,Basic,Southwark
+1618,2022-03-16,Nectar,Newham
+1619,2024-12-01,Silver,Hounslow
+1620,2025-10-05,Basic,Tower Hamlets
+1621,2023-10-14,Basic,Ealing
+1622,2025-01-03,Nectar,Newham
+1623,2023-01-27,Nectar,Islington
+1624,2022-06-13,Gold,Hounslow
+1625,2023-09-17,Nectar,Islington
+1626,2023-11-13,Basic,Tower Hamlets
+1627,2022-07-19,Basic,Southwark
+1628,2024-10-14,Basic,Camden
+1629,2023-04-02,Basic,Islington
+1630,2025-06-16,Silver,Hackney
+1631,2023-07-12,Basic,Newham
+1632,2025-01-02,Basic,Camden
+1633,2023-02-15,Basic,Ealing
+1634,2024-03-15,Gold,Camden
+1635,2025-10-06,Silver,Hackney
+1636,2022-06-25,Nectar,Southwark
+1637,2025-08-08,Basic,Islington
+1638,2024-09-18,Basic,Islington
+1639,2023-10-23,Silver,Ealing
+1640,2023-05-14,Basic,Camden
+1641,2025-09-25,Basic,Ealing
+1642,2025-09-24,Basic,Hackney
+1643,2025-01-31,Silver,Lambeth
+1644,2022-05-14,Silver,Tower Hamlets
+1645,2024-04-18,Basic,Camden
+1646,2025-11-05,Gold,Hounslow
+1647,2024-01-21,Nectar,Islington
+1648,2023-02-06,Basic,Hounslow
+1649,2022-06-12,Gold,Lambeth
+1650,2025-03-14,Silver,Camden
+1651,2025-01-10,Silver,Westminster
+1652,2024-02-04,Silver,Islington
+1653,2023-12-15,Basic,Southwark
+1654,2025-02-08,Basic,Newham
+1655,2022-10-19,Silver,Tower Hamlets
+1656,2024-05-22,Basic,Hounslow
+1657,2024-09-13,Basic,Lambeth
+1658,2023-04-06,Basic,Tower Hamlets
+1659,2025-07-03,Basic,Tower Hamlets
+1660,2024-12-22,Nectar,Hackney
+1661,2025-10-01,Silver,Camden
+1662,2025-10-09,Silver,Hackney
+1663,2023-01-28,Nectar,Southwark
+1664,2023-04-12,Silver,Ealing
+1665,2022-02-19,Basic,Newham
+1666,2023-03-15,Basic,Hackney
+1667,2024-06-07,Silver,Hounslow
+1668,2022-04-25,Gold,Tower Hamlets
+1669,2023-11-19,Basic,Ealing
+1670,2023-02-05,Basic,Ealing
+1671,2025-08-13,Gold,Islington
+1672,2024-01-30,Silver,Islington
+1673,2025-11-07,Silver,Westminster
+1674,2025-04-12,Basic,Newham
+1675,2025-07-08,Gold,Hounslow
+1676,2022-04-04,Basic,Camden
+1677,2025-04-09,Gold,Lambeth
+1678,2023-09-05,Silver,Westminster
+1679,2025-02-22,Basic,Newham
+1680,2025-07-19,Gold,Newham
+1681,2024-11-08,Gold,Camden
+1682,2025-01-30,Basic,Islington
+1683,2022-02-20,Basic,Hackney
+1684,2024-01-02,Gold,Lambeth
+1685,2022-07-06,Gold,Lambeth
+1686,2025-04-13,Basic,Hackney
+1687,2024-04-06,Basic,Hounslow
+1688,2025-08-29,Gold,Tower Hamlets
+1689,2023-11-15,Basic,Newham
+1690,2024-06-12,Basic,Hounslow
+1691,2022-01-27,Basic,Islington
+1692,2025-02-10,Basic,Lambeth
+1693,2024-01-17,Basic,Southwark
+1694,2024-07-10,Basic,Islington
+1695,2023-03-16,Gold,Islington
+1696,2024-08-05,Silver,Lambeth
+1697,2022-04-09,Silver,Hounslow
+1698,2024-12-16,Basic,Westminster
+1699,2023-08-05,Basic,Camden
+1700,2023-02-07,Basic,Westminster
+1701,2025-08-05,Gold,Southwark
+1702,2024-10-24,Silver,Islington
+1703,2024-05-18,Silver,Islington
+1704,2023-06-04,Gold,Ealing
+1705,2022-03-21,Silver,Hounslow
+1706,2022-06-10,Basic,Islington
+1707,2022-08-26,Basic,Newham
+1708,2023-03-08,Basic,Lambeth
+1709,2025-04-30,Nectar,Hounslow
+1710,2023-11-23,Basic,Islington
+1711,2023-05-18,Silver,Tower Hamlets
+1712,2023-06-15,Basic,Newham
+1713,2025-05-19,Gold,Southwark
+1714,2022-12-28,Basic,Hackney
+1715,2022-02-16,Basic,Southwark
+1716,2025-05-17,Basic,Tower Hamlets
+1717,2023-01-21,Silver,Southwark
+1718,2025-09-12,Basic,Camden
+1719,2023-01-07,Gold,Ealing
+1720,2023-04-09,Gold,Newham
+1721,2022-05-18,Silver,Camden
+1722,2022-09-06,Basic,Hackney
+1723,2024-02-16,Nectar,Tower Hamlets
+1724,2025-07-20,Gold,Ealing
+1725,2022-09-18,Silver,Hounslow
+1726,2024-09-26,Gold,Camden
+1727,2022-08-15,Silver,Hounslow
+1728,2025-05-25,Basic,Tower Hamlets
+1729,2022-01-08,Gold,Westminster
+1730,2023-01-21,Nectar,Islington
+1731,2022-05-03,Silver,Newham
+1732,2023-08-09,Basic,Tower Hamlets
+1733,2022-05-22,Basic,Camden
+1734,2025-04-12,Silver,Hounslow
+1735,2025-03-11,Basic,Hackney
+1736,2023-05-25,Silver,Newham
+1737,2025-11-03,Basic,Tower Hamlets
+1738,2023-03-18,Basic,Lambeth
+1739,2024-11-01,Nectar,Camden
+1740,2023-02-03,Silver,Hackney
+1741,2025-05-17,Silver,Camden
+1742,2024-11-15,Nectar,Lambeth
+1743,2024-01-16,Gold,Tower Hamlets
+1744,2025-12-19,Basic,Hounslow
+1745,2024-06-21,Basic,Westminster
+1746,2023-12-30,Basic,Tower Hamlets
+1747,2024-08-09,Silver,Hounslow
+1748,2025-06-30,Basic,Tower Hamlets
+1749,2023-09-14,Nectar,Camden
+1750,2025-09-17,Nectar,Southwark
+1751,2023-01-29,Silver,Southwark
+1752,2023-08-30,Basic,Hounslow
+1753,2023-04-08,Gold,Camden
+1754,2025-02-25,Basic,Southwark
+1755,2023-08-13,Silver,Newham
+1756,2024-11-21,Basic,Camden
+1757,2025-06-07,Silver,Lambeth
+1758,2024-02-24,Basic,Newham
+1759,2024-01-21,Nectar,Newham
+1760,2025-08-26,Basic,Tower Hamlets
+1761,2022-03-19,Silver,Newham
+1762,2024-07-10,Basic,Hackney
+1763,2025-03-20,Nectar,Hackney
+1764,2025-11-25,Silver,Tower Hamlets
+1765,2025-02-08,Basic,Hackney
+1766,2025-01-31,Silver,Hounslow
+1767,2025-09-20,Basic,Newham
+1768,2023-12-03,Basic,Islington
+1769,2024-10-02,Gold,Camden
+1770,2023-07-14,Basic,Ealing
+1771,2025-03-10,Basic,Lambeth
+1772,2022-02-12,Basic,Islington
+1773,2022-09-14,Basic,Tower Hamlets
+1774,2024-02-27,Basic,Hounslow
+1775,2025-11-21,Gold,Lambeth
+1776,2025-07-17,Silver,Southwark
+1777,2023-12-02,Basic,Islington
+1778,2024-05-17,Basic,Tower Hamlets
+1779,2024-12-07,Nectar,Hounslow
+1780,2024-04-06,Basic,Islington
+1781,2025-03-23,Basic,Newham
+1782,2023-03-28,Basic,Ealing
+1783,2024-09-10,Basic,Southwark
+1784,2024-09-27,Silver,Tower Hamlets
+1785,2023-03-08,Basic,Camden
+1786,2024-11-12,Silver,Ealing
+1787,2022-06-17,Basic,Westminster
+1788,2022-01-25,Silver,Southwark
+1789,2025-05-26,Gold,Newham
+1790,2023-12-03,Basic,Westminster
+1791,2023-08-21,Basic,Camden
+1792,2024-01-12,Basic,Tower Hamlets
+1793,2025-11-16,Basic,Westminster
+1794,2022-02-16,Basic,Ealing
+1795,2022-04-03,Basic,Islington
+1796,2024-01-05,Gold,Camden
+1797,2022-11-04,Nectar,Westminster
+1798,2025-08-28,Basic,Ealing
+1799,2022-08-19,Nectar,Tower Hamlets
+1800,2022-12-24,Basic,Newham
+1801,2022-07-21,Gold,Ealing
+1802,2025-04-06,Nectar,Ealing
+1803,2022-08-07,Basic,Lambeth
+1804,2024-06-21,Gold,Tower Hamlets
+1805,2022-05-16,Basic,Camden
+1806,2025-04-05,Basic,Hounslow
+1807,2023-05-06,Nectar,Tower Hamlets
+1808,2023-01-24,Basic,Newham
+1809,2022-12-14,Basic,Hackney
+1810,2023-09-02,Basic,Hackney
+1811,2025-04-08,Basic,Southwark
+1812,2022-12-01,Gold,Newham
+1813,2025-01-07,Nectar,Islington
+1814,2023-07-09,Basic,Southwark
+1815,2023-11-08,Nectar,Hounslow
+1816,2025-09-24,Basic,Southwark
+1817,2025-01-22,Gold,Islington
+1818,2023-07-24,Silver,Camden
+1819,2025-06-03,Silver,Hackney
+1820,2024-07-08,Basic,Hackney
+1821,2024-12-25,Nectar,Hackney
+1822,2025-05-23,Basic,Hounslow
+1823,2024-08-07,Silver,Lambeth
+1824,2022-10-29,Basic,Islington
+1825,2025-02-01,Silver,Islington
+1826,2025-08-25,Silver,Lambeth
+1827,2025-06-25,Basic,Camden
+1828,2023-01-16,Basic,Camden
+1829,2025-08-24,Silver,Camden
+1830,2023-04-14,Basic,Hackney
+1831,2022-03-30,Basic,Hounslow
+1832,2025-03-31,Basic,Hounslow
+1833,2022-09-06,Basic,Camden
+1834,2023-01-24,Basic,Camden
+1835,2024-07-15,Basic,Camden
+1836,2022-03-10,Basic,Camden
+1837,2025-05-27,Gold,Hackney
+1838,2025-10-11,Gold,Tower Hamlets
+1839,2023-08-20,Basic,Camden
+1840,2025-05-28,Basic,Camden
+1841,2022-01-18,Basic,Tower Hamlets
+1842,2022-01-13,Basic,Hackney
+1843,2023-04-01,Gold,Hackney
+1844,2022-01-10,Basic,Newham
+1845,2022-03-18,Basic,Islington
+1846,2023-02-13,Nectar,Ealing
+1847,2023-04-22,Gold,Lambeth
+1848,2022-09-08,Gold,Hounslow
+1849,2023-12-31,Basic,Islington
+1850,2024-07-07,Basic,Hounslow
+1851,2023-12-02,Gold,Southwark
+1852,2023-05-14,Basic,Islington
+1853,2025-06-26,Basic,Newham
+1854,2025-09-07,Silver,Southwark
+1855,2022-03-22,Basic,Hounslow
+1856,2025-03-01,Basic,Tower Hamlets
+1857,2022-01-09,Silver,Lambeth
+1858,2023-08-10,Silver,Ealing
+1859,2024-10-24,Silver,Hackney
+1860,2025-05-20,Basic,Hackney
+1861,2024-06-07,Basic,Lambeth
+1862,2023-04-14,Nectar,Southwark
+1863,2025-02-02,Silver,Hounslow
+1864,2023-10-22,Nectar,Tower Hamlets
+1865,2024-06-01,Gold,Islington
+1866,2022-01-14,Basic,Hackney
+1867,2022-09-19,Basic,Newham
+1868,2023-05-16,Basic,Hounslow
+1869,2025-12-19,Nectar,Tower Hamlets
+1870,2025-03-30,Silver,Southwark
+1871,2023-03-06,Basic,Tower Hamlets
+1872,2024-11-23,Gold,Camden
+1873,2024-07-28,Gold,Ealing
+1874,2024-10-20,Basic,Hackney
+1875,2022-02-27,Silver,Camden
+1876,2024-01-25,Basic,Newham
+1877,2024-09-24,Basic,Camden
+1878,2024-12-14,Silver,Westminster
+1879,2024-10-17,Basic,Hackney
+1880,2024-04-24,Silver,Ealing
+1881,2022-10-13,Silver,Camden
+1882,2023-02-14,Silver,Ealing
+1883,2022-04-11,Basic,Ealing
+1884,2022-08-26,Gold,Tower Hamlets
+1885,2024-07-06,Silver,Tower Hamlets
+1886,2023-07-06,Gold,Ealing
+1887,2022-07-11,Basic,Islington
+1888,2024-06-22,Gold,Tower Hamlets
+1889,2024-07-11,Gold,Hackney
+1890,2023-06-14,Gold,Camden
+1891,2023-05-22,Basic,Lambeth
+1892,2025-08-17,Basic,Hounslow
+1893,2025-04-14,Gold,Hackney
+1894,2023-07-04,Basic,Lambeth
+1895,2025-07-17,Basic,Lambeth
+1896,2023-10-20,Silver,Lambeth
+1897,2024-02-07,Basic,Southwark
+1898,2023-09-09,Gold,Islington
+1899,2025-01-09,Basic,Newham
+1900,2025-05-07,Silver,Westminster
+1901,2024-08-28,Basic,Newham
+1902,2023-06-03,Silver,Hounslow
+1903,2024-01-24,Basic,Camden
+1904,2025-04-14,Gold,Hackney
+1905,2022-10-10,Basic,Hounslow
+1906,2024-09-02,Silver,Hackney
+1907,2025-12-07,Basic,Camden
+1908,2022-05-31,Basic,Lambeth
+1909,2025-10-01,Nectar,Westminster
+1910,2023-07-12,Silver,Islington
+1911,2025-02-07,Basic,Hackney
+1912,2025-01-11,Silver,Southwark
+1913,2024-04-27,Silver,Lambeth
+1914,2023-08-06,Silver,Hackney
+1915,2024-03-13,Basic,Ealing
+1916,2022-01-27,Silver,Tower Hamlets
+1917,2024-10-12,Gold,Hackney
+1918,2025-08-24,Basic,Hackney
+1919,2022-10-26,Gold,Islington
+1920,2023-06-12,Silver,Tower Hamlets
+1921,2022-09-13,Basic,Ealing
+1922,2022-04-25,Nectar,Tower Hamlets
+1923,2023-04-18,Gold,Islington
+1924,2022-10-16,Gold,Hackney
+1925,2023-01-20,Gold,Lambeth
+1926,2025-02-01,Silver,Islington
+1927,2025-10-17,Nectar,Hackney
+1928,2023-09-03,Gold,Ealing
+1929,2024-09-30,Basic,Lambeth
+1930,2022-10-31,Gold,Westminster
+1931,2022-07-13,Nectar,Tower Hamlets
+1932,2022-12-15,Basic,Tower Hamlets
+1933,2024-08-27,Basic,Ealing
+1934,2024-08-26,Silver,Southwark
+1935,2022-06-11,Nectar,Tower Hamlets
+1936,2024-04-11,Basic,Hounslow
+1937,2024-12-27,Basic,Islington
+1938,2024-05-17,Silver,Hounslow
+1939,2022-12-26,Basic,Hounslow
+1940,2022-09-18,Basic,Camden
+1941,2025-06-15,Gold,Tower Hamlets
+1942,2023-12-04,Nectar,Newham
+1943,2023-08-01,Silver,Westminster
+1944,2023-10-11,Gold,Ealing
+1945,2023-10-18,Silver,Westminster
+1946,2022-12-28,Basic,Ealing
+1947,2022-03-19,Gold,Tower Hamlets
+1948,2024-06-30,Nectar,Hackney
+1949,2022-02-01,Basic,Hackney
+1950,2022-01-25,Gold,Ealing
+1951,2024-01-06,Gold,Lambeth
+1952,2025-02-27,Basic,Newham
+1953,2025-05-19,Basic,Hackney
+1954,2023-08-26,Silver,Newham
+1955,2025-10-13,Silver,Hounslow
+1956,2024-02-16,Basic,Newham
+1957,2025-10-27,Basic,Ealing
+1958,2023-04-17,Silver,Camden
+1959,2024-05-01,Basic,Tower Hamlets
+1960,2022-02-13,Basic,Lambeth
+1961,2023-08-31,Gold,Hackney
+1962,2024-03-19,Silver,Westminster
+1963,2022-02-12,Silver,Newham
+1964,2024-01-02,Basic,Ealing
+1965,2022-03-18,Silver,Southwark
+1966,2025-07-16,Silver,Islington
+1967,2024-02-24,Gold,Westminster
+1968,2025-03-27,Gold,Camden
+1969,2022-11-10,Nectar,Westminster
+1970,2024-10-28,Basic,Southwark
+1971,2024-08-14,Gold,Hackney
+1972,2025-11-01,Basic,Hackney
+1973,2024-10-26,Silver,Islington
+1974,2024-08-11,Gold,Westminster
+1975,2025-04-08,Nectar,Lambeth
+1976,2024-07-25,Basic,Westminster
+1977,2024-06-28,Basic,Islington
+1978,2023-10-20,Basic,Hackney
+1979,2025-11-25,Basic,Hackney
+1980,2024-08-23,Silver,Hackney
+1981,2024-12-22,Gold,Camden
+1982,2022-06-20,Basic,Tower Hamlets
+1983,2025-11-23,Basic,Southwark
+1984,2024-08-15,Basic,Hackney
+1985,2022-08-29,Silver,Westminster
+1986,2023-04-10,Basic,Newham
+1987,2022-12-06,Silver,Camden
+1988,2025-10-05,Basic,Islington
+1989,2025-03-21,Gold,Tower Hamlets
+1990,2024-02-04,Basic,Southwark
+1991,2023-04-01,Silver,Camden
+1992,2023-08-01,Basic,Hounslow
+1993,2022-05-22,Basic,Westminster
+1994,2022-05-19,Gold,Tower Hamlets
+1995,2022-02-05,Basic,Newham
+1996,2022-10-09,Basic,Westminster
+1997,2025-09-12,Basic,Hackney
+1998,2022-02-23,Basic,Tower Hamlets
+1999,2023-10-28,Silver,Lambeth
+2000,2024-07-25,Basic,Westminster
+2001,2025-02-19,Nectar,Hounslow
+2002,2022-01-15,Gold,Ealing
+2003,2023-01-09,Basic,Southwark
+2004,2023-05-15,Basic,Ealing
+2005,2023-05-03,Nectar,Southwark
+2006,2025-01-17,Basic,Southwark
+2007,2022-01-19,Silver,Westminster
+2008,2025-08-06,Silver,Lambeth
+2009,2022-04-19,Basic,Islington
+2010,2024-05-30,Nectar,Hounslow
+2011,2025-01-01,Gold,Hounslow
+2012,2025-10-13,Silver,Ealing
+2013,2025-08-02,Basic,Hackney
+2014,2022-01-02,Silver,Ealing
+2015,2024-12-05,Basic,Newham
+2016,2022-09-17,Silver,Southwark
+2017,2023-07-05,Basic,Southwark
+2018,2024-08-06,Silver,Tower Hamlets
+2019,2022-12-15,Silver,Newham
+2020,2025-04-28,Basic,Hounslow
+2021,2023-11-14,Basic,Southwark
+2022,2025-05-19,Basic,Ealing
+2023,2025-10-29,Silver,Newham
+2024,2023-08-29,Silver,Hounslow
+2025,2024-03-16,Basic,Westminster
+2026,2024-04-28,Gold,Islington
+2027,2024-12-02,Silver,Camden
+2028,2024-01-19,Basic,Westminster
+2029,2025-07-15,Basic,Westminster
+2030,2024-06-02,Nectar,Camden
+2031,2023-09-25,Basic,Southwark
+2032,2023-11-10,Basic,Ealing
+2033,2024-05-04,Silver,Hackney
+2034,2025-03-06,Silver,Westminster
+2035,2022-06-24,Gold,Camden
+2036,2024-02-17,Basic,Camden
+2037,2025-10-24,Gold,Westminster
+2038,2023-12-18,Gold,Hackney
+2039,2024-03-20,Basic,Tower Hamlets
+2040,2022-07-26,Basic,Hackney
+2041,2023-10-16,Basic,Hackney
+2042,2022-02-21,Basic,Islington
+2043,2024-12-29,Basic,Lambeth
+2044,2024-07-30,Gold,Hounslow
+2045,2025-11-25,Basic,Hackney
+2046,2024-09-10,Silver,Lambeth
+2047,2023-11-27,Silver,Newham
+2048,2023-12-15,Basic,Ealing
+2049,2025-06-27,Gold,Tower Hamlets
+2050,2022-07-24,Basic,Hackney
+2051,2023-03-20,Basic,Islington
+2052,2022-11-26,Basic,Newham
+2053,2025-09-30,Silver,Hackney
+2054,2023-02-03,Basic,Islington
+2055,2022-05-23,Gold,Newham
+2056,2023-07-19,Basic,Hounslow
+2057,2024-08-13,Silver,Southwark
+2058,2024-02-11,Basic,Islington
+2059,2023-03-20,Basic,Westminster
+2060,2025-12-26,Basic,Southwark
+2061,2024-12-20,Nectar,Southwark
+2062,2025-02-12,Gold,Westminster
+2063,2023-07-21,Basic,Hackney
+2064,2022-11-08,Nectar,Newham
+2065,2025-11-28,Gold,Southwark
+2066,2024-11-11,Silver,Southwark
+2067,2025-08-05,Silver,Hackney
+2068,2024-09-24,Silver,Ealing
+2069,2022-08-29,Silver,Lambeth
+2070,2023-08-11,Basic,Hackney
+2071,2023-06-21,Basic,Camden
+2072,2023-10-10,Basic,Newham
+2073,2022-11-05,Silver,Lambeth
+2074,2022-11-14,Gold,Southwark
+2075,2025-07-23,Basic,Southwark
+2076,2022-05-05,Basic,Islington
+2077,2024-09-12,Basic,Islington
+2078,2022-09-08,Basic,Hounslow
+2079,2022-08-31,Basic,Hounslow
+2080,2023-06-06,Silver,Lambeth
+2081,2024-02-09,Basic,Westminster
+2082,2022-04-26,Basic,Lambeth
+2083,2022-10-06,Basic,Hackney
+2084,2023-06-27,Basic,Newham
+2085,2022-04-20,Basic,Tower Hamlets
+2086,2023-08-01,Silver,Ealing
+2087,2022-09-26,Basic,Islington
+2088,2025-05-04,Silver,Hounslow
+2089,2022-03-20,Gold,Newham
+2090,2023-06-26,Basic,Southwark
+2091,2023-05-28,Basic,Newham
+2092,2022-08-24,Silver,Islington
+2093,2023-11-16,Basic,Southwark
+2094,2023-10-20,Basic,Islington
+2095,2025-03-24,Silver,Hackney
+2096,2022-05-28,Basic,Camden
+2097,2023-12-11,Nectar,Hackney
+2098,2022-05-20,Silver,Southwark
+2099,2022-05-22,Basic,Hounslow
+2100,2025-10-18,Silver,Islington
+2101,2023-03-18,Gold,Ealing
+2102,2023-10-10,Silver,Southwark
+2103,2023-06-25,Nectar,Islington
+2104,2024-01-24,Basic,Camden
+2105,2025-06-16,Basic,Hounslow
+2106,2025-09-03,Nectar,Hackney
+2107,2022-09-24,Silver,Westminster
+2108,2022-08-10,Basic,Ealing
+2109,2024-08-19,Basic,Camden
+2110,2023-11-10,Basic,Hounslow
+2111,2024-12-25,Gold,Ealing
+2112,2023-08-28,Gold,Lambeth
+2113,2024-12-15,Silver,Lambeth
+2114,2022-06-15,Gold,Islington
+2115,2022-03-01,Nectar,Tower Hamlets
+2116,2023-12-15,Basic,Lambeth
+2117,2022-09-05,Basic,Lambeth
+2118,2025-09-18,Basic,Newham
+2119,2024-09-27,Nectar,Southwark
+2120,2025-09-21,Basic,Newham
+2121,2025-04-13,Basic,Hounslow
+2122,2024-07-11,Basic,Camden
+2123,2024-04-20,Silver,Newham
+2124,2022-09-11,Gold,Westminster
+2125,2023-05-19,Gold,Hounslow
+2126,2025-02-16,Basic,Tower Hamlets
+2127,2022-12-20,Basic,Islington
+2128,2023-12-28,Basic,Hackney
+2129,2022-05-04,Basic,Lambeth
+2130,2022-03-05,Basic,Ealing
+2131,2025-06-06,Basic,Lambeth
+2132,2024-03-15,Silver,Hackney
+2133,2023-11-23,Silver,Camden
+2134,2024-11-14,Basic,Hounslow
+2135,2023-08-19,Silver,Tower Hamlets
+2136,2022-01-31,Basic,Hackney
+2137,2024-01-18,Gold,Lambeth
+2138,2025-01-13,Basic,Tower Hamlets
+2139,2023-01-27,Basic,Southwark
+2140,2025-09-17,Silver,Camden
+2141,2024-05-30,Silver,Islington
+2142,2023-05-28,Silver,Camden
+2143,2022-05-28,Basic,Westminster
+2144,2025-05-14,Basic,Newham
+2145,2024-03-08,Silver,Lambeth
+2146,2023-12-23,Silver,Lambeth
+2147,2022-04-27,Silver,Hounslow
+2148,2022-12-17,Basic,Tower Hamlets
+2149,2024-10-10,Basic,Hackney
+2150,2023-01-30,Basic,Tower Hamlets
+2151,2025-07-29,Silver,Ealing
+2152,2023-04-29,Gold,Hounslow
+2153,2022-10-04,Basic,Lambeth
+2154,2025-02-13,Nectar,Hackney
+2155,2024-01-07,Silver,Hounslow
+2156,2022-01-18,Basic,Newham
+2157,2025-08-21,Basic,Hounslow
+2158,2025-11-24,Silver,Newham
+2159,2024-02-12,Nectar,Ealing
+2160,2022-11-09,Basic,Ealing
+2161,2022-02-01,Silver,Camden
+2162,2022-07-12,Basic,Westminster
+2163,2022-01-17,Basic,Camden
+2164,2024-06-29,Basic,Islington
+2165,2025-12-12,Silver,Southwark
+2166,2024-04-16,Basic,Westminster
+2167,2022-02-27,Basic,Tower Hamlets
+2168,2025-03-21,Silver,Camden
+2169,2025-03-30,Basic,Islington
+2170,2023-10-02,Nectar,Ealing
+2171,2025-05-05,Basic,Islington
+2172,2024-05-05,Gold,Ealing
+2173,2024-08-21,Nectar,Westminster
+2174,2025-06-11,Basic,Tower Hamlets
+2175,2023-03-02,Basic,Lambeth
+2176,2023-04-07,Silver,Hounslow
+2177,2022-08-02,Silver,Hounslow
+2178,2022-07-19,Gold,Camden
+2179,2024-07-25,Nectar,Hackney
+2180,2022-02-26,Basic,Newham
+2181,2022-04-02,Basic,Hounslow
+2182,2022-01-17,Silver,Westminster
+2183,2025-04-11,Nectar,Lambeth
+2184,2023-06-22,Basic,Hounslow
+2185,2025-08-08,Silver,Southwark
+2186,2023-03-02,Nectar,Lambeth
+2187,2023-02-25,Basic,Islington
+2188,2025-06-27,Basic,Newham
+2189,2025-08-27,Silver,Newham
+2190,2022-02-19,Basic,Camden
+2191,2024-12-28,Nectar,Hounslow
+2192,2025-12-30,Basic,Lambeth
+2193,2025-05-10,Basic,Lambeth
+2194,2025-09-09,Basic,Lambeth
+2195,2023-11-25,Silver,Newham
+2196,2022-03-26,Basic,Southwark
+2197,2024-09-02,Basic,Tower Hamlets
+2198,2023-09-09,Nectar,Camden
+2199,2024-08-20,Basic,Islington
+2200,2025-06-22,Gold,Newham
+2201,2022-12-14,Basic,Lambeth
+2202,2025-08-05,Nectar,Hackney
+2203,2022-10-05,Basic,Ealing
+2204,2022-01-13,Basic,Newham
+2205,2022-06-21,Basic,Ealing
+2206,2024-06-17,Gold,Southwark
+2207,2025-03-01,Basic,Hackney
+2208,2022-04-13,Gold,Southwark
+2209,2024-05-09,Nectar,Islington
+2210,2025-05-13,Basic,Hounslow
+2211,2024-07-17,Gold,Tower Hamlets
+2212,2024-06-06,Basic,Lambeth
+2213,2023-12-17,Basic,Tower Hamlets
+2214,2022-07-17,Silver,Hounslow
+2215,2022-05-24,Gold,Westminster
+2216,2024-04-22,Gold,Westminster
+2217,2022-02-03,Gold,Tower Hamlets
+2218,2023-10-05,Basic,Westminster
+2219,2025-07-19,Basic,Islington
+2220,2024-10-18,Basic,Newham
+2221,2024-10-26,Gold,Hounslow
+2222,2022-08-23,Basic,Westminster
+2223,2023-05-03,Gold,Westminster
+2224,2025-12-06,Basic,Southwark
+2225,2023-06-18,Basic,Newham
+2226,2024-02-26,Gold,Westminster
+2227,2023-06-27,Silver,Islington
+2228,2022-09-24,Nectar,Westminster
+2229,2023-05-11,Basic,Tower Hamlets
+2230,2025-05-23,Basic,Hackney
+2231,2022-01-04,Nectar,Lambeth
+2232,2024-01-11,Basic,Tower Hamlets
+2233,2022-12-06,Silver,Lambeth
+2234,2023-04-04,Basic,Camden
+2235,2022-10-16,Silver,Camden
+2236,2023-10-20,Basic,Westminster
+2237,2022-08-31,Basic,Hounslow
+2238,2023-09-24,Silver,Hounslow
+2239,2023-07-11,Basic,Islington
+2240,2023-05-29,Basic,Hackney
+2241,2025-03-10,Basic,Tower Hamlets
+2242,2025-03-09,Basic,Newham
+2243,2025-09-15,Nectar,Southwark
+2244,2023-10-27,Basic,Islington
+2245,2022-10-20,Basic,Westminster
+2246,2025-12-28,Silver,Newham
+2247,2024-03-12,Basic,Southwark
+2248,2023-06-03,Gold,Islington
+2249,2022-05-30,Silver,Camden
+2250,2025-02-01,Basic,Southwark
+2251,2023-01-07,Basic,Southwark
+2252,2023-10-26,Gold,Ealing
+2253,2025-03-26,Gold,Tower Hamlets
+2254,2022-10-10,Basic,Islington
+2255,2023-01-30,Basic,Lambeth
+2256,2022-11-18,Gold,Lambeth
+2257,2024-04-25,Gold,Hounslow
+2258,2025-04-24,Basic,Westminster
+2259,2022-01-28,Nectar,Tower Hamlets
+2260,2024-09-14,Basic,Southwark
+2261,2022-09-18,Basic,Lambeth
+2262,2023-11-23,Basic,Tower Hamlets
+2263,2025-08-25,Silver,Islington
+2264,2025-08-24,Silver,Islington
+2265,2023-01-15,Basic,Islington
+2266,2024-04-08,Basic,Southwark
+2267,2023-03-20,Basic,Camden
+2268,2025-05-31,Basic,Ealing
+2269,2025-09-29,Basic,Camden
+2270,2022-11-04,Basic,Hackney
+2271,2024-03-22,Basic,Hounslow
+2272,2024-08-31,Nectar,Southwark
+2273,2023-02-24,Basic,Hackney
+2274,2022-03-10,Basic,Hackney
+2275,2023-09-13,Gold,Southwark
+2276,2025-12-28,Silver,Hackney
+2277,2022-05-11,Basic,Lambeth
+2278,2022-04-08,Gold,Hounslow
+2279,2023-01-29,Basic,Ealing
+2280,2024-01-13,Basic,Islington
+2281,2025-05-05,Gold,Hounslow
+2282,2023-03-13,Nectar,Hackney
+2283,2024-03-28,Basic,Tower Hamlets
+2284,2023-12-19,Basic,Westminster
+2285,2023-10-23,Basic,Camden
+2286,2025-09-22,Silver,Westminster
+2287,2024-09-03,Silver,Westminster
+2288,2023-02-16,Basic,Islington
+2289,2023-04-11,Basic,Tower Hamlets
+2290,2023-06-08,Basic,Ealing
+2291,2024-09-02,Basic,Islington
+2292,2025-01-26,Basic,Camden
+2293,2023-08-14,Silver,Lambeth
+2294,2023-01-11,Basic,Hounslow
+2295,2022-02-01,Silver,Southwark
+2296,2023-12-20,Gold,Camden
+2297,2022-09-20,Silver,Hounslow
+2298,2025-06-09,Basic,Newham
+2299,2025-12-17,Silver,Hackney
+2300,2024-06-30,Basic,Islington
+2301,2022-11-28,Basic,Hounslow
+2302,2022-11-02,Basic,Islington
+2303,2024-04-05,Basic,Hackney
+2304,2024-12-18,Nectar,Hackney
+2305,2024-01-27,Silver,Tower Hamlets
+2306,2023-07-15,Basic,Tower Hamlets
+2307,2022-01-06,Basic,Islington
+2308,2024-03-17,Nectar,Camden
+2309,2022-11-17,Gold,Ealing
+2310,2022-04-13,Silver,Westminster
+2311,2022-03-29,Basic,Islington
+2312,2022-04-09,Basic,Islington
+2313,2024-03-04,Basic,Tower Hamlets
+2314,2022-12-28,Silver,Tower Hamlets
+2315,2022-09-04,Nectar,Lambeth
+2316,2023-09-19,Basic,Islington
+2317,2025-10-26,Gold,Westminster
+2318,2024-09-28,Basic,Hackney
+2319,2022-01-08,Silver,Westminster
+2320,2025-03-30,Gold,Ealing
+2321,2022-02-01,Basic,Camden
+2322,2025-07-08,Basic,Southwark
+2323,2023-01-07,Gold,Tower Hamlets
+2324,2023-08-31,Nectar,Hounslow
+2325,2025-07-27,Gold,Newham
+2326,2025-10-13,Basic,Newham
+2327,2022-03-14,Gold,Hackney
+2328,2024-08-26,Nectar,Tower Hamlets
+2329,2023-04-11,Basic,Southwark
+2330,2024-06-10,Basic,Ealing
+2331,2022-02-16,Gold,Westminster
+2332,2024-11-25,Gold,Ealing
+2333,2024-02-14,Gold,Hackney
+2334,2022-11-23,Silver,Newham
+2335,2023-07-22,Silver,Camden
+2336,2022-03-16,Basic,Islington
+2337,2023-05-27,Basic,Westminster
+2338,2022-06-20,Basic,Ealing
+2339,2024-11-25,Basic,Westminster
+2340,2023-11-03,Gold,Lambeth
+2341,2023-05-19,Silver,Hounslow
+2342,2023-10-04,Silver,Islington
+2343,2025-07-18,Basic,Ealing
+2344,2022-07-01,Basic,Ealing
+2345,2025-09-24,Basic,Camden
+2346,2025-05-17,Basic,Hackney
+2347,2023-05-22,Silver,Hackney
+2348,2022-02-01,Basic,Westminster
+2349,2022-09-19,Basic,Camden
+2350,2024-09-23,Silver,Newham
+2351,2024-03-24,Nectar,Ealing
+2352,2023-08-12,Nectar,Hackney
+2353,2022-09-30,Silver,Camden
+2354,2023-01-31,Basic,Lambeth
+2355,2023-07-05,Nectar,Southwark
+2356,2023-05-19,Silver,Southwark
+2357,2022-08-04,Silver,Southwark
+2358,2023-09-12,Silver,Westminster
+2359,2023-06-21,Silver,Lambeth
+2360,2025-03-17,Gold,Ealing
+2361,2024-01-11,Gold,Lambeth
+2362,2023-12-07,Basic,Islington
+2363,2023-01-30,Gold,Newham
+2364,2024-06-15,Silver,Newham
+2365,2024-08-01,Gold,Westminster
+2366,2023-12-18,Gold,Islington
+2367,2024-03-18,Silver,Newham
+2368,2023-04-17,Basic,Ealing
+2369,2023-11-08,Basic,Southwark
+2370,2022-12-15,Basic,Lambeth
+2371,2022-01-27,Gold,Islington
+2372,2025-01-17,Basic,Hounslow
+2373,2023-04-26,Basic,Islington
+2374,2022-12-17,Silver,Newham
+2375,2024-06-03,Silver,Hackney
+2376,2023-10-29,Gold,Hackney
+2377,2022-03-16,Silver,Camden
+2378,2023-08-14,Silver,Lambeth
+2379,2022-09-30,Basic,Ealing
+2380,2024-06-18,Basic,Camden
+2381,2023-01-23,Silver,Hounslow
+2382,2025-08-03,Nectar,Southwark
+2383,2023-04-15,Gold,Islington
+2384,2024-02-04,Basic,Southwark
+2385,2025-10-04,Gold,Westminster
+2386,2022-08-15,Silver,Tower Hamlets
+2387,2022-06-08,Nectar,Tower Hamlets
+2388,2022-10-23,Silver,Lambeth
+2389,2022-09-19,Basic,Ealing
+2390,2025-03-16,Basic,Islington
+2391,2023-08-04,Basic,Camden
+2392,2025-12-11,Silver,Hackney
+2393,2024-01-26,Gold,Ealing
+2394,2023-05-07,Basic,Islington
+2395,2022-09-09,Silver,Lambeth
+2396,2024-04-10,Basic,Camden
+2397,2022-10-29,Silver,Ealing
+2398,2022-08-15,Gold,Newham
+2399,2024-01-14,Basic,Islington
+2400,2024-02-24,Basic,Tower Hamlets
+2401,2025-04-10,Silver,Newham
+2402,2022-03-01,Basic,Lambeth
+2403,2024-05-19,Silver,Westminster
+2404,2025-04-25,Gold,Southwark
+2405,2025-02-04,Silver,Lambeth
+2406,2025-06-10,Gold,Ealing
+2407,2023-05-01,Silver,Camden
+2408,2023-09-18,Silver,Westminster
+2409,2022-02-02,Gold,Hounslow
+2410,2022-11-18,Silver,Hackney
+2411,2022-12-13,Gold,Camden
+2412,2022-01-01,Silver,Islington
+2413,2024-07-09,Silver,Westminster
+2414,2023-09-17,Basic,Newham
+2415,2024-12-19,Gold,Newham
+2416,2025-10-05,Silver,Tower Hamlets
+2417,2024-04-25,Gold,Tower Hamlets
+2418,2025-07-29,Basic,Hounslow
+2419,2022-03-19,Silver,Islington
+2420,2024-02-19,Gold,Camden
+2421,2023-04-10,Basic,Hackney
+2422,2023-06-17,Basic,Tower Hamlets
+2423,2024-07-30,Basic,Tower Hamlets
+2424,2023-01-29,Silver,Westminster
+2425,2023-12-22,Nectar,Camden
+2426,2025-06-23,Basic,Tower Hamlets
+2427,2023-09-07,Silver,Hackney
+2428,2022-01-23,Silver,Hackney
+2429,2023-12-28,Gold,Southwark
+2430,2023-12-23,Basic,Hounslow
+2431,2025-06-23,Nectar,Ealing
+2432,2022-08-16,Basic,Camden
+2433,2023-07-16,Basic,Islington
+2434,2024-05-01,Nectar,Westminster
+2435,2022-04-28,Basic,Hackney
+2436,2022-07-07,Basic,Islington
+2437,2022-04-20,Silver,Tower Hamlets
+2438,2022-08-21,Gold,Ealing
+2439,2023-12-10,Nectar,Ealing
+2440,2023-11-17,Gold,Westminster
+2441,2025-07-17,Gold,Southwark
+2442,2025-01-25,Basic,Southwark
+2443,2024-03-03,Basic,Hackney
+2444,2022-01-29,Basic,Hackney
+2445,2024-10-05,Silver,Ealing
+2446,2024-08-18,Basic,Hackney
+2447,2024-08-07,Silver,Westminster
+2448,2024-01-11,Basic,Westminster
+2449,2025-12-03,Nectar,Camden
+2450,2024-04-26,Silver,Ealing
+2451,2025-09-21,Basic,Lambeth
+2452,2025-01-30,Gold,Hackney
+2453,2023-08-23,Silver,Tower Hamlets
+2454,2022-11-04,Gold,Southwark
+2455,2025-10-22,Basic,Hackney
+2456,2025-12-25,Gold,Lambeth
+2457,2024-10-28,Silver,Newham
+2458,2024-10-08,Gold,Southwark
+2459,2022-11-12,Basic,Westminster
+2460,2025-08-09,Gold,Ealing
+2461,2022-05-15,Silver,Ealing
+2462,2025-06-11,Gold,Lambeth
+2463,2023-09-22,Gold,Southwark
+2464,2025-09-05,Silver,Hackney
+2465,2025-06-18,Basic,Newham
+2466,2025-05-21,Silver,Tower Hamlets
+2467,2022-08-29,Nectar,Westminster
+2468,2023-10-28,Silver,Southwark
+2469,2025-06-06,Gold,Southwark
+2470,2022-04-02,Silver,Islington
+2471,2023-04-15,Basic,Ealing
+2472,2023-11-13,Basic,Tower Hamlets
+2473,2024-03-25,Basic,Camden
+2474,2023-04-09,Basic,Tower Hamlets
+2475,2022-08-07,Basic,Tower Hamlets
+2476,2022-01-12,Basic,Lambeth
+2477,2025-11-28,Basic,Ealing
+2478,2025-05-08,Basic,Westminster
+2479,2023-01-21,Basic,Hounslow
+2480,2024-03-10,Basic,Lambeth
+2481,2022-04-15,Basic,Lambeth
+2482,2024-03-15,Silver,Hackney
+2483,2022-06-20,Gold,Hackney
+2484,2022-11-11,Basic,Westminster
+2485,2024-11-04,Silver,Camden
+2486,2022-11-29,Gold,Islington
+2487,2025-01-08,Basic,Hounslow
+2488,2024-04-04,Gold,Lambeth
+2489,2024-09-16,Basic,Westminster
+2490,2023-12-18,Basic,Lambeth
+2491,2023-11-12,Basic,Newham
+2492,2024-05-02,Basic,Lambeth
+2493,2023-08-03,Gold,Hackney
+2494,2024-02-12,Gold,Hounslow
+2495,2025-04-05,Nectar,Hackney
+2496,2022-10-03,Gold,Southwark
+2497,2022-02-10,Basic,Westminster
+2498,2024-07-14,Basic,Islington
+2499,2024-03-26,Silver,Tower Hamlets
+2500,2025-06-14,Basic,Ealing
